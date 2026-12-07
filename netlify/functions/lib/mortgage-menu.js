@@ -13,7 +13,7 @@ const columns = [
     ['Assets &amp; Investing', [
       ['/asset-depletion-mortgage-texas.html', 'Asset Utilization'],
       ['/loans/jumbo.html', 'Jumbo Loans'],
-      ['/investor-loans.html', 'Investment Property Loans'],
+      ['/loans/investment.html', 'Investment Property Loans'],
       ['/dscr-loans-texas.html', 'DSCR Investor Loans'],
       ['/dscr-cash-out-refinance-texas.html', 'Rental Cash-Out Refinance'],
     ]],
