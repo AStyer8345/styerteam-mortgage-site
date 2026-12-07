@@ -327,7 +327,8 @@ body.simple .u-hero-grid {
 }
 body.simple .u-hero .u-cta-section > .u-container { padding: 0 !important; max-width: none !important; width: auto !important; }
 body.simple main > .u-section > .u-container,
-body.simple main > details > .u-section > .u-container {
+body.simple main > details > .u-section > .u-container,
+body.simple .loan-guide-review-row .u-section > .u-container {
   max-width: calc(var(--simple-width) + 48px) !important;
   width: 100% !important;
   margin: 0 auto !important;

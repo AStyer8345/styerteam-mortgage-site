@@ -41,19 +41,14 @@
 <link href="/premium-guides.css?v=20261006" rel="stylesheet"/>
 <link href="/blueprint-refinements.css" rel="stylesheet"/>
 <link href="/editorial-polish.css" rel="stylesheet"/><style>
-.statewide-self-employed .u-faq-item > summary > h3 { margin: 0; color: inherit; font: inherit !important; }
-.statewide-self-employed #quick-options { width: min(calc(100% - 2rem), 42rem); }
 .statewide-self-employed :is(#quick-options, #scenario-review, #detailed-review, #business-owners) { scroll-margin-top: 1rem; }
-body:has(.statewide-self-employed) .advisory-contact-bar { display: none !important; }
-@media (max-width: 480px) {
-  body.simple .statewide-self-employed .u-hero .u-hero-lead { margin-bottom: 0.75rem !important; }
-}
 </style><link href="/final-editorial.css" rel="stylesheet"/><link href="/personal-forms.css" rel="stylesheet"/><link rel="stylesheet" href="/advisory-design.css?v=20261117">
 <script src="/advisory-contact.js?v=20261117" defer></script>
 <link href="/assets/fonts/site-fonts.css" rel="stylesheet"/>
 <link href="/a11y.css" rel="stylesheet"/>
 <link href="/simple.css?v=20261117" rel="stylesheet"/>
 <link href="/pilot-mortgage-pages.css" rel="stylesheet"/>
+<link href="/loan-guides.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -388,7 +383,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 </nav>
 </div>
 </header>
-<main id="main" class="statewide-self-employed">
+<main id="main" class="statewide-loan-guide statewide-self-employed">
 <nav aria-label="Breadcrumb" class="blueprint-breadcrumb">
 <ol><li><a href="/">Home</a></li><li><a href="/products.html">Mortgage Options</a></li><li><span aria-current="page">Self-employed mortgages</span></li></ol>
 </nav>
@@ -414,6 +409,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 <p>Some programs accept <a href="/1099-only-mortgage-texas.html">1099s</a> or a <a href="/p-and-l-mortgage-texas.html">profit and loss statement</a>. The documents required and the way expenses are handled depend on the program.</p>
 </div>
 </section>
+<div class="loan-guide-review-row">
 <section class="u-section" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
 <div class="u-container" id="quick-options">
 <div class="journey-card pilot-contact-card" id="scenario-review">
@@ -501,6 +497,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 </div>
 </div>
 </section>
+<div class="loan-guide-followup">
 <section class="u-section" id="business-owners">
 <div class="u-container" id="technical-guidelines">
 <h2>What matters for business owners?</h2>
@@ -568,6 +565,8 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 </div>
 </div>
 </section>
+</div>
+</div>
 </main>
 <footer class="site-footer" id="site-footer">
   <div class="container">
