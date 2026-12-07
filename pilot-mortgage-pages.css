@@ -71,6 +71,40 @@ body.simple main .pilot-contact-card h2 {
   margin: 0 0 var(--spacing-md);
 }
 
+.pilot-card-heading {
+  margin-bottom: var(--spacing-md);
+}
+
+body.simple .pilot-intro .pilot-answer a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+body.simple .pilot-rest .u-faq-item > summary > h3 {
+  margin: 0;
+  color: inherit;
+  font: inherit !important;
+}
+
+.pilot-detailed-form {
+  margin: var(--spacing-xl) 0;
+  border: 1px solid var(--simple-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+}
+
+.pilot-detailed-form > summary {
+  padding: var(--spacing-md) var(--spacing-xl);
+  color: var(--simple-ink);
+  font-weight: 700;
+}
+
+.pilot-detailed-form .hero-quick-form textarea {
+  width: 100%;
+  padding: .625rem;
+  resize: vertical;
+}
+
 .pilot-contact-card :is(.personal-form-note, .pilot-form-notes, .u-form-footer-note) {
   color: var(--simple-text);
   font-size: .875rem;
