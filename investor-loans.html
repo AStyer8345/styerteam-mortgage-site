@@ -61,6 +61,7 @@ body>main:nth-of-type(1)>aside:nth-of-type(1)>a:nth-of-type(1){color:#70531f !im
 main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid #90703a;outline-offset:4px}</style><link href="/final-editorial.css" rel="stylesheet"/><link href="/assets/fonts/site-fonts.css" rel="stylesheet"/>
 <link href="/a11y.css" rel="stylesheet"/>
 <link href="/simple.css?v=20261117" rel="stylesheet"/>
+<link href="/pilot-mortgage-pages.css" rel="stylesheet"/>
 <link href="/review-intake.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
@@ -88,7 +89,16 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
         "postalCode": "78731",
         "addressCountry": "US"
       },
-      "areaServed": [{"@type": "City", "name": "Austin"}, {"@type": "State", "name": "Texas"}],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Austin"
+        },
+        {
+          "@type": "State",
+          "name": "Texas"
+        }
+      ],
       "telephone": "+15129566010",
       "email": "adamstyer@gorascal.com",
       "logo": {
@@ -382,12 +392,15 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 </header>
 <main id="main">
+<div class="pilot-layout">
+<div class="pilot-intro">
 <!-- SECTION 1: HERO -->
 <section aria-labelledby="hero-heading" class="u-hero">
 <div class="container">
 <div class="u-hero-inner">
 <p class="u-eyebrow">Real Estate Investor Financing • Austin and Texas</p>
 <h1 id="hero-heading">Real Estate Investor Loans in Austin, Texas</h1>
+<p class="pilot-answer">Investor loans finance Texas rental property, from a first single-family rental to a growing portfolio. Most investors qualify with a DSCR loan, which uses the property's rent instead of personal income, or a conventional loan when their tax returns show strong income. I compare both before you pick.</p>
 <p class="u-hero-lead">Full guide: <a href="/dscr-loans-texas.html">DSCR loans in Texas</a>.</p>
 <p class="u-hero-lead" style="font-size: clamp(20px, 2.2vw, 24px); color: var(--pwe-brass-light); font-weight: 500; margin-top: 8px; margin-bottom: 14px;">Financing for your first Texas rental or the next property in your portfolio.</p>
 <p class="u-hero-lead">I'm Adam Styer, Senior Loan Officer with The Styer Team, Powered by Go Rascal Inc. I help investors compare financing for Texas rentals, including conventional, DSCR, portfolio, and cash-out refinance options.</p>
@@ -400,7 +413,9 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
             </a>
 </div>
 <p class="u-hero-byline">By <a href="/about.html">Adam Styer</a>, Senior Loan Officer • NMLS #513013 • Company NMLS #2072896</p>
-<p class="u-hero-reviewed" style="margin:6px 0 0;font-size:13px;opacity:.85">Reviewed by Adam Styer, NMLS #513013 · Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+<p class="u-hero-reviewed">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+<p class="u-hero-reviewed" style="margin:6px 0 0;font-size:13px;opacity:.85">Reviewed by Adam Styer, NMLS #513013</p>
+
 <div class="u-metrics-grid">
 <div class="u-metric-card">
 <div class="u-metric-label">Down Payment</div>
@@ -424,12 +439,27 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 </div>
 </div>
-<section class="u-cta-section" id="quick-options">
-<div class="container">
-<div class="u-cta-card">
-<div class="u-cta-header">
-<p class="u-eyebrow" style="color: var(--pwe-brass-light);">Fast Scenario Review</p>
-<h2>Tell me a little bit about your situation</h2>
+</div>
+</section>
+</div>
+<div class="pilot-first">
+<section class="u-section bg-white" id="direct-answer" style="padding: 48px 0; border-bottom: 1px solid var(--pwe-rule);">
+<div class="u-container" style="max-width: 880px;">
+<div style="background: var(--pwe-bg-warm); border-left: 3px solid var(--pwe-brass); padding: 28px 32px; border-radius: 2px;">
+<span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--pwe-brass); display: block; margin-bottom: 8px;">What should I know about this option?</span>
+<h2 style="font-family: var(--pwe-serif); font-size: 24px; color: var(--pwe-obsidian); margin: 0 0 14px;">What Are the Primary Real Estate Investor Loan Options?</h2>
+<p style="font-size: 16px; line-height: 1.7; color: var(--pwe-slate); margin: 0 0 14px;">A conventional investment mortgage looks at your qualifying income and debts, along with any rental income the program can count. A DSCR loan focuses on how eligible rent compares with the property's housing expenses. Bank statement and asset-based programs can also be worth reviewing, depending on how you document income.</p>
+<p style="font-size: 16px; line-height: 1.7; color: var(--pwe-slate); margin: 0;">Documentation, reserves, down payment, and limits vary by program. <a href="/loans/investment.html" style="color: var(--pwe-brass); text-decoration: underline;">Compare conventional and DSCR investment loans</a> before choosing how to finance the property.</p>
+</div>
+</div>
+</section>
+</div>
+<aside class="pilot-contact" id="quick-options" aria-labelledby="pilot-contact-heading">
+<div class="journey-card pilot-contact-card">
+<div class="pilot-card-heading">
+<p class="u-eyebrow">Fast Scenario Review</p>
+<h2 id="pilot-contact-heading">Tell me your situation</h2>
+<p class="pilot-contact-intro">No credit pull. I read these myself.</p>
 <p>No hard credit pull. No spam. I read every one myself.</p>
 </div>
 <form action="/contact-thank-you.html" class="journey-form" data-journey="general" data-journey-mode="conversation" data-netlify="true" data-quick-form="true" id="form-quick-investor-loans" method="POST" name="contact" netlify-honeypot="bot-field"><p class="personal-form-note">You don’t need to know which loan to ask for. Tell me what you’re trying to do, and we can start there.</p>
@@ -514,21 +544,10 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
             Prefer to talk right now? Call <a href="tel:+15129566010">(512) 956-6010</a> or <a href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">book a 15-minute call on Calendly<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>. <a href="/privacy.html">Privacy Policy</a>
 </p>
 </div>
-</div>
-</section>
-</div>
-</section>
+</aside>
+<div class="pilot-rest">
 <!-- SECTION 2: DIRECT ANSWER -->
-<section class="u-section bg-white" id="direct-answer" style="padding: 48px 0; border-bottom: 1px solid var(--pwe-rule);">
-<div class="u-container" style="max-width: 880px;">
-<div style="background: var(--pwe-bg-warm); border-left: 3px solid var(--pwe-brass); padding: 28px 32px; border-radius: 2px;">
-<span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--pwe-brass); display: block; margin-bottom: 8px;">What should I know about this option?</span>
-<h2 style="font-family: var(--pwe-serif); font-size: 24px; color: var(--pwe-obsidian); margin: 0 0 14px;">What Are the Primary Real Estate Investor Loan Options?</h2>
-<p style="font-size: 16px; line-height: 1.7; color: var(--pwe-slate); margin: 0 0 14px;">A conventional investment mortgage looks at your qualifying income and debts, along with any rental income the program can count. A DSCR loan focuses on how eligible rent compares with the property's housing expenses. Bank statement and asset-based programs can also be worth reviewing, depending on how you document income.</p>
-<p style="font-size: 16px; line-height: 1.7; color: var(--pwe-slate); margin: 0;">Documentation, reserves, down payment, and limits vary by program. <a href="/loans/investment.html" style="color: var(--pwe-brass); text-decoration: underline;">Compare conventional and DSCR investment loans</a> before choosing how to finance the property.</p>
-</div>
-</div>
-</section>
+
 <!-- SECTION 3: WHO THIS HELPS -->
 <section class="u-section photo-band">
 <div class="u-container" style="max-width: 880px;">
@@ -539,7 +558,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="container">
 <div class="u-section-header" style="text-align: center; margin-bottom: 40px;">
 <p class="u-eyebrow">Common Situations</p>
-<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">Who This Program Is Built For</h2>
+<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">Who can use a Texas rental property loan?</h2>
 <p style="font-size: 16.5px; color: var(--pwe-slate); max-width: 720px; margin: 0 auto; line-height: 1.6;">Tell me what you're buying or refinancing, how you plan to rent it, and how many properties you already finance.</p>
 </div>
 <div class="who-checklist">
@@ -555,7 +574,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="container">
 <div class="u-section-header" style="text-align: center; margin-bottom: 40px;">
 <p class="u-eyebrow">Options &amp; Milestones</p>
-<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">Simple Options &amp; 3-Step Process</h2>
+<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">What happens when you apply for a Texas rental property loan?</h2>
 <p style="font-size: 16.5px; color: var(--pwe-slate); max-width: 720px; margin: 0 auto; line-height: 1.6;">Straightforward paths to make the transition predictable, seamless, and stress-free.</p>
 </div>
 <div class="u-grid-3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-bottom: 48px;">
@@ -600,7 +619,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="u-container" style="max-width: 880px;">
 <div class="u-section-header" style="text-align: center; margin-bottom: 32px;">
 <span class="u-kicker">Illustrative Scenario</span>
-<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">In Action: A Clear Scenario</h2>
+<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">What does a Texas rental property loan look like in practice?</h2>
 <p style="font-size: 16px; color: var(--pwe-slate); max-width: 680px; margin: 0 auto; line-height: 1.6;">An example of how rental income and housing expenses affect the ratio.</p>
 </div>
 <article class="u-case" style="background: #FFFFFF; border: 1px solid var(--pwe-rule); border-top: 3px solid var(--pwe-brass); border-radius: 4px; padding: 32px;">
@@ -623,7 +642,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="u-container" style="max-width: 880px;">
 <div class="u-section-header" style="text-align: center; margin-bottom: 24px;">
 <span class="u-kicker">Supporting Research &amp; Worksheets</span>
-<h2 style="font-family: var(--pwe-serif); font-size: clamp(22px, 2.4vw, 28px); color: var(--pwe-obsidian); margin: 0 0 8px;">Explore the Details</h2>
+<h2 style="font-family: var(--pwe-serif); font-size: clamp(22px, 2.4vw, 28px); color: var(--pwe-obsidian); margin: 0 0 8px;">Where can you find guides for a Texas rental property loan?</h2>
 <p style="font-size: 15px; color: var(--pwe-slate); max-width: 640px; margin: 0 auto; line-height: 1.5;">In-depth underwriting guidelines, loan matrices, and interactive tools in our specialist resources.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -668,61 +687,61 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 <div class="u-faq-wrap">
 <details class="u-faq-item" open="">
-<summary>What is a DSCR loan and how does it work?</summary>
+<summary><h3>What is a DSCR loan and how does it work?</h3></summary>
 <div class="u-faq-answer">
 <p>A Debt Service Coverage Ratio (DSCR) loan compares eligible rental income with the property's monthly housing expense. Lenders set their own ratio, credit, reserve, and documentation requirements. A property that covers its payment still has to meet the rest of the program guidelines.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>Can I close an investor loan in my LLC's name?</summary>
+<summary><h3>Can I close an investor loan in my LLC's name?</h3></summary>
 <div class="u-faq-answer">
 <p>Some DSCR and portfolio lenders allow an eligible LLC to take title. Ask about the lender's entity requirements, guarantors, and closing documents before deciding how to take title.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>What credit score is required for real estate investor loans?</summary>
+<summary><h3>What credit score is required for real estate investor loans?</h3></summary>
 <div class="u-faq-answer">
 <p>The minimum credit score varies by lender. Credit, the property's rental income, and the transaction type can affect how much you can borrow and how much cash you need at closing.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>Can I use DSCR financing for short-term rentals (Airbnb / VRBO)?</summary>
+<summary><h3>Can I use DSCR financing for short-term rentals (Airbnb / VRBO)?</h3></summary>
 <div class="u-faq-answer">
 <p>Some DSCR programs accept short-term rentals. The lender may use operating history, market rent, or a third-party projection, depending on its guidelines. Confirm how a lender will calculate rent before relying on a projection.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>Is there a limit to how many properties I can finance with DSCR?</summary>
+<summary><h3>Is there a limit to how many properties I can finance with DSCR?</h3></summary>
 <div class="u-faq-answer">
 <p>Limits vary by lender. A DSCR lender may cap the number of loans it makes to one borrower or the total amount it will lend across a portfolio.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>I'm at 10 conventional loans — what now?</summary>
+<summary><h3>I'm at 10 conventional loans — what now?</h3></summary>
 <div class="u-faq-answer">
 <p>If the next purchase exceeds the financed-property limit for your conventional program, compare DSCR and portfolio options. Bring a list of your properties and loans so we can check each lender's limits and reserve requirements.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>How do I finance a fix-and-flip?</summary>
+<summary><h3>How do I finance a fix-and-flip?</h3></summary>
 <div class="u-faq-answer">
 <p>With a short-term bridge or fix-and-flip loan: typically 12 to 24 months, based mainly on the property, with rehab money released in draws. Many investors then refinance into a DSCR loan once the property is rented.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>What is BRRRR financing?</summary>
+<summary><h3>What is BRRRR financing?</h3></summary>
 <div class="u-faq-answer">
 <p>BRRRR means Buy, Rehab, Rent, Refinance, Repeat. Refinancing is a separate underwriting decision, not a promised recovery of your cash. Value, rent, seasoning, costs, and loan limits can leave more capital in the project than planned.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>Do you do blanket loans across 5+ properties?</summary>
+<summary><h3>Do you do blanket loans across 5+ properties?</h3></summary>
 <div class="u-faq-answer">
 <p>Yes. A blanket or portfolio loan can combine several rentals into one loan with one payment. The tradeoff is cross-collateralization: one property’s trouble can affect the others, so I compare it with separate DSCR loans.</p>
 </div>
 </details>
 <details class="u-faq-item">
-<summary>What's the best loan type for my first investment property?</summary>
+<summary><h3>What's the best loan type for my first investment property?</h3></summary>
 <div class="u-faq-answer">
 <p>Compare conventional, DSCR, bank-statement, and asset-based paths based on income, rent, reserves, occupancy, and your plan. No program is automatically the best or cheapest choice for a first investment.</p>
 </div>
@@ -743,6 +762,9 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 </section>
 <!-- SECTION 9: INTAKE FORM -->
+
+<aside class="preserved-guide-link" style="max-width:1040px;width:calc(100% - 40px);margin:24px auto;padding:20px;border-top:1px solid #dad4c8"><span id="blueprint-options-title" style="display:block;scroll-margin-top:110px"></span><span id="firsthand-investor-experience" style="display:block;scroll-margin-top:110px"></span><span id="journey-title" style="display:block;scroll-margin-top:110px"></span></aside>
+<details class="pilot-detailed-form u-disclose-card"><summary>Want a full loan review? Open the detailed form.</summary>
 <section class="u-cta-section calculator-review" id="detailed-review" style="padding: 64px 0; background: #f4f1ea; color: #1c2836;">
 <div class="u-container" id="scenario-review" style="max-width: 820px;"><div id="intake-form"></div>
 <div class="u-cta-card">
@@ -818,7 +840,14 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 </div>
 </section>
-<aside class="preserved-guide-link" style="max-width:1040px;width:calc(100% - 40px);margin:24px auto;padding:20px;border-top:1px solid #dad4c8"><span id="blueprint-options-title" style="display:block;scroll-margin-top:110px"></span><span id="firsthand-investor-experience" style="display:block;scroll-margin-top:110px"></span><span id="journey-title" style="display:block;scroll-margin-top:110px"></span></aside></main>
+</details>
+</div>
+</div>
+</main>
+<nav class="pilot-mobile-actions" aria-label="Scenario contact">
+<a href="#quick-options">Send your scenario</a>
+<a href="tel:+15129566010">Call</a>
+</nav>
 <footer class="site-footer" id="site-footer">
   <div class="container">
     <address class="site-footer-office">
