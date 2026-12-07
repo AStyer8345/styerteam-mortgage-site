@@ -6,3 +6,27 @@ body:has(.statewide-loan-guide) .advisory-contact-bar { display: none !important
 @media (max-width: 480px) {
   body.simple .statewide-loan-guide .u-hero .u-hero-lead { margin-bottom: 0.75rem !important; }
 }
+
+@media (min-width: 1024px) {
+  .loan-guide-review-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(21rem, 26rem);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: start;
+    width: min(calc(100% - 3rem), 72rem);
+    margin-inline: auto;
+  }
+
+  .loan-guide-review-row > #next-step {
+    grid-area: 1 / 2;
+  }
+
+  .loan-guide-followup {
+    grid-area: 1 / 1;
+    min-width: 0;
+  }
+
+  body.simple .loan-guide-review-row .u-section > .u-container {
+    padding-inline: 0 !important;
+  }
+}

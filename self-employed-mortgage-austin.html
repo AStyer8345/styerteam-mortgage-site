@@ -41,19 +41,14 @@
 <link href="/premium-guides.css?v=20261006" rel="stylesheet"/>
 <link href="/blueprint-refinements.css" rel="stylesheet"/>
 <link href="/editorial-polish.css" rel="stylesheet"/><style>
-.statewide-self-employed .u-faq-item > summary > h3 { margin: 0; color: inherit; font: inherit !important; }
-.statewide-self-employed #quick-options { width: min(calc(100% - 2rem), 42rem); }
 .statewide-self-employed :is(#quick-options, #scenario-review, #detailed-review, #business-owners) { scroll-margin-top: 1rem; }
-body:has(.statewide-self-employed) .advisory-contact-bar { display: none !important; }
-@media (max-width: 480px) {
-  body.simple .statewide-self-employed .u-hero .u-hero-lead { margin-bottom: 0.75rem !important; }
-}
 </style><link href="/final-editorial.css" rel="stylesheet"/><link href="/personal-forms.css" rel="stylesheet"/><link rel="stylesheet" href="/advisory-design.css?v=20261117">
 <script src="/advisory-contact.js?v=20261117" defer></script>
 <link href="/assets/fonts/site-fonts.css" rel="stylesheet"/>
 <link href="/a11y.css" rel="stylesheet"/>
 <link href="/simple.css?v=20261117" rel="stylesheet"/>
 <link href="/pilot-mortgage-pages.css" rel="stylesheet"/>
+<link href="/loan-guides.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -255,6 +250,14 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
             "@type": "Answer",
             "text": "It can, depending on the program. A lender may review the ownership share, the business’s ability to distribute funds, and the borrower’s access to the income. A K-1 by itself may not be enough."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Can income from more than one business count?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possibly. A lender may request returns and ownership records for each entity and account for losses, transfers, and distributions when calculating qualifying income."
+          }
         }
       ]
     },
@@ -388,7 +391,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 </nav>
 </div>
 </header>
-<main id="main" class="statewide-self-employed">
+<main id="main" class="statewide-loan-guide statewide-self-employed">
 <nav aria-label="Breadcrumb" class="blueprint-breadcrumb">
 <ol><li><a href="/">Home</a></li><li><a href="/products.html">Mortgage Options</a></li><li><span aria-current="page">Self-employed mortgages</span></li></ol>
 </nav>
@@ -414,6 +417,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 <p>Some programs accept <a href="/1099-only-mortgage-texas.html">1099s</a> or a <a href="/p-and-l-mortgage-texas.html">profit and loss statement</a>. The documents required and the way expenses are handled depend on the program.</p>
 </div>
 </section>
+<div class="loan-guide-review-row">
 <section class="u-section" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
 <div class="u-container" id="quick-options">
 <div class="journey-card pilot-contact-card" id="scenario-review">
@@ -501,6 +505,7 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 </div>
 </div>
 </section>
+<div class="loan-guide-followup">
 <section class="u-section" id="business-owners">
 <div class="u-container" id="technical-guidelines">
 <h2>What matters for business owners?</h2>
@@ -530,6 +535,23 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 <li><a href="/dscr-loans-texas.html">Financing a Texas rental based on its rent</a></li>
 <li><a href="/one-time-close-construction-loan-texas.html">One-time-close construction loans in Texas</a></li>
 <li><a href="/blog/mortgage-denied-second-opinion.html">When a mortgage second opinion makes sense</a></li>
+</ul>
+</div>
+</section>
+<section class="u-section" id="guide-details" aria-labelledby="guide-details-heading">
+<div class="u-container">
+<h2 id="guide-details-heading">How lenders read business tax returns</h2>
+<h3>Start with the right returns</h3>
+<p>A sole proprietor may report income on Schedule C. A partnership or S corporation may issue a Schedule K-1 and file a separate business return. The lender checks which business produced the income, the borrower’s ownership, and whether the same earnings are being counted twice.</p>
+<h3>Reconcile profit with access to cash</h3>
+<p>A partner can report a share of profit without receiving the same amount in cash. Distribution records may show that the income is available. Where program rules allow it, the lender may review working capital and other evidence that the business can support a withdrawal.</p>
+<h3>Compare the last full year with recent activity</h3>
+<p>A newer business, a recent ownership change, or a large decline can require more explanation. Keep a current profit and loss statement, prior experience in the same line of work, and records for one-time expenses or changes in pay.</p>
+<h3>Illustrative example</h3>
+<p>A consultant receives wages and a year-end distribution from an S corporation. The review starts with the pay records, personal return, business return, and K-1 together. The lender then checks the history of distributions and whether using business cash for closing would change the business’s ability to operate.</p>
+<h3>Further reading</h3>
+<ul>
+<li><a href="/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html">Self-employed income calculation guide</a></li>
 </ul>
 </div>
 </section>
@@ -565,9 +587,15 @@ body:has(.statewide-self-employed) .advisory-contact-bar { display: none !import
 <summary><h3>Can K-1 income help qualify for a mortgage?</h3></summary>
 <div class="u-faq-answer"><p>It can, depending on the program. A lender may review the ownership share, the business’s ability to distribute funds, and the borrower’s access to the income. A K-1 by itself may not be enough.</p></div>
 </details>
+<details class="u-faq-item">
+<summary><h3>Can income from more than one business count?</h3></summary>
+<div class="u-faq-answer"><p>Possibly. A lender may request returns and ownership records for each entity and account for losses, transfers, and distributions when calculating qualifying income.</p></div>
+</details>
 </div>
 </div>
 </section>
+</div>
+</div>
 </main>
 <footer class="site-footer" id="site-footer">
   <div class="container">
