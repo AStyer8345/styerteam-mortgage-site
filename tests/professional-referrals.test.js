@@ -23,13 +23,15 @@ test('professional referral cluster exposes complete metadata and safe Texas lic
 });
 
 test('professional forms collect routing metadata and protect sensitive data', () => {
-  for (const page of pages.filter((page) => !page.includes('case-studies'))) {
+  for (const page of pages.filter((page) => !page.includes('case-studies') && page !== 'reverse-mortgage-texas.html')) {
     const html = fs.readFileSync(page, 'utf8');
     assert.match(html, /class="professional-referral-form"/, page);
     assert.match(html, /name="property_state"/, page);
     assert.match(html, /name="scenario_category"/, page);
     assert.match(html, /Social Security|sensitive information/, page);
   }
+  const reverseGuide = fs.readFileSync('reverse-mortgage-texas.html', 'utf8');
+  assert.match(reverseGuide, /href="\/reverse-mortgage-financial-advisors-texas\.html"/);
   const script = fs.readFileSync('js/professional-referrals.js', 'utf8');
   assert.match(script, /\.netlify\/functions\/lead-intake/);
   assert.match(script, /generate_lead/);

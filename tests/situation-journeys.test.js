@@ -4,6 +4,17 @@ const fs = require('node:fs');
 const { makePayload, capture } = require('../situation-journeys.js');
 const journeys = require('./fixtures/situation-journeys.json');
 
+test('contact intake preserves borrower notes alongside fixed scenario context', () => {
+  const data = new URLSearchParams({
+    'form-name': 'contact',
+    situation: 'One-time-close construction',
+    message: 'Comparing quotes before selecting a builder',
+  });
+  const payload = makePayload(data, [], 'construction', 'https://styerteam.com/one-time-close-construction-loan-texas.html');
+  assert.match(payload.situation, /Additional context: One-time-close construction/);
+  assert.match(payload.situation, /What I am trying to accomplish: Comparing quotes before selecting a builder/);
+});
+
 test('all five journeys retain intent and every initial answer in the existing intake contract', () => {
   for (const journey of journeys) {
     const data = new FormData();

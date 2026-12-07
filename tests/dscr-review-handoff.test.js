@@ -11,16 +11,17 @@ test('investor review page can read the calculator handoff', () => {
   assert.ok(analysisAt > -1 && journeyAt > analysisAt, 'analysis.js must load before the journey script');
   assert.match(html, /href="\/review-intake\.css"/);
   assert.match(html, /id="quick-options"[^>]*calculator-review|class="[^"]*calculator-review/);
-  const formStart = html.lastIndexOf('<form', html.indexOf('id="form-investment-property-scenario"'));
+  const formStart = html.lastIndexOf('<form', html.indexOf('id="form-quick-investor-loans"'));
   const form = html.slice(formStart, html.indexOf('</form>', formStart));
-  assert.match(form, /action="\/thank-you"/);
+  assert.match(form, /action="\/contact-thank-you.html"/);
   assert.match(form, /netlify-honeypot="bot-field"/);
   assert.match(form, /name="bot-field"/);
-  assert.match(form, /name="form-name" type="hidden" value="investment-property-scenario"|name="form-name"[^>]*value="investment-property-scenario"/);
-  for (const name of ['loan_goal', 'income_type', 'readiness', 'property_value', 'down_payment', 'monthly_rent', 'first_name', 'last_name', 'email', 'phone', 'situation', 'tcpa_consent', 'inquiry_id', 'intent']) {
+  assert.match(form, /name="form-name" type="hidden" value="contact"|name="form-name"[^>]*value="contact"/);
+  for (const name of ['loan_goal', 'message', 'first_name', 'last_name', 'email', 'phone', 'situation', 'tcpa_consent', 'inquiry_id', 'intent']) {
     assert.match(form, new RegExp(`name="${name}"`), name);
   }
-  assert.match(html, /No hard credit pull/);
+  assert.match(html, /does not trigger a credit check/);
+  assert.equal((html.match(/<form\b/g) || []).length, 1);
   assert.match(fs.readFileSync('review-intake.css', 'utf8'), /text-transform:\s*none/);
 });
 

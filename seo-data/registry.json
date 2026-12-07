@@ -4,20 +4,11 @@
   "pages": [
     {
       "url": "https://styermortgage.com/buy-before-you-sell-austin.html",
-      "intent": "buy before you sell austin",
-      "queryGroup": "buy before you sell austin",
+      "intent": "buying before selling a home in texas",
+      "queryGroup": "buying before selling a home in texas",
       "pageType": "resource",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-11",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/resources/mortgage-options-for-business-owners.html",
-      "intent": "mortgage options for business owners",
-      "queryGroup": "mortgage options for business owners",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -35,7 +26,7 @@
       "queryGroup": "products",
       "pageType": "resource",
       "owner": "Adam Styer",
-      "reviewed": null,
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -283,182 +274,119 @@
     },
     {
       "url": "https://styermortgage.com/loans/conventional.html",
-      "intent": "conventional",
-      "queryGroup": "conventional",
+      "intent": "conventional mortgages in texas",
+      "queryGroup": "conventional mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-08-14",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/loans/fha.html",
-      "intent": "fha",
-      "queryGroup": "fha",
+      "intent": "fha mortgages in texas",
+      "queryGroup": "fha mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-08-14",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/loans/va.html",
-      "intent": "va",
-      "queryGroup": "va",
+      "intent": "va home loans in texas",
+      "queryGroup": "va home loans in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-04-06",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/loans/jumbo.html",
-      "intent": "jumbo",
-      "queryGroup": "jumbo",
+      "intent": "jumbo mortgages in texas",
+      "queryGroup": "jumbo mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-05-29",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/loans/construction.html",
-      "intent": "construction",
-      "queryGroup": "construction",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-08-28",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/loans/investment.html",
-      "intent": "investment",
-      "queryGroup": "investment",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-02-25",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/loans/refinance.html",
-      "intent": "refinance",
-      "queryGroup": "refinance",
+      "intent": "mortgage refinancing in texas",
+      "queryGroup": "mortgage refinancing in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-13",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/dscr-loan-austin-tx.html",
-      "intent": "dscr loan austin",
-      "queryGroup": "dscr loan austin",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-09-16",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/non-qm-loans.html",
-      "intent": "non qm loans",
-      "queryGroup": "non qm loans",
+      "intent": "non-qm mortgages in texas",
+      "queryGroup": "non-qm mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-13",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/dscr-loans-texas.html",
-      "intent": "dscr loans",
-      "queryGroup": "dscr loans",
+      "intent": "dscr loans in texas",
+      "queryGroup": "dscr loans in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-05-05",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/dscr-loans-fredericksburg-tx.html",
-      "intent": "dscr loans fredericksburg",
-      "queryGroup": "dscr loans fredericksburg",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": null,
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/dscr-loans-dripping-springs.html",
-      "intent": "dscr loans dripping springs",
-      "queryGroup": "dscr loans dripping springs",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": null,
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/bank-statement-loans.html",
-      "intent": "bank statement loans",
-      "queryGroup": "bank statement loans",
+      "intent": "bank statement loans in texas",
+      "queryGroup": "bank statement loans in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/high-net-worth-mortgage.html",
-      "intent": "high net worth mortgage",
-      "queryGroup": "high net worth mortgage",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/investor-loans.html",
-      "intent": "investor loans",
-      "queryGroup": "investor loans",
+      "intent": "investment property loans in texas",
+      "queryGroup": "investment property loans in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": null,
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/asset-depletion-mortgage-texas.html",
-      "intent": "asset depletion mortgage",
-      "queryGroup": "asset depletion mortgage",
+      "intent": "asset utilization mortgages in texas",
+      "queryGroup": "asset utilization mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/k1-income-mortgage-austin.html",
-      "intent": "k1 income mortgage austin",
-      "queryGroup": "k1 income mortgage austin",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-08-14",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/1099-only-mortgage-texas.html",
-      "intent": "1099 only mortgage",
-      "queryGroup": "1099 only mortgage",
+      "intent": "1099-only mortgages in texas",
+      "queryGroup": "1099-only mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-07-24",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/p-and-l-mortgage-texas.html",
-      "intent": "p and l mortgage",
-      "queryGroup": "p and l mortgage",
+      "intent": "profit-and-loss statement mortgages in texas",
+      "queryGroup": "profit-and-loss statement mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-05-17",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
       "url": "https://styermortgage.com/one-time-close-construction-loan-texas.html",
-      "intent": "one time close construction loan",
-      "queryGroup": "one time close construction loan",
+      "intent": "one-time-close construction loans in texas",
+      "queryGroup": "one-time-close construction loans in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-08-28",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -490,11 +418,11 @@
     },
     {
       "url": "https://styermortgage.com/reverse-mortgage-texas.html",
-      "intent": "reverse mortgage",
-      "queryGroup": "reverse mortgage",
+      "intent": "reverse mortgages in texas",
+      "queryGroup": "reverse mortgages in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-08-30",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -530,7 +458,7 @@
       "queryGroup": "self employed mortgage texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -589,11 +517,11 @@
     },
     {
       "url": "https://styermortgage.com/first-time-home-buyer.html",
-      "intent": "first time home buyer",
-      "queryGroup": "first time home buyer",
+      "intent": "first-time homebuyer loans in texas",
+      "queryGroup": "first-time homebuyer loans in texas",
       "pageType": "resource",
       "owner": "Adam Styer",
-      "reviewed": null,
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
@@ -1390,11 +1318,11 @@
     },
     {
       "url": "https://styermortgage.com/home-equity-loans-texas.html",
-      "intent": "home equity loans",
-      "queryGroup": "home equity loans",
+      "intent": "home equity loans and helocs in texas",
+      "queryGroup": "home equity loans and helocs in texas",
       "pageType": "service",
       "owner": "Adam Styer",
-      "reviewed": "2026-09-16",
+      "reviewed": "2026-12-07",
       "consolidationStatus": "canonical"
     },
     {
