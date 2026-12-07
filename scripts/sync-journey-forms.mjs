@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import fields from './journey-fields.cjs';
-const pages=[['get-preapproved.html','general','Not Sure Yet','No special circumstance'],['scenario.html','general','Not Sure Yet','No special circumstance'],['refinance-quote.html','refinance','Refinance','No special circumstance'],['mortgage-for-business-owners-austin.html','business_owner','Not Sure Yet','Self-employed / business owner'],['investor-loans.html','investment','Invest','Rental income'],['buy-before-you-sell-austin.html','move_up','Buy before selling','No special circumstance']];
+const pages=[['get-preapproved.html','general','Not Sure Yet','No special circumstance'],['scenario.html','general','Not Sure Yet','No special circumstance'],['refinance-quote.html','refinance','Refinance','No special circumstance'],['investor-loans.html','investment','Invest','Rental income'],['buy-before-you-sell-austin.html','move_up','Buy before selling','No special circumstance']];
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 for(const [file,intent,goal,situation] of pages){
  let html=fs.readFileSync(file,'utf8');

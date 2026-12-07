@@ -378,11 +378,6 @@
       "statusCode": 301
     },
     {
-      "source": "/mortgage-for-business-owners-austin",
-      "destination": "/mortgage-for-business-owners-austin.html",
-      "statusCode": 301
-    },
-    {
       "source": "/investor-loans",
       "destination": "/investor-loans.html",
       "statusCode": 301
@@ -2368,13 +2363,23 @@
       "statusCode": 301
     },
     {
+      "source": "/mortgage-for-business-owners-austin.html",
+      "destination": "/self-employed-mortgage-austin.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/mortgage-for-business-owners-austin",
+      "destination": "/self-employed-mortgage-austin.html",
+      "statusCode": 301
+    },
+    {
       "source": "/resources/detailed-guides/mortgage-for-business-owners-austin.html",
-      "destination": "/mortgage-for-business-owners-austin.html",
+      "destination": "/self-employed-mortgage-austin.html",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/mortgage-for-business-owners-austin",
-      "destination": "/mortgage-for-business-owners-austin.html",
+      "destination": "/self-employed-mortgage-austin.html",
       "statusCode": 301
     },
     {
