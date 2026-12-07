@@ -322,11 +322,15 @@ function initNavigation() {
 // 3. ACCORDION FUNCTIONALITY
 // ========================================================================
 
+function accordionPanel(button) {
+  return (button.closest('.accordion-heading') || button).nextElementSibling;
+}
+
 function initAccordion() {
   // Generate unique IDs for ARIA relationships
   document.querySelectorAll('.accordion').forEach((accordion, aIdx) => {
     accordion.querySelectorAll('.accordion-button').forEach((button, bIdx) => {
-      const panel = button.nextElementSibling;
+      const panel = accordionPanel(button);
       if (!panel) return;
 
       const id = panel.id || `accordion-${aIdx}-panel-${bIdx}`;
@@ -354,8 +358,9 @@ function initAccordion() {
         if (btn !== button) {
           btn.classList.remove('active');
           btn.setAttribute('aria-expanded', 'false');
-          btn.nextElementSibling.classList.remove('active');
-          btn.nextElementSibling.hidden = true;
+          const panel = accordionPanel(btn);
+          panel.classList.remove('active');
+          panel.hidden = true;
         }
       });
     }
@@ -363,8 +368,9 @@ function initAccordion() {
     // Toggle current item
     button.classList.toggle('active', !isActive);
     button.setAttribute('aria-expanded', String(!isActive));
-    button.nextElementSibling.classList.toggle('active', !isActive);
-    button.nextElementSibling.hidden = isActive;
+    const panel = accordionPanel(button);
+    panel.classList.toggle('active', !isActive);
+    panel.hidden = isActive;
   });
 
   // Keyboard navigation within accordions
@@ -401,7 +407,8 @@ function revealAnchorTarget(target) {
   for (let parent = target; parent; parent = parent.parentElement) {
     if (parent.tagName === 'DETAILS') parent.open = true;
     if (parent.classList.contains('accordion-content')) {
-      const button = parent.previousElementSibling;
+      const trigger = parent.previousElementSibling;
+      const button = trigger?.matches('.accordion-heading') ? trigger.querySelector('.accordion-button') : trigger;
       parent.hidden = false;
       parent.classList.add('active');
       if (button && button.classList.contains('accordion-button')) {
@@ -411,11 +418,12 @@ function revealAnchorTarget(target) {
     }
   }
   const button = target.closest('.accordion-button');
-  if (button && button.nextElementSibling) {
+  const panel = button && accordionPanel(button);
+  if (panel) {
     button.classList.add('active');
     button.setAttribute('aria-expanded', 'true');
-    button.nextElementSibling.hidden = false;
-    button.nextElementSibling.classList.add('active');
+    panel.hidden = false;
+    panel.classList.add('active');
   }
 }
 
