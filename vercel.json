@@ -398,6 +398,11 @@
       "statusCode": 301
     },
     {
+      "source": "/dscr-loan-austin-tx",
+      "destination": "/dscr-loan-austin-tx.html",
+      "statusCode": 301
+    },
+    {
       "source": "/mortgage-pre-approval-austin",
       "destination": "/mortgage-pre-approval-austin.html",
       "statusCode": 301
@@ -2400,16 +2405,6 @@
     {
       "source": "/dscr-loans-fredericksburg-tx",
       "destination": "/dscr-loans-texas.html#fredericksburg",
-      "statusCode": 301
-    },
-    {
-      "source": "/dscr-loan-austin-tx.html",
-      "destination": "/dscr-loans-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/dscr-loan-austin-tx",
-      "destination": "/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
