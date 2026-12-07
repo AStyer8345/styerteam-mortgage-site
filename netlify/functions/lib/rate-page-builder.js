@@ -1,7 +1,7 @@
 const { articleSchema } = require('./business-schema');
 const { refineLongform } = require('./refine-longform');
 const { siteOrigin } = require('../../../scripts/site-origin.cjs');
-const { mortgageMenu } = require('./mortgage-menu');
+const { compactMortgageMenu } = require('./mortgage-menu');
 /**
  * Builds a full HTML page for /rates/ from rate data + AI commentary.
  * The rate table is the star — built server-side, not by the AI.

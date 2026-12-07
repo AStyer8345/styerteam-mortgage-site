@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import mortgageMenuModule from '../netlify/functions/lib/mortgage-menu.js';
 
-const { mortgageMenu } = mortgageMenuModule;
+const { mortgageMenu, compactMortgageMenu } = mortgageMenuModule;
 
 const root = process.cwd();
 const checkOnly = process.argv.includes('--check');
@@ -32,7 +32,8 @@ function replaceMortgageMenu(items) {
     depth += token[0] === '</li>' ? -1 : 1;
     if (depth === 0) {
       const end = start + token.index + token[0].length;
-      return items.slice(0, start) + mortgageMenu + items.slice(end);
+      const menu = items.slice(start, end).includes('nav-mega-item') ? mortgageMenu : compactMortgageMenu;
+      return items.slice(0, start) + menu + items.slice(end);
     }
   }
   throw new Error('Mortgage Options menu is missing a closing list item');

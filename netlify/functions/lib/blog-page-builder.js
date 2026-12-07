@@ -1,7 +1,7 @@
 const { stringifyBusinessGraph } = require('./business-schema');
 const { refineLongform } = require('./refine-longform');
 const { siteOrigin } = require('../../../scripts/site-origin.cjs');
-const { mortgageMenu } = require('./mortgage-menu');
+const { compactMortgageMenu } = require('./mortgage-menu');
 /**
  * Builds a full SEO-optimized HTML page for /blog/ from AI-generated content.
  * Unlike page-builder.js (used for /updates/), this version:

@@ -38,9 +38,11 @@ const columns = [
   ],
 ];
 
+const renderLinks = links => links.map(([url, label]) => `<li><a href="${url}">${label}</a></li>`).join('\n');
+
 const renderColumn = groups => '<div class="nav-mega-col">\n' + groups.map(([heading, links], index) => {
   const spacing = index ? ' style="margin-top: 14px;"' : '';
-  const items = links.map(([url, label]) => `<li><a href="${url}">${label}</a></li>`).join('\n');
+  const items = renderLinks(links);
   return `<span class="nav-mega-title"${spacing}>${heading}</span>\n<ul>\n${items}\n</ul>`;
 }).join('\n') + '\n</div>';
 
@@ -56,4 +58,12 @@ ${columns.map(renderColumn).join('\n')}
 </div>
 </li>`;
 
-module.exports = { mortgageMenu };
+// The server-generated article templates use the compact dropdown styles.
+const compactLinks = columns.flatMap(column => column.flatMap(([, links]) => links));
+const compactMortgageMenu = `<li class="nav-has-dropdown"><a href="/products.html">Mortgage Options</a>
+<ul class="nav-dropdown" style="max-height: 65vh; overflow-y: auto;">
+${renderLinks([...compactLinks, ['/products.html', 'View All Mortgage Options']])}
+</ul>
+</li>`;
+
+module.exports = { mortgageMenu, compactMortgageMenu };

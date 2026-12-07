@@ -1,7 +1,7 @@
 const { stringifyBusinessGraph } = require('./business-schema');
 const { refineLongform } = require('./refine-longform');
 const { siteOrigin } = require('../../../scripts/site-origin.cjs');
-const { mortgageMenu } = require('./mortgage-menu');
+const { compactMortgageMenu } = require('./mortgage-menu');
 /**
  * Builds a full SEO-optimized HTML page for /realtor-updates/ from AI-generated content.
  * Parallel to blog-page-builder.js but targeted at realtors:
