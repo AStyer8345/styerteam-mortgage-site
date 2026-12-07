@@ -47,3 +47,21 @@ test('unpackaged referenced assets fail the build', () => fixture(({put, run}) =
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /Public asset missing from package/);
 }));
+test('adds Contact to the shared header once and preserves logo-only headers', () => fixture(({root, put, run}) => {
+  const contact = '<li><a href="/contact.html">Contact</a></li>';
+  const phone = '<li class="nav-phone-li"><a href="tel:+15129566010">Call</a></li>';
+  const shared = `<header><nav><ul class="nav-links">${phone}</ul></nav></header>`;
+  const withContact = shared.replace(phone, contact + phone);
+  const logoOnly = shared.replace('<header>', '<header class="lp-header">');
+  put('products.html', shared);
+  put('about.html', withContact);
+  put('thank-you.html', logoOnly);
+  execFileSync('git', ['add', 'products.html', 'about.html', 'thank-you.html'], { cwd: root });
+
+  const result = run();
+  assert.equal(result.status, 0, result.stderr);
+  const published = name => fs.readFileSync(path.join(root, '.site-dist', name), 'utf8');
+  assert.equal(published('products.html'), shared.replace(phone, contact + '\n' + phone));
+  assert.equal(published('about.html'), withContact);
+  assert.equal(published('thank-you.html'), logoOnly);
+}));

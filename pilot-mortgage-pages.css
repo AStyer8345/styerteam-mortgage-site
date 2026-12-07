@@ -1,0 +1,286 @@
+/* The form follows the first section in document order at every width. */
+.pilot-layout {
+  --pilot-header-offset: 88px;
+  width: 100%;
+}
+
+.pilot-intro,
+.pilot-first,
+.pilot-rest,
+.pilot-contact {
+  min-width: 0;
+}
+
+body.simple .pilot-layout .u-hero .pilot-answer {
+  color: var(--color-white);
+  font-size: clamp(1.0625rem, 1.7vw, 1.25rem);
+  line-height: 1.55;
+  margin: 0 0 var(--spacing-lg);
+}
+
+body.simple .pilot-layout .u-hero .u-hero-byline,
+body.simple .pilot-layout .u-hero .u-hero-reviewed {
+  display: block !important;
+}
+
+body.simple .pilot-layout .u-hero > .container .u-hero-inner {
+  text-align: left !important;
+}
+
+body.simple .pilot-layout .u-hero > .container .u-hero-lead {
+  margin-inline: 0 !important;
+}
+
+body.simple .pilot-layout .u-hero > .container .u-hero-actions {
+  justify-content: start !important;
+}
+
+.pilot-layout .pilot-dscr-intro .u-metrics-stack {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)) !important;
+}
+
+.pilot-contact {
+  margin: var(--spacing-xl) auto;
+  width: min(100% - 2rem, 40rem);
+  scroll-margin-top: var(--pilot-anchor-offset, var(--pilot-header-offset));
+}
+
+.pilot-form-anchor,
+#scenario-review.pilot-form-anchor {
+  display: block;
+  scroll-margin-top: var(--pilot-anchor-offset, var(--pilot-header-offset));
+}
+
+.pilot-contact-card {
+  scroll-margin-top: var(--pilot-anchor-offset, var(--pilot-header-offset));
+  background: var(--color-white);
+  border: 1px solid var(--simple-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: clamp(1rem, 2.25vw, 1.75rem);
+}
+
+body.simple main .pilot-contact-card h2 {
+  font: 700 clamp(1.45rem, 2.3vw, 1.8rem)/1.15 var(--pwe-serif) !important;
+  max-width: none;
+  margin: 0 0 .25rem !important;
+}
+
+.pilot-contact-intro {
+  color: var(--simple-text);
+  margin: 0 0 var(--spacing-md);
+}
+
+.pilot-contact-card :is(.personal-form-note, .pilot-form-notes, .u-form-footer-note) {
+  color: var(--simple-text);
+  font-size: .875rem;
+  line-height: 1.45;
+  margin: var(--spacing-sm) 0;
+}
+
+.pilot-contact-card fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+body.simple .pilot-contact-card :is(.u-form-grid, .journey-fields, .name-split) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .625rem;
+}
+
+.pilot-contact-card :is(.journey-full, .u-form-full, .personal-support, .u-form-consent, .u-form-submit) {
+  grid-column: 1 / -1;
+}
+
+.pilot-contact-card .journey-field:has(input[type="tel"]) {
+  grid-column: auto;
+}
+
+.pilot-contact-card .personal-support {
+  margin: 0;
+  padding: .25rem 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: var(--simple-ink);
+}
+
+body.advisory-site main .pilot-contact-card details.personal-support > summary {
+  justify-content: start;
+  gap: .375rem;
+  font-size: .8125rem;
+}
+
+.pilot-contact-card :is(input:not([type="checkbox"]):not([type="hidden"]), textarea, select) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: .5rem .625rem;
+  color: var(--simple-ink);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.pilot-contact-card textarea[rows] {
+  height: 4.25rem;
+  min-height: 4.25rem;
+  resize: vertical;
+}
+
+body.simple .pilot-contact-card form label:not(.u-form-consent, .journey-consent) {
+  margin-bottom: .25rem;
+  font-size: .8125rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+body.simple .pilot-contact-card .journey-hint {
+  margin: .25rem 0 0;
+}
+
+body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+  margin: var(--spacing-xs) 0;
+  padding: 0;
+  text-align: left;
+}
+
+body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent),
+body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) span {
+  color: var(--simple-text) !important;
+  font-size: .8125rem;
+  line-height: 1.45;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.pilot-contact-card input[type="checkbox"] {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  min-height: 0;
+  margin: .125rem 0 0;
+}
+
+body.simple .pilot-contact-card button[type="submit"] {
+  width: 100%;
+  min-height: 44px;
+  margin: var(--spacing-xs) 0 0;
+  padding: .625rem .75rem;
+  color: var(--simple-ink) !important;
+  background: var(--simple-accent) !important;
+  border: 1px solid var(--simple-accent);
+  border-radius: var(--radius-md);
+  font-size: .9375rem;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.pilot-mobile-actions {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .pilot-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "intro contact"
+      "first contact"
+      "rest contact";
+    gap: 0 clamp(1rem, 2vw, 2rem);
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 3vw, 2.5rem);
+  }
+
+  .pilot-intro { grid-area: intro; }
+  .pilot-first { grid-area: first; }
+  .pilot-rest { grid-area: rest; }
+
+  .pilot-contact {
+    grid-area: contact;
+    position: sticky;
+    top: var(--pilot-header-offset);
+    align-self: start;
+    width: 100%;
+    margin: var(--spacing-xl) 0;
+  }
+
+  .pilot-contact-card {
+    max-height: calc(100dvh - var(--pilot-header-offset) - 1rem);
+    overflow-y: auto;
+    scroll-padding: 1rem;
+  }
+
+  .pilot-layout :is(.simple-flip-grid, .u-grid-2x2.simple-flip-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .pilot-layout {
+    --pilot-anchor-offset: 56px;
+  }
+
+  body:has(.pilot-layout) {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+
+  body:has(.pilot-layout) :is(.advisory-contact-bar, .sticky-mobile-bar) {
+    display: none !important;
+  }
+
+  .pilot-mobile-actions {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--spacing-sm);
+    background: var(--simple-ink);
+    padding: .5rem var(--spacing-md) calc(.5rem + env(safe-area-inset-bottom));
+  }
+
+  .pilot-mobile-actions a {
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    border: 1px solid var(--color-white);
+    border-radius: var(--radius-md);
+    color: var(--color-white);
+    font-size: .9375rem;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: .375rem;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .pilot-mobile-actions a:first-child {
+    background: var(--simple-accent);
+    border-color: var(--simple-accent);
+    color: var(--simple-ink);
+  }
+
+  body:has(.pilot-layout) .mortgage-assistant {
+    bottom: calc(4.5rem + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 768px) {
+  .pilot-layout {
+    --pilot-anchor-offset: 0px;
+  }
+}

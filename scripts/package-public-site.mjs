@@ -66,6 +66,19 @@ function redactAnalyticsLocation() {
 
 const analyticsPrivacyTags = `<meta name="referrer" content="strict-origin"><script>(${redactAnalyticsLocation.toString()})();</script>`;
 const analyticsTags = `${analyticsPrivacyTags}<script defer src="/${analyticsAsset}"></script>`;
+
+function addHeaderContactLink(html) {
+  return html.replace(/<header\b[^>]*>[\s\S]*?<\/header>/i, header => {
+    const openingTag = header.slice(0, header.indexOf('>'));
+    if (/\blp-header\b/i.test(openingTag)) return header;
+
+    return header.replace(/<ul class="nav-links"[^>]*>[\s\S]*?<\/nav>/i, navigation => {
+      if (/<li>\s*<a href="\/contact\.html"[^>]*>Contact<\/a>\s*<\/li>/i.test(navigation)) return navigation;
+      return navigation.replace('<li class="nav-phone-li">', '<li><a href="/contact.html">Contact</a></li>\n<li class="nav-phone-li">');
+    });
+  });
+}
+
 for (const file of files.filter(file => file.endsWith('.html'))) {
   const html = fs.readFileSync(path.join(root, file), 'utf8');
   const assets = html.matchAll(/<(?:script|link|img|source)\b[^>]*?\b(?:src|href)=["']([^"']+)["']/gi);
@@ -83,7 +96,7 @@ for (const file of files) {
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const source = path.join(root, file);
   if (file.endsWith('.html')) {
-    let html = fs.readFileSync(source, 'utf8');
+    let html = addHeaderContactLink(fs.readFileSync(source, 'utf8'));
     if (/\bhref=["'](?:[^"']*\/)?simple\.css(?:\?[^"']*)?["']/i.test(html)) {
       html = html.replace(
         /<li>\s*<a class="nav-prominent-link" href="\/blog\.html">Blog &amp; Market Updates<\/a>\s*<\/li>/,
