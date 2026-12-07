@@ -302,7 +302,7 @@ function initNavigation() {
 
   // Smooth scroll for anchor links (event delegation on document)
   document.addEventListener('click', (e) => {
-    const anchor = e.target.closest('a[href^="#"]');
+    const anchor = e.target.closest('a[href^="#"]:not([data-native-anchor])');
     if (!anchor) return;
 
     const href = anchor.getAttribute('href');
