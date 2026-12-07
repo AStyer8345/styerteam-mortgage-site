@@ -45,7 +45,7 @@ test('cash-out FAQ markup matches visible answers and retains established form c
  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
  const faq=graph.find(n=>n['@type']==='FAQPage');
  const decode=s=>s.replace(/&amp;/g,'&').replace(/&#x27;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
- const visibleAnswers = [...html.matchAll(/<details class="u-faq-item"[^>]*>\s*<summary>([^<]*)<\/summary>\s*<div class="u-faq-answer">\s*<p>([^<]*)<\/p>/g)];
+ const visibleAnswers = [...html.matchAll(/<details class="u-faq-item"[^>]*>\s*<summary><h3>([^<]*)<\/h3><\/summary>\s*<div class="u-faq-answer">\s*<p>([^<]*)<\/p>/g)];
  assert.deepEqual(visibleAnswers.map(m=>[decode(m[1]),decode(m[2])]),faq.mainEntity.map(q=>[q.name,q.acceptedAnswer.text]));
  for(const token of ['name="contact"','name="inquiry_id"','name="email" required','name="tcpa_consent" required','name="utm_source"','name="first_touch_page"','name="self_reported_source"','/situation-journeys.js','/assets/utm.js','GTM-PQQ6PGLR'])assert.ok(html.includes(token),token);
  assert.equal((html.match(/<h1\b/g)||[]).length,1);

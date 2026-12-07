@@ -34,7 +34,7 @@ function headings(html) {
   }));
 }
 
-test('the business-owner page has one dark footer with the licensing notice, and USDA has a honeypot', () => {
+test('the business-owner page has one dark footer with the licensing notice, and the USDA contact form has a honeypot', () => {
   const page = fs.readFileSync('resources/mortgage-options-for-business-owners.html', 'utf8');
   const body = page.split('</body>')[0];
   assert.equal((body.match(/<footer\b/g) || []).length, 1);
@@ -45,7 +45,7 @@ test('the business-owner page has one dark footer with the licensing notice, and
   assert.match(body, /facebook\.com\/StyerTeam\//);
   assert.doesNotMatch(body, /site-footer-details/);
   const usda = fs.readFileSync('loans/usda.html', 'utf8');
-  assert.match(usda, /<form[^>]*id="hero-quick-form"[^>]*netlify-honeypot="bot-field"/);
+  assert.match(usda, /<form[^>]*id="form-quick-loans-usda"[^>]*netlify-honeypot="bot-field"/);
   assert.match(usda, /name="bot-field"/);
 });
 

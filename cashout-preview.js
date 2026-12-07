@@ -12,9 +12,7 @@
   const read=()=>Object.fromEntries(core.inputKeys.map(k=>[k,calc.elements[k].value]));
   function storageWrite(snapshot){try{if(snapshot)sessionStorage.setItem(key,JSON.stringify(snapshot));else sessionStorage.removeItem(key);}catch(_){byId('cashout-storage-note').hidden=false;}}
   function context(){
-    // makePayload prioritizes situation over message. Include the visitor's notes explicitly.
-    const notes=inquiry.elements.message.value.trim();
-    inquiry.elements.situation.value='Texas rental cash-out review'+(attached&&latest?'\nCash-out estimate snapshot (illustration only): '+JSON.stringify(latest):'')+(notes?'\nBorrower notes: '+notes:'');
+    inquiry.elements.situation.value='Texas rental cash-out review'+(attached&&latest?'\nCash-out estimate snapshot (illustration only): '+JSON.stringify(latest):'');
   }
   function review(){
     const panel=byId('cashout-carried'), list=byId('cashout-assumptions');
@@ -51,7 +49,6 @@
   }
   function focus(id){const target=byId(id);target.focus({preventScroll:true});target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
   calc.addEventListener('input',update);calc.addEventListener('change',update);calc.addEventListener('submit',e=>e.preventDefault());
-  inquiry.elements.message.addEventListener('input',context);
   byId('cashout-carry').addEventListener('click',()=>{update();if(!latest)return;attached=true;storageWrite(latest);review();focus('review');});
   byId('cashout-edit').addEventListener('click',()=>focus('calculator'));
   byId('cashout-remove').addEventListener('click',()=>{attached=false;storageWrite(null);review();byId('cashout-review-status').textContent='Estimate removed. Your inquiry can continue without these numbers.';});

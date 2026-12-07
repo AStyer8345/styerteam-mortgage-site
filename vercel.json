@@ -168,16 +168,6 @@
       "statusCode": 301
     },
     {
-      "source": "/loans/construction",
-      "destination": "/loans/construction.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/loans/investment",
-      "destination": "/loans/investment.html",
-      "statusCode": 301
-    },
-    {
       "source": "/loans/refinance",
       "destination": "/loans/refinance.html",
       "statusCode": 301
@@ -373,18 +363,8 @@
       "statusCode": 301
     },
     {
-      "source": "/k1-income-mortgage-austin",
-      "destination": "/k1-income-mortgage-austin.html",
-      "statusCode": 301
-    },
-    {
       "source": "/investor-loans",
       "destination": "/investor-loans.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/high-net-worth-mortgage",
-      "destination": "/high-net-worth-mortgage.html",
       "statusCode": 301
     },
     {
@@ -415,11 +395,6 @@
     {
       "source": "/one-time-close-construction-loans-texas-hill-country.html",
       "destination": "/one-time-close-construction-loan-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/dscr-loan-austin-tx",
-      "destination": "/dscr-loan-austin-tx.html",
       "statusCode": 301
     },
     {
@@ -684,12 +659,12 @@
     },
     {
       "source": "/dscr-loans-central-texas",
-      "destination": "/dscr-loan-austin-tx.html",
+      "destination": "/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
       "source": "/dscr-loans-central-texas.html",
-      "destination": "/dscr-loan-austin-tx.html",
+      "destination": "/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
@@ -849,7 +824,7 @@
     },
     {
       "source": "/construction",
-      "destination": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
       "statusCode": 301
     },
     {
@@ -904,7 +879,7 @@
     },
     {
       "source": "/homestyle-purchase",
-      "destination": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
       "statusCode": 301
     },
     {
@@ -989,7 +964,7 @@
     },
     {
       "source": "/homestyle-refinance",
-      "destination": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
       "statusCode": 301
     },
     {
@@ -1603,41 +1578,6 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/detailed-guides/loans-construction",
-      "destination": "/resources/detailed-guides/loans-construction.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/detailed-guides/loans-conventional",
-      "destination": "/resources/detailed-guides/loans-conventional.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/detailed-guides/loans-fha",
-      "destination": "/resources/detailed-guides/loans-fha.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/detailed-guides/loans-investment",
-      "destination": "/resources/detailed-guides/loans-investment.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/detailed-guides/loans-refinance",
-      "destination": "/resources/detailed-guides/loans-refinance.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/detailed-guides/loans-va",
-      "destination": "/resources/detailed-guides/loans-va.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/mortgage-options-for-business-owners",
-      "destination": "/resources/mortgage-options-for-business-owners.html",
-      "statusCode": 301
-    },
-    {
       "source": "/reverse-mortgage-financial-advisors-texas",
       "destination": "/reverse-mortgage-financial-advisors-texas.html",
       "statusCode": 301
@@ -1929,22 +1869,22 @@
     },
     {
       "source": "/construction-loans/",
-      "destination": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
       "statusCode": 301
     },
     {
       "source": "/construction-loans",
-      "destination": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
       "statusCode": 301
     },
     {
       "source": "/investment-property-loans/",
-      "destination": "/loans/investment.html",
+      "destination": "/investor-loans.html",
       "statusCode": 301
     },
     {
       "source": "/investment-property-loans",
-      "destination": "/loans/investment.html",
+      "destination": "/investor-loans.html",
       "statusCode": 301
     },
     {
@@ -2264,32 +2204,32 @@
     },
     {
       "source": "/resources/detailed-guides/dscr-loan-austin-tx.html",
-      "destination": "/dscr-loan-austin-tx.html",
+      "destination": "/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/dscr-loan-austin-tx",
-      "destination": "/dscr-loan-austin-tx.html",
+      "destination": "/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/dscr-loans-dripping-springs.html",
-      "destination": "/dscr-loan-austin-tx.html#dripping-springs",
+      "destination": "/dscr-loans-texas.html#dripping-springs",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/dscr-loans-dripping-springs",
-      "destination": "/dscr-loan-austin-tx.html#dripping-springs",
+      "destination": "/dscr-loans-texas.html#dripping-springs",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/dscr-loans-fredericksburg-tx.html",
-      "destination": "/dscr-loan-austin-tx.html#fredericksburg",
+      "destination": "/dscr-loans-texas.html#fredericksburg",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/dscr-loans-fredericksburg-tx",
-      "destination": "/dscr-loan-austin-tx.html#fredericksburg",
+      "destination": "/dscr-loans-texas.html#fredericksburg",
       "statusCode": 301
     },
     {
@@ -2314,12 +2254,12 @@
     },
     {
       "source": "/resources/detailed-guides/high-net-worth-mortgage.html",
-      "destination": "/high-net-worth-mortgage.html",
+      "destination": "/asset-depletion-mortgage-texas.html#complex-assets",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/high-net-worth-mortgage",
-      "destination": "/high-net-worth-mortgage.html",
+      "destination": "/asset-depletion-mortgage-texas.html#complex-assets",
       "statusCode": 301
     },
     {
@@ -2354,12 +2294,12 @@
     },
     {
       "source": "/resources/detailed-guides/k1-income-mortgage-austin.html",
-      "destination": "/k1-income-mortgage-austin.html",
+      "destination": "/self-employed-mortgage-austin.html#k1-multi-entity",
       "statusCode": 301
     },
     {
       "source": "/resources/detailed-guides/k1-income-mortgage-austin",
-      "destination": "/k1-income-mortgage-austin.html",
+      "destination": "/self-employed-mortgage-austin.html#k1-multi-entity",
       "statusCode": 301
     },
     {
@@ -2444,22 +2384,142 @@
     },
     {
       "source": "/dscr-loans-dripping-springs.html",
-      "destination": "/dscr-loan-austin-tx.html#dripping-springs",
+      "destination": "/dscr-loans-texas.html#dripping-springs",
       "statusCode": 301
     },
     {
       "source": "/dscr-loans-dripping-springs",
-      "destination": "/dscr-loan-austin-tx.html#dripping-springs",
+      "destination": "/dscr-loans-texas.html#dripping-springs",
       "statusCode": 301
     },
     {
       "source": "/dscr-loans-fredericksburg-tx.html",
-      "destination": "/dscr-loan-austin-tx.html#fredericksburg",
+      "destination": "/dscr-loans-texas.html#fredericksburg",
       "statusCode": 301
     },
     {
       "source": "/dscr-loans-fredericksburg-tx",
-      "destination": "/dscr-loan-austin-tx.html#fredericksburg",
+      "destination": "/dscr-loans-texas.html#fredericksburg",
+      "statusCode": 301
+    },
+    {
+      "source": "/dscr-loan-austin-tx.html",
+      "destination": "/dscr-loans-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dscr-loan-austin-tx",
+      "destination": "/dscr-loans-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loans/investment.html",
+      "destination": "/investor-loans.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loans/investment",
+      "destination": "/investor-loans.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loans/construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loans/construction",
+      "destination": "/one-time-close-construction-loan-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/k1-income-mortgage-austin.html",
+      "destination": "/self-employed-mortgage-austin.html#k1-multi-entity",
+      "statusCode": 301
+    },
+    {
+      "source": "/k1-income-mortgage-austin",
+      "destination": "/self-employed-mortgage-austin.html#k1-multi-entity",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/mortgage-options-for-business-owners.html",
+      "destination": "/self-employed-mortgage-austin.html#income-documents",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/mortgage-options-for-business-owners",
+      "destination": "/self-employed-mortgage-austin.html#income-documents",
+      "statusCode": 301
+    },
+    {
+      "source": "/high-net-worth-mortgage.html",
+      "destination": "/asset-depletion-mortgage-texas.html#complex-assets",
+      "statusCode": 301
+    },
+    {
+      "source": "/high-net-worth-mortgage",
+      "destination": "/asset-depletion-mortgage-texas.html#complex-assets",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-construction.html",
+      "destination": "/one-time-close-construction-loan-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-construction",
+      "destination": "/one-time-close-construction-loan-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-conventional.html",
+      "destination": "/loans/conventional.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-conventional",
+      "destination": "/loans/conventional.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-fha.html",
+      "destination": "/loans/fha.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-fha",
+      "destination": "/loans/fha.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-investment.html",
+      "destination": "/investor-loans.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-investment",
+      "destination": "/investor-loans.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-refinance.html",
+      "destination": "/loans/refinance.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-refinance",
+      "destination": "/loans/refinance.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-va.html",
+      "destination": "/loans/va.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/detailed-guides/loans-va",
+      "destination": "/loans/va.html",
       "statusCode": 301
     }
   ],

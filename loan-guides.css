@@ -1,0 +1,7 @@
+.statewide-loan-guide .u-faq-item > summary > h3 { margin: 0; color: inherit; font: inherit !important; }
+.statewide-loan-guide #quick-options { width: min(calc(100% - 2rem), 42rem); }
+.statewide-loan-guide .loan-guide-anchor { display: block; }
+body:has(.statewide-loan-guide) .advisory-contact-bar { display: none !important; }
+@media (max-width: 480px) {
+  body.simple .statewide-loan-guide .u-hero .u-hero-lead { margin-bottom: 0.75rem !important; }
+}

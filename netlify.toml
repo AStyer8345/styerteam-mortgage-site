@@ -534,22 +534,22 @@
 
 [[redirects]]
   from = "/construction-loans/"
-  to = "/loans/construction.html"
+  to = "/one-time-close-construction-loan-texas.html"
   status = 301
 
 [[redirects]]
   from = "/construction-loans"
-  to = "/loans/construction.html"
+  to = "/one-time-close-construction-loan-texas.html"
   status = 301
 
 [[redirects]]
   from = "/investment-property-loans/"
-  to = "/loans/investment.html"
+  to = "/investor-loans.html"
   status = 301
 
 [[redirects]]
   from = "/investment-property-loans"
-  to = "/loans/investment.html"
+  to = "/investor-loans.html"
   status = 301
 
 [[redirects]]

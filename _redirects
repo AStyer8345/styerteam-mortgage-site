@@ -29,8 +29,8 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /loans/va  /loans/va.html  301!
 /loans/usda  /loans/usda.html  301!
 /loans/jumbo  /loans/jumbo.html  301!
-/loans/construction  /loans/construction.html  301!
-/loans/investment  /loans/investment.html  301!
+/loans/construction  /one-time-close-construction-loan-texas.html  301!
+/loans/investment  /investor-loans.html  301!
 /loans/refinance  /loans/refinance.html  301!
 
 # Suburb pages
@@ -64,8 +64,8 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /bank-statement-loans-austin-tx  /bank-statement-loans.html  301!
 /bank-statement-loans-austin-tx.html  /bank-statement-loans.html  301!
 /dscr-loans-texas  /dscr-loans-texas.html  301!
-/dscr-loans-dripping-springs  /dscr-loans-dripping-springs.html  301!
-/dscr-loans-fredericksburg-tx  /dscr-loans-fredericksburg-tx.html  301!
+/dscr-loans-dripping-springs  /dscr-loans-texas.html#dripping-springs  301!
+/dscr-loans-fredericksburg-tx  /dscr-loans-texas.html#fredericksburg  301!
 /asset-depletion-mortgage-texas  /asset-depletion-mortgage-texas.html  301!
 /asset-depletion-mortgage-austin-tx  /asset-depletion-mortgage-texas.html  301!
 /asset-depletion-mortgage-austin-tx.html  /asset-depletion-mortgage-texas.html  301!
@@ -76,11 +76,11 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /non-qm-loans  /non-qm-loans.html  301!
 /non-qm-loans-self-employed-austin  /non-qm-loans.html  301!
 /non-qm-loans-self-employed-austin.html  /non-qm-loans.html  301!
-/k1-income-mortgage-austin  /k1-income-mortgage-austin.html  301!
+/k1-income-mortgage-austin  /self-employed-mortgage-austin.html#k1-multi-entity  301!
 /mortgage-for-business-owners-austin  /self-employed-mortgage-austin.html  301!
 /mortgage-for-business-owners-austin.html  /self-employed-mortgage-austin.html  301!
 /investor-loans  /investor-loans.html  301!
-/high-net-worth-mortgage  /high-net-worth-mortgage.html  301!
+/high-net-worth-mortgage  /asset-depletion-mortgage-texas.html#complex-assets  301!
 /reverse-mortgage-texas  /reverse-mortgage-texas.html  301!
 /referral-partners-self-employed-clients  /referral-partners-self-employed-clients.html  301!
 /p-and-l-mortgage-texas  /p-and-l-mortgage-texas.html  301!
@@ -89,7 +89,7 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /one-time-close-construction-loans-texas-hill-country.html  /one-time-close-construction-loan-texas.html  301!
 
 # Single-page routes
-/dscr-loan-austin-tx  /dscr-loan-austin-tx.html  301!
+/dscr-loan-austin-tx  /dscr-loans-texas.html  301!
 /mortgage-pre-approval-austin  /mortgage-pre-approval-austin.html  301!
 /first-time-home-buyer  /first-time-home-buyer.html  301!
 /products  /products.html  301!
@@ -148,8 +148,8 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /calculator-refinance-breakeven  /calculator-refinance-breakeven.html  301!
 
 # Consolidation: dscr-loans-central-texas merged into dscr-loan-austin-tx (2026-05-25)
-/dscr-loans-central-texas  /dscr-loan-austin-tx.html  301!
-/dscr-loans-central-texas.html  /dscr-loan-austin-tx.html  301!
+/dscr-loans-central-texas  /dscr-loans-texas.html  301!
+/dscr-loans-central-texas.html  /dscr-loans-texas.html  301!
 
 # 301 Redirects: Renamed blog posts (temp slugs → canonical SEO slugs)
 
@@ -190,7 +190,7 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /purchase  /contact.html?goal=Purchase  301
 /home-equity  /products.html  301
 /legal  /terms.html  301
-/construction  /loans/construction.html  301
+/construction  /one-time-close-construction-loan-texas.html  301
 /conventional-refinance  /loans/refinance.html  301
 /dscr-purchase  /dscr-loans-texas.html  301
 /usda-purchase  /loans/usda.html  301
@@ -201,7 +201,7 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /dscr-refinance  /dscr-loans-texas.html  301
 /rates/YYYY-MM-DD.html  /austin-mortgage-rates.html  301
 /bank-statement-purchase  /bank-statement-loans.html  301
-/homestyle-purchase  /loans/construction.html  301
+/homestyle-purchase  /one-time-close-construction-loan-texas.html  301
 /conventional-purchase  /loans/conventional.html  301
 /203k-refinance  /loans/fha.html  301
 /bank-statement-refinance  /bank-statement-loans.html  301
@@ -218,7 +218,7 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /about-us  /about.html  301
 /thank-you-purchase-request  /thank-you.html  301
 /licensing  /licensing.html  301!
-/homestyle-refinance  /loans/construction.html  301
+/homestyle-refinance  /one-time-close-construction-loan-texas.html  301
 /itin-purchase  /blog/2026-07-21-itin-mortgage-loans-texas.html  301
 /itin-refinance  /blog/2026-07-21-itin-mortgage-loans-texas.html  301
 /fha-refinance  /loans/fha.html  301
@@ -351,34 +351,34 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /resources/detailed-guides/closing-costs-texas  /resources/detailed-guides/closing-costs-texas.html  301!
 /resources/detailed-guides/construction-loan-scenario-review  /resources/detailed-guides/construction-loan-scenario-review.html  301!
 /resources/detailed-guides/dscr-cash-out-refinance-texas  /resources/detailed-guides/dscr-cash-out-refinance-texas.html  301!
-/resources/detailed-guides/dscr-loan-austin-tx  /resources/detailed-guides/dscr-loan-austin-tx.html  301!
-/resources/detailed-guides/dscr-loans-dripping-springs  /resources/detailed-guides/dscr-loans-dripping-springs.html  301!
-/resources/detailed-guides/dscr-loans-fredericksburg-tx  /resources/detailed-guides/dscr-loans-fredericksburg-tx.html  301!
-/resources/detailed-guides/dscr-loans-texas  /resources/detailed-guides/dscr-loans-texas.html  301!
+/resources/detailed-guides/dscr-loan-austin-tx  /dscr-loans-texas.html  301!
+/resources/detailed-guides/dscr-loans-dripping-springs  /dscr-loans-texas.html#dripping-springs  301!
+/resources/detailed-guides/dscr-loans-fredericksburg-tx  /dscr-loans-texas.html#fredericksburg  301!
+/resources/detailed-guides/dscr-loans-texas  /dscr-loans-texas.html  301!
 /resources/detailed-guides/first-time-home-buyer  /resources/detailed-guides/first-time-home-buyer.html  301!
 /resources/detailed-guides/fixed-vs-adjustable  /resources/detailed-guides/fixed-vs-adjustable.html  301!
-/resources/detailed-guides/high-net-worth-mortgage  /resources/detailed-guides/high-net-worth-mortgage.html  301!
+/resources/detailed-guides/high-net-worth-mortgage  /asset-depletion-mortgage-texas.html#complex-assets  301!
 /resources/detailed-guides/home-equity-loans-texas  /resources/detailed-guides/home-equity-loans-texas.html  301!
 /resources/detailed-guides/how-much-house-can-i-afford-austin  /resources/detailed-guides/how-much-house-can-i-afford-austin.html  301!
 /resources/detailed-guides/how-to-buy-a-house-in-austin-tx  /resources/detailed-guides/how-to-buy-a-house-in-austin-tx.html  301!
 /resources/detailed-guides/improve-credit-score  /resources/detailed-guides/improve-credit-score.html  301!
-/resources/detailed-guides/investor-loans  /resources/detailed-guides/investor-loans.html  301!
-/resources/detailed-guides/k1-income-mortgage-austin  /resources/detailed-guides/k1-income-mortgage-austin.html  301!
-/resources/detailed-guides/loans-construction  /resources/detailed-guides/loans-construction.html  301!
-/resources/detailed-guides/loans-conventional  /resources/detailed-guides/loans-conventional.html  301!
-/resources/detailed-guides/loans-fha  /resources/detailed-guides/loans-fha.html  301!
-/resources/detailed-guides/loans-investment  /resources/detailed-guides/loans-investment.html  301!
-/resources/detailed-guides/loans-refinance  /resources/detailed-guides/loans-refinance.html  301!
-/resources/detailed-guides/loans-va  /resources/detailed-guides/loans-va.html  301!
+/resources/detailed-guides/investor-loans  /investor-loans.html  301!
+/resources/detailed-guides/k1-income-mortgage-austin  /self-employed-mortgage-austin.html#k1-multi-entity  301!
+/resources/detailed-guides/loans-construction  /one-time-close-construction-loan-texas.html  301!
+/resources/detailed-guides/loans-conventional  /loans/conventional.html  301!
+/resources/detailed-guides/loans-fha  /loans/fha.html  301!
+/resources/detailed-guides/loans-investment  /investor-loans.html  301!
+/resources/detailed-guides/loans-refinance  /loans/refinance.html  301!
+/resources/detailed-guides/loans-va  /loans/va.html  301!
 /resources/detailed-guides/mortgage-for-business-owners-austin  /self-employed-mortgage-austin.html  301!
 /resources/detailed-guides/mortgage-for-business-owners-austin.html  /self-employed-mortgage-austin.html  301!
 /resources/detailed-guides/mortgage-pre-approval-austin  /resources/detailed-guides/mortgage-pre-approval-austin.html  301!
 /resources/detailed-guides/non-qm-loans  /resources/detailed-guides/non-qm-loans.html  301!
-/resources/detailed-guides/one-time-close-construction-loan-texas  /resources/detailed-guides/one-time-close-construction-loan-texas.html  301!
+/resources/detailed-guides/one-time-close-construction-loan-texas  /one-time-close-construction-loan-texas.html  301!
 /resources/detailed-guides/p-and-l-mortgage-texas  /resources/detailed-guides/p-and-l-mortgage-texas.html  301!
 /resources/detailed-guides/products  /resources/detailed-guides/products.html  301!
 /resources/detailed-guides/reverse-mortgage-texas  /resources/detailed-guides/reverse-mortgage-texas.html  301!
-/resources/mortgage-options-for-business-owners  /resources/mortgage-options-for-business-owners.html  301!
+/resources/mortgage-options-for-business-owners  /self-employed-mortgage-austin.html#income-documents  301!
 /reverse-mortgage-financial-advisors-texas  /reverse-mortgage-financial-advisors-texas.html  301!
 /san-antonio-mortgage-lender  /san-antonio-mortgage-lender.html  301!
 /scenarios/assets-limited-income-history  /scenarios/assets-limited-income-history.html  301!
@@ -388,3 +388,27 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /scenarios/two-rental-properties-cash-out-review  /scenarios/two-rental-properties-cash-out-review.html  301!
 
 /blog/mortgage-denied-second-opinion /blog/mortgage-denied-second-opinion.html 301
+
+# Consolidated Texas loan guides
+/resources/detailed-guides/dscr-loan-austin-tx.html  /dscr-loans-texas.html  301!
+/resources/detailed-guides/dscr-loans-dripping-springs.html  /dscr-loans-texas.html#dripping-springs  301!
+/resources/detailed-guides/dscr-loans-fredericksburg-tx.html  /dscr-loans-texas.html#fredericksburg  301!
+/resources/detailed-guides/dscr-loans-texas.html  /dscr-loans-texas.html  301!
+/resources/detailed-guides/high-net-worth-mortgage.html  /asset-depletion-mortgage-texas.html#complex-assets  301!
+/resources/detailed-guides/investor-loans.html  /investor-loans.html  301!
+/resources/detailed-guides/k1-income-mortgage-austin.html  /self-employed-mortgage-austin.html#k1-multi-entity  301!
+/resources/detailed-guides/one-time-close-construction-loan-texas.html  /one-time-close-construction-loan-texas.html  301!
+/dscr-loans-dripping-springs.html  /dscr-loans-texas.html#dripping-springs  301!
+/dscr-loans-fredericksburg-tx.html  /dscr-loans-texas.html#fredericksburg  301!
+/dscr-loan-austin-tx.html  /dscr-loans-texas.html  301!
+/loans/investment.html  /investor-loans.html  301!
+/loans/construction.html  /one-time-close-construction-loan-texas.html  301!
+/k1-income-mortgage-austin.html  /self-employed-mortgage-austin.html#k1-multi-entity  301!
+/resources/mortgage-options-for-business-owners.html  /self-employed-mortgage-austin.html#income-documents  301!
+/high-net-worth-mortgage.html  /asset-depletion-mortgage-texas.html#complex-assets  301!
+/resources/detailed-guides/loans-construction.html  /one-time-close-construction-loan-texas.html  301!
+/resources/detailed-guides/loans-conventional.html  /loans/conventional.html  301!
+/resources/detailed-guides/loans-fha.html  /loans/fha.html  301!
+/resources/detailed-guides/loans-investment.html  /investor-loans.html  301!
+/resources/detailed-guides/loans-refinance.html  /loans/refinance.html  301!
+/resources/detailed-guides/loans-va.html  /loans/va.html  301!

@@ -17,7 +17,7 @@ test('canonical extensionless variants are force-redirected', () => {
 test('Search Console legacy 404 routes resolve to current canonical pages', () => {
   const expected = new Map([
     ['/purchase', '/contact.html?goal=Purchase'],
-    ['/construction', '/loans/construction.html'],
+    ['/construction', '/one-time-close-construction-loan-texas.html'],
     ['/dscr-purchase', '/dscr-loans-texas.html'],
     ['/privacy-policy', '/privacy.html'],
     ['/our-team', '/about.html'],

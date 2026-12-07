@@ -1,6 +1,6 @@
 # The Styer Team, Powered by Go Rascal Inc.
 
-> Austin-area mortgage guidance from Adam Styer, Individual NMLS #513013, leading The Styer Team, Powered by Go Rascal Inc. (Go Rascal Inc., company NMLS #2072896).
+> Texas mortgage guidance from Adam Styer, Individual NMLS #513013, leading The Styer Team, Powered by Go Rascal Inc. (Go Rascal Inc., company NMLS #2072896).
 
 ## Core Paths
 
@@ -15,15 +15,13 @@
 - [Loan programs](https://styerteam.com/products.html)
 - [Non-QM loans](https://styerteam.com/non-qm-loans.html)
 - [Bank statement loans](https://styerteam.com/bank-statement-loans.html)
-- [DSCR loans in Austin](https://styerteam.com/dscr-loan-austin-tx.html)
-- [High-net-worth mortgage options](https://styerteam.com/high-net-worth-mortgage.html)
 - [Investor loans](https://styerteam.com/investor-loans.html)
 - [Self-employed mortgages in Texas](https://styerteam.com/self-employed-mortgage-austin.html)
 - [Asset depletion mortgages in Texas](https://styerteam.com/asset-depletion-mortgage-texas.html)
 - [1099-only mortgages in Texas](https://styerteam.com/1099-only-mortgage-texas.html)
-- [K-1 income mortgages in Austin](https://styerteam.com/k1-income-mortgage-austin.html)
 - [P&L-only mortgages in Texas](https://styerteam.com/p-and-l-mortgage-texas.html)
 - [DSCR loans in Texas](https://styerteam.com/dscr-loans-texas.html)
+- [Rental cash-out refinance](https://styerteam.com/dscr-cash-out-refinance-texas.html)
 - [Jumbo loans](https://styerteam.com/loans/jumbo.html)
 - [One-time-close construction loans in Texas](https://styerteam.com/one-time-close-construction-loan-texas.html)
 

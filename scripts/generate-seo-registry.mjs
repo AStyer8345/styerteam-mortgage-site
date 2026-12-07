@@ -13,8 +13,12 @@ function pageType(pathname) {
   return 'resource';
 }
 
-function intent(pathname, type) {
+function intent(pathname, type, html) {
   if (pathname === '/self-employed-mortgage-austin.html') return 'self employed mortgage texas';
+  if (html.includes('class="statewide-loan-guide"')) {
+    const heading = html.match(/<h1[^>]*>([^<]+)<\/h1>/)?.[1];
+    if (heading) return heading.replaceAll('&amp;', '&').toLowerCase();
+  }
   if (type === 'home') return 'Austin mortgage broker for complex-income borrowers';
   const phrase = pathname.split('/').pop().replace(/(?:index)?\.html$/, '').replace(/-tx$|-texas$/, '').replace(/-/g, ' ').trim();
   return phrase || 'mortgage resources';
@@ -28,10 +32,11 @@ const pages = urls.map((url) => {
   const reviewed = html.match(/"dateModified"\s*:\s*"([^"]+)"/i)?.[1]
     || html.match(/<time[^>]+datetime=["']([^"']+)/i)?.[1]
     || null;
+  const query = intent(pathname, type, html);
   return {
     url,
-    intent: intent(pathname, type),
-    queryGroup: intent(pathname, type),
+    intent: query,
+    queryGroup: query,
     pageType: type,
     owner: 'Adam Styer',
     reviewed,
