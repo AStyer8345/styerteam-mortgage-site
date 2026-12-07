@@ -30,7 +30,7 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /loans/usda  /loans/usda.html  301!
 /loans/jumbo  /loans/jumbo.html  301!
 /loans/construction  /one-time-close-construction-loan-texas.html  301!
-/loans/investment  /investor-loans.html  301!
+/loans/investment  /loans/investment.html  301!
 /loans/refinance  /loans/refinance.html  301!
 
 # Suburb pages
@@ -400,7 +400,6 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /resources/detailed-guides/one-time-close-construction-loan-texas.html  /one-time-close-construction-loan-texas.html  301!
 /dscr-loans-dripping-springs.html  /dscr-loans-texas.html#dripping-springs  301!
 /dscr-loans-fredericksburg-tx.html  /dscr-loans-texas.html#fredericksburg  301!
-/loans/investment.html  /investor-loans.html  301!
 /loans/construction.html  /one-time-close-construction-loan-texas.html  301!
 /k1-income-mortgage-austin.html  /self-employed-mortgage-austin.html#k1-multi-entity  301!
 /resources/mortgage-options-for-business-owners.html  /self-employed-mortgage-austin.html#income-documents  301!

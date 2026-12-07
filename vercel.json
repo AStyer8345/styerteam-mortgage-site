@@ -168,6 +168,11 @@
       "statusCode": 301
     },
     {
+      "source": "/loans/investment",
+      "destination": "/loans/investment.html",
+      "statusCode": 301
+    },
+    {
       "source": "/loans/refinance",
       "destination": "/loans/refinance.html",
       "statusCode": 301
@@ -2405,16 +2410,6 @@
     {
       "source": "/dscr-loans-fredericksburg-tx",
       "destination": "/dscr-loans-texas.html#fredericksburg",
-      "statusCode": 301
-    },
-    {
-      "source": "/loans/investment.html",
-      "destination": "/investor-loans.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/loans/investment",
-      "destination": "/investor-loans.html",
       "statusCode": 301
     },
     {
