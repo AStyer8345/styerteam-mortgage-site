@@ -480,3 +480,63 @@ body.advisory-site:not(.advisory-calculator) .pnl-layout .pnl-table tbody tr:nth
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Austin investment property guide */
+body.simple .investment-layout #quick-options {
+  padding: 0 !important;
+  scroll-margin-top: var(--se-anchor);
+}
+.investment-layout .se-trust { column-gap: .5rem; }
+.investment-layout .se-trust a + a::before {
+  content: "";
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--se-muted);
+}
+.investment-layout #pilot-contact-heading { margin-bottom: .65rem; }
+body.simple .investment-layout .se-costs .se-title {
+  font-size: var(--se-section-title-size) !important;
+  font-family: var(--se-serif) !important;
+  font-weight: 500 !important;
+  line-height: 1.12 !important;
+}
+.investment-layout .investment-path-heading { padding-top: 1.75rem; }
+.investment-layout .investment-path-heading + .se-path-grid,
+.investment-layout .investment-path-heading + .se-math-grid { margin-top: .9rem; }
+.investment-layout .investment-card-links {
+  margin-top: .75rem;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.investment-layout .investment-guidelines { margin-bottom: 0; }
+.investment-guidelines dt { color: var(--se-navy); font-weight: 700; }
+.investment-guidelines dd { margin: .35rem 0 0; line-height: 1.65; }
+.investment-layout .se-math-card h4 { margin: 0; }
+.investment-layout .se-math-card ul { padding-left: 1.2rem; }
+.investment-layout .investment-example {
+  margin-top: 1.6rem;
+  padding: clamp(1.125rem, 2.8vw, 1.75rem);
+  border: 1px solid var(--se-line);
+  border-radius: .85rem;
+  background: #fff;
+}
+.investment-example p + p { margin-top: .6rem; }
+.investment-example a { color: var(--se-navy); text-decoration: underline; text-underline-offset: .17em; }
+.investment-layout .se-steps-grid { padding: 0; list-style: none; }
+.investment-layout .se-band--navy { color: #fff; }
+.investment-layout .se-step-number { color: rgba(221, 237, 255, .4); }
+.investment-layout .investment-extra-review { margin-top: 1.75rem; scroll-margin-top: var(--se-anchor); }
+.investment-extra-review .hero-quick-form { margin: 0 auto; }
+.investment-extra-review :is(#hero-quick-form-success, #hero-quick-form-wrap) {
+  scroll-margin-top: var(--se-anchor);
+}
+
+@media (max-width: 34rem) {
+  .investment-layout .se-trust { column-gap: .35rem; }
+  .investment-layout .se-trust a { gap: .2rem; }
+  .investment-layout .se-trust svg { width: .85rem; height: .85rem; }
+}
+@media (max-width: 22rem) {
+  .investment-layout .se-trust a + a::before { display: none; }
+}
