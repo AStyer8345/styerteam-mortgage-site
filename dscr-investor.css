@@ -13,7 +13,6 @@
   --dscr-shadow: 0 14px 36px rgba(18, 31, 47, .09);
   --dscr-gutter: clamp(1.125rem, 4vw, 2rem);
   --dscr-space: clamp(4rem, 6vw, 5rem);
-  --dscr-anchor: 7rem;
   color: var(--dscr-text);
   font-family: var(--dscr-sans);
 }
@@ -33,9 +32,8 @@
   line-height: 1.35;
 }
 .dscr-layout :where(p, li) { line-height: 1.65; }
-.dscr-layout :where([id]) {
-  scroll-margin-top: var(--dscr-anchor);
-}
+/* The document already reserves space for the sticky site header. */
+.dscr-layout [id] { scroll-margin-top: .5rem; }
 .dscr-layout :where(.blueprint-breadcrumb, .dscr-hero, .dscr-band) :is(a, button, input, select, textarea, summary):focus-visible {
   outline: 3px solid var(--dscr-gold);
   outline-offset: 3px;
@@ -134,7 +132,6 @@ body.simple .dscr-layout .dscr-hero h1 {
 body.simple .dscr-layout #quick-start {
   min-width: 0;
   padding: 0 !important;
-  scroll-margin-top: var(--dscr-anchor);
 }
 .dscr-hero-form .pilot-contact-card { max-height: none; overflow: visible; }
 .dscr-hero-form .pilot-contact-card {
@@ -452,7 +449,6 @@ body.simple .dscr-layout .dscr-faq-list .dscr-disclosure > summary {
   body.simple-dscr:has(.dscr-layout) :is(.advisory-contact-bar, .sticky-mobile-bar) {
     display: none !important;
   }
-  body.simple-dscr .dscr-layout { --dscr-anchor: 5rem; }
   body.simple-dscr .pilot-mobile-actions a:first-child {
     background: #fff;
     border-color: #fff;
