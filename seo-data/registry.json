@@ -417,15 +417,6 @@
       "consolidationStatus": "canonical"
     },
     {
-      "url": "https://styermortgage.com/mortgage-for-business-owners-austin.html",
-      "intent": "mortgage for business owners austin",
-      "queryGroup": "mortgage for business owners austin",
-      "pageType": "service",
-      "owner": "Adam Styer",
-      "reviewed": "2026-09-17",
-      "consolidationStatus": "canonical"
-    },
-    {
       "url": "https://styermortgage.com/asset-depletion-mortgage-texas.html",
       "intent": "asset depletion mortgage",
       "queryGroup": "asset depletion mortgage",
@@ -535,8 +526,8 @@
     },
     {
       "url": "https://styermortgage.com/self-employed-mortgage-austin.html",
-      "intent": "self employed mortgage austin",
-      "queryGroup": "self employed mortgage austin",
+      "intent": "self employed mortgage texas",
+      "queryGroup": "self employed mortgage texas",
       "pageType": "service",
       "owner": "Adam Styer",
       "reviewed": "2026-09-17",

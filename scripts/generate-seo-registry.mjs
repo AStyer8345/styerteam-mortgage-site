@@ -14,6 +14,7 @@ function pageType(pathname) {
 }
 
 function intent(pathname, type) {
+  if (pathname === '/self-employed-mortgage-austin.html') return 'self employed mortgage texas';
   if (type === 'home') return 'Austin mortgage broker for complex-income borrowers';
   const phrase = pathname.split('/').pop().replace(/(?:index)?\.html$/, '').replace(/-tx$|-texas$/, '').replace(/-/g, ' ').trim();
   return phrase || 'mortgage resources';
