@@ -40,16 +40,8 @@
 <link href="/premium-interior.css?v=20261006" rel="stylesheet"/>
 <link href="/premium-guides.css?v=20261006" rel="stylesheet"/>
 <link href="/blueprint-refinements.css" rel="stylesheet"/>
-<link href="/editorial-polish.css" rel="stylesheet"/><style>
-.statewide-self-employed :is(#quick-options, #scenario-review, #detailed-review, #business-owners) { scroll-margin-top: 1rem; }
-.statewide-self-employed .u-hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
-body.simple .statewide-self-employed .u-hero-ctas .u-btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--simple-ink, #182a43) !important;
-}
-</style><link href="/final-editorial.css" rel="stylesheet"/><link href="/personal-forms.css" rel="stylesheet"/><link rel="stylesheet" href="/advisory-design.css?v=20261117">
+<link href="/editorial-polish.css" rel="stylesheet"/>
+<link href="/final-editorial.css" rel="stylesheet"/><link href="/personal-forms.css" rel="stylesheet"/><link rel="stylesheet" href="/advisory-design.css?v=20261117">
 <script src="/advisory-contact.js?v=20261117" defer></script>
 <link href="/assets/fonts/site-fonts.css" rel="stylesheet"/>
 <link href="/a11y.css" rel="stylesheet"/>
@@ -275,6 +267,435 @@ body.simple .statewide-self-employed .u-hero-ctas .u-btn-secondary {
   ]
 }
 </script>
+<style>
+.self-employed-layout {
+  --se-navy: #121f2f;
+  --se-navy-hover: #24394f;
+  --se-text: #344657;
+  --se-muted: #4c5e70;
+  --se-line: #d8e0e8;
+  --se-paper: #f8f7f4;
+  --se-slate: #edf3f8;
+  --se-gold: #865714;
+  --se-serif: var(--pwe-serif, Georgia, serif);
+  --se-sans: var(--pwe-sans, system-ui, sans-serif);
+  --se-shadow: 0 14px 36px rgba(18, 31, 47, .09);
+  --se-gutter: clamp(1.125rem, 4vw, 2rem);
+  --se-space: clamp(4rem, 6vw, 5rem);
+  --se-anchor: 7rem;
+  color: var(--se-text);
+  font-family: var(--se-sans);
+}
+.self-employed-layout :where(h1, h2, h3, h4, p, ul) { margin: 0; }
+.self-employed-layout :where(h1, h2) {
+  color: var(--se-navy);
+  font-family: var(--se-serif);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.self-employed-layout :where(h3, h4) {
+  color: var(--se-navy);
+  font-family: var(--se-sans);
+  font-weight: 700;
+  line-height: 1.35;
+}
+.self-employed-layout :where(p, li) { line-height: 1.65; }
+.self-employed-layout :where(section[id], h3[id], details[id], .se-shell[id]) {
+  scroll-margin-top: var(--se-anchor);
+}
+body.simple main.self-employed-layout #next-step {
+  padding: 0 !important;
+  scroll-margin-top: var(--se-anchor) !important;
+}
+.self-employed-layout :where(.se-hero, .se-band) :is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--se-gold);
+  outline-offset: 3px;
+}
+.se-shell { width: min(75rem, calc(100% - 2 * var(--se-gutter))); margin-inline: auto; }
+.self-employed-layout > .se-band { padding-block: var(--se-space); }
+.se-band { background: #fff; }
+.se-band--paper { background: var(--se-paper); }
+.se-band--slate { background: #eff3f7; }
+body.simple .self-employed-layout .se-title {
+  margin: 0 !important;
+  color: var(--se-section-heading, var(--se-navy)) !important;
+  font-size: var(--se-section-title-size, clamp(1.9rem, 3.7vw, 3rem)) !important;
+}
+body.simple .self-employed-layout .se-band h3 {
+  margin: 0 0 .45rem !important;
+  color: var(--se-section-heading, var(--se-navy)) !important;
+  font: 700 var(--se-card-heading-size, clamp(1.08rem, 1.8vw, 1.25rem))/1.35 var(--se-sans) !important;
+}
+.se-intro { max-width: 67ch; }
+.se-title + .se-intro { margin-top: .9rem; }
+.se-intro + .se-intro { margin-top: .75rem; }
+
+.self-employed-layout > .se-hero {
+  padding-block: clamp(1.25rem, 2vw, 1.5rem);
+  background: linear-gradient(112deg, #fbfaf7 15%, #f4f6f8 62%, #e9f0f6);
+  border-block: 1px solid var(--se-line);
+}
+.se-hero-grid { display: grid; gap: clamp(1.25rem, 3vw, 2rem); align-items: start; }
+.se-hero-copy { min-width: 0; }
+body.simple .self-employed-layout .se-hero h1 {
+  max-width: none;
+  font-size: clamp(2rem, 4.65vw, 4rem) !important;
+  line-height: 1.06;
+  margin-bottom: 1rem;
+}
+.se-hero-copy .se-tagline {
+  max-width: 43ch;
+  margin-bottom: .85rem;
+  color: var(--se-navy);
+  font-size: clamp(1.03rem, 1.65vw, 1.25rem);
+  line-height: 1.5;
+}
+.se-hero-context .se-description { max-width: 60ch; font-size: clamp(1rem, 1.3vw, 1.125rem); }
+.se-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.3rem; }
+.se-actions .se-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: .65rem 1.125rem;
+  background: var(--se-navy);
+  border: 1px solid var(--se-navy);
+  border-radius: .65rem;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.se-actions .se-button:hover { background: var(--se-navy-hover); border-color: var(--se-navy-hover); color: #fff; }
+.se-actions .se-button--secondary { background: #fff; border-color: #b3c0cc; color: var(--se-navy); }
+.se-actions .se-button--secondary:hover { background: var(--se-slate); border-color: var(--se-navy); color: var(--se-navy); }
+.se-trust {
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  column-gap: .85rem;
+  row-gap: .25rem;
+  align-items: center;
+  padding-block: .55rem;
+  margin-top: .65rem;
+  border-block: 1px solid var(--se-line);
+}
+.se-trust a {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  min-height: 36px;
+  color: var(--se-navy);
+  font-size: .875rem;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.se-trust a:hover, .se-trust a:last-child { text-decoration: underline; text-underline-offset: .2em; }
+.se-trust svg { flex: 0 0 auto; width: 1rem; height: 1rem; color: var(--se-gold); }
+.se-hero-copy .se-note { max-width: 62ch; margin-top: .85rem; font-size: .9rem; color: var(--se-text); }
+.se-credit { display: flex; flex-wrap: wrap; gap: .25rem .8rem; margin-top: .65rem; }
+.se-credit p, .se-credit a { color: var(--se-muted); font-size: .8125rem; line-height: 1.45; }
+.se-credit a { text-decoration: underline; text-underline-offset: .15em; }
+
+.se-hero-form { min-width: 0; }
+.se-hero-form .pilot-contact-card {
+  margin: 0;
+  padding: clamp(1rem, 2vw, 1.375rem);
+  border: 1px solid var(--se-line);
+  border-radius: 1.125rem;
+  background: #fff;
+  box-shadow: var(--se-shadow);
+}
+.se-hero-form .pilot-contact-intro { margin: .35rem 0 .7rem; font-size: .9rem; line-height: 1.45; }
+body.simple .se-hero-form .pilot-contact-card .u-form-grid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: .375rem .55rem;
+}
+body.simple .se-hero-form .pilot-contact-card .name-split { gap: .35rem; }
+.se-hero-form .u-form-grid > * { min-width: 0; }
+.se-hero-form .u-form-grid > div:has(> .name-split) { grid-column: auto !important; }
+body.simple .self-employed-layout .se-hero-form .u-form-grid > .u-form-full { grid-column: 1 / -1 !important; }
+.se-hero-form .u-form-grid :is(input:not([type="checkbox"]):not([type="hidden"]), select, textarea) {
+  min-height: 44px;
+  border-color: #aab7c5;
+  border-radius: .5rem;
+}
+.se-hero-form .u-form-grid textarea[rows] { min-height: 3.5rem; height: 3.5rem; }
+.se-hero-form .u-form-consent input { accent-color: var(--se-navy); }
+body.simple .se-hero-form .pilot-contact-card .u-form-submit {
+  min-height: 46px;
+  border: 1px solid var(--se-navy) !important;
+  border-radius: .65rem !important;
+  background: var(--se-navy) !important;
+  color: #fff !important;
+  box-shadow: none;
+}
+body.simple .se-hero-form .pilot-contact-card .u-form-submit:hover { background: var(--se-navy-hover) !important; }
+.se-hero-form .pilot-contact-card .u-form-footer-note { margin: .75rem 0 0; }
+body.simple .self-employed-layout .se-hero-form .u-form-footer-note a {
+  color: var(--se-navy) !important;
+  text-decoration: underline;
+}
+
+.se-summary {
+  --se-section-title-size: clamp(1.65rem, 3vw, 2.375rem);
+  --se-card-heading-size: 1.08rem;
+  display: grid;
+  gap: clamp(.85rem, 3vw, 2rem);
+  padding: clamp(1.125rem, 4vw, 2.25rem);
+  border: 1px solid #d7e2ec;
+  border-left: 4px solid var(--se-navy);
+  border-radius: .85rem;
+  background: var(--se-slate);
+  align-items: start;
+}
+.se-costs {
+  --se-section-title-size: clamp(1.65rem, 3vw, 2.35rem);
+  margin-top: clamp(2rem, 4vw, 3.25rem);
+  padding-top: clamp(1.75rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--se-line);
+}
+.se-warning-grid, .se-path-grid, .se-math-grid, .se-steps-grid {
+  display: grid;
+  gap: clamp(.8rem, 2.3vw, 1.35rem);
+  margin-top: 1.5rem;
+}
+.se-warning-grid { list-style: none; padding: 0; }
+.se-warning-grid li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  align-content: start;
+  column-gap: .65rem;
+  row-gap: .5rem;
+  padding: clamp(1rem, 2vw, 1.35rem);
+  border: 1px solid #e6dccb;
+  border-radius: .85rem;
+  background: #fffcf6;
+  font-size: .95rem;
+}
+.se-warning-grid li p { grid-column: 2; }
+.se-warning-grid strong { color: var(--se-navy); }
+.se-warning-grid svg { width: 1.2rem; height: 1.2rem; margin-top: .15rem; color: var(--se-gold); }
+.se-path {
+  min-width: 0;
+  padding: clamp(1.125rem, 2.8vw, 1.75rem);
+  border: 1px solid var(--se-line);
+  border-radius: 1rem;
+  background: #fff;
+}
+.se-path-top { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: .85rem; }
+.se-path-icon {
+  display: grid;
+  width: 2.6rem;
+  height: 2.6rem;
+  place-items: center;
+  border-radius: .65rem;
+  background: var(--se-slate);
+  color: var(--se-navy);
+}
+.se-path-icon svg { width: 1.3rem; height: 1.3rem; }
+.se-path-badge {
+  padding: .35rem .65rem;
+  border-radius: 100vmax;
+  background: var(--se-slate);
+  color: var(--se-navy);
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.se-path a, .se-formulas a, .se-related a { color: var(--se-navy); text-decoration: underline; text-underline-offset: .17em; }
+
+.se-example-kicker {
+  display: block;
+  margin-bottom: .55rem;
+  color: var(--se-muted);
+  font-size: .8rem;
+  font-weight: 750;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.se-math-example {
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--se-line);
+  border-radius: 1rem;
+  background: #f7f9fb;
+}
+.se-math-labels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .35rem 1rem;
+  margin-bottom: .5rem;
+  color: var(--se-muted);
+  font-size: .875rem;
+}
+.se-math-labels span:first-child { color: var(--se-navy); font-weight: 700; }
+.se-math-grid { margin-block: 1rem; }
+.se-math-card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: .55rem;
+  min-width: 0;
+  padding: clamp(1rem, 2.65vw, 1.65rem);
+  border: 1px solid #d6dde4;
+  border-radius: .85rem;
+  background: #e9edf1;
+  color: var(--se-muted);
+}
+.se-math-card--deposits {
+  border-top: 5px solid var(--se-navy);
+  background: #fff;
+  color: var(--se-text);
+  box-shadow: var(--se-shadow);
+}
+.se-math-card .se-math-path { font-weight: 750; }
+.se-math-card .se-math-monthly { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; line-height: 1.1; }
+.se-math-monthly strong { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.04em; }
+.se-math-card--deposits .se-math-monthly strong { color: var(--se-navy); font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; }
+.se-math-monthly span { font-size: .875rem; white-space: nowrap; }
+.se-math-card .se-math-caption { margin-top: auto; font-size: .9rem; font-weight: 700; }
+.se-math-note { margin: .15rem 0 1rem; color: var(--se-muted); font-size: .9rem; font-style: italic; }
+
+.se-band--navy { --se-section-heading: #fff; background: var(--se-navy); color: #edf3fa; }
+.se-steps-grid { margin-top: 1.6rem; }
+.se-step {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  padding: 4.45rem clamp(1rem, 2.4vw, 1.5rem) 1.35rem;
+  border: 1px solid rgba(255, 255, 255, .24);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, .045);
+}
+.se-step-number {
+  position: absolute;
+  z-index: -1;
+  inset: .55rem 1.125rem auto auto;
+  color: rgba(221, 237, 255, .17);
+  font-size: clamp(3.35rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1;
+}
+.se-step h3 { max-width: 30ch; }
+.se-step p { font-size: .98rem; }
+
+.se-related ul { display: grid; gap: .55rem 1.75rem; padding-left: 1.3rem; margin-top: 1.15rem; }
+.se-faq-list { display: grid; gap: .65rem; margin-top: 1.5rem; }
+.self-employed-layout .se-disclosure {
+  margin: 0;
+  border: 1px solid var(--se-line);
+  border-radius: .7rem;
+  background: #fff;
+}
+.self-employed-layout .se-disclosure > summary {
+  display: flex;
+  gap: .85rem;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3.4rem;
+  padding: .85rem 1rem;
+  color: var(--se-navy);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+  list-style: none;
+}
+.self-employed-layout .se-disclosure > summary::-webkit-details-marker { display: none; }
+body.advisory-site .self-employed-layout .se-disclosure > summary::after {
+  content: "";
+  position: static;
+  flex: 0 0 1.8rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: linear-gradient(var(--se-navy), var(--se-navy)) center / .74rem 2px no-repeat,
+    linear-gradient(var(--se-navy), var(--se-navy)) center / 2px .74rem no-repeat,
+    var(--se-slate);
+}
+body.advisory-site .self-employed-layout .se-disclosure[open] > summary::after { background-size: .74rem 2px, 0 0; }
+.self-employed-layout .se-disclosure > summary:hover { background-color: #f6f8fa; border-radius: inherit; }
+body.simple .self-employed-layout .se-faq-list .se-disclosure > summary h3 {
+  flex: 1;
+  margin: 0 !important;
+  color: inherit !important;
+  font: inherit !important;
+}
+.se-disclosure-content { padding: .9rem 1rem 1rem; border-top: 1px solid var(--se-line); }
+.se-disclosure-content p + p { margin-top: .625rem; }
+.se-formulas h4 { margin-bottom: .35rem; font-size: 1rem; }
+.se-formulas .se-formula {
+  padding: .7rem;
+  margin-block: .55rem .9rem;
+  border-radius: .4rem;
+  background: var(--se-slate);
+  color: var(--se-navy);
+  font: .9rem/1.6 ui-monospace, monospace;
+  overflow-wrap: anywhere;
+}
+body.simple .self-employed-layout .se-faq-list .se-disclosure {
+  border: 1px solid var(--se-line) !important;
+  border-radius: .7rem !important;
+  background: #fff !important;
+}
+body.simple .self-employed-layout .se-faq-list .se-disclosure > summary {
+  padding: .85rem 1rem !important;
+  color: var(--se-navy) !important;
+  font-size: 1rem !important;
+}
+.self-employed-layout .se-faq-list .u-faq-answer { margin: 0; background: transparent; }
+
+@media (min-width: 46rem) {
+  .se-path-grid, .se-math-grid, .se-related ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .se-summary { grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr); }
+}
+@media (min-width: 53rem) {
+  .se-warning-grid, .se-steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 62rem) {
+  .se-hero-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-areas: "copy form" "context form";
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(1.75rem, 4vw, 3rem);
+    row-gap: 1rem;
+  }
+  .se-hero-copy { grid-area: copy; padding-top: clamp(.5rem, 2vw, 1.75rem); }
+  .se-hero-form { grid-area: form; }
+  .se-hero-context { grid-area: context; }
+}
+@media (min-width: 1000px) and (max-width: 1119px) {
+  body.simple:has(> main#main.self-employed-layout) > header .nav-links { gap: 2px !important; }
+  body.simple:has(> main#main.self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
+    padding-inline: .4rem !important;
+  }
+}
+/* At the shared menu breakpoint, the text contact link is also visible. */
+@media (width: 1000px) {
+  body.simple:has(> main#main.self-employed-layout) > header .nav-links { gap: 0 !important; }
+  body.simple:has(> main#main.self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
+    padding-inline: .1875rem !important;
+  }
+}
+@media (max-width: 34rem) {
+  body.simple .se-hero-form .pilot-contact-card .u-form-grid { grid-template-columns: minmax(0, 1fr); row-gap: .5rem; }
+  body.simple .self-employed-layout .se-hero h1 { text-wrap: wrap; margin-bottom: .8rem; }
+  .se-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .se-actions .se-button { padding-inline: .55rem; font-size: .875rem; text-align: center; }
+  .se-trust { column-gap: .65rem; padding-block: .25rem; }
+  .se-trust a { font-size: .8125rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .se-path { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .se-path:hover { transform: translateY(-4px); border-color: #b7c7d8; box-shadow: var(--se-shadow); }
+}
+</style>
 </head>
 <body class="u-program-page public-header-page advisory-site simple">
 <!-- Google Tag Manager (noscript) -->
@@ -382,40 +803,28 @@ body.simple .statewide-self-employed .u-hero-ctas .u-btn-secondary {
 </nav>
 </div>
 </header>
-<main id="main" class="statewide-loan-guide statewide-self-employed">
+<main id="main" class="statewide-loan-guide statewide-self-employed self-employed-layout">
 <nav aria-label="Breadcrumb" class="blueprint-breadcrumb">
 <ol><li><a href="/">Home</a></li><li><a href="/products.html">Mortgage Options</a></li><li><span aria-current="page">Self-employed mortgages</span></li></ol>
 </nav>
-<section class="u-hero" aria-labelledby="journey-title">
-<div class="container">
-<div class="u-hero-inner">
-<h1 id="journey-title">Self-Employed Mortgages in Austin, TX</h1>
-<p class="u-hero-lead"><strong>Strong business cash flow. Low taxable income on paper. Let’s get you approved for the home you actually afford.</strong></p>
-<p class="u-hero-lead">Big banks look at Line 31 of your tax return and punish you for smart write-offs. As an independent Austin mortgage broker, I compare traditional loans alongside Bank Statement, 1099, and CPA P&amp;L programs across dozens of lenders—so you get approved based on what your business actually brings in.</p>
-<p class="u-hero-ctas">
-<a class="u-btn-primary" href="#next-step" data-native-anchor>Send Your Scenario</a>
-<a class="u-btn-secondary" href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">Book a 15-Min Call<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
-</p>
-<p class="u-hero-lead">No hard credit pull. No tax returns required just to look at your numbers. I review every file myself.</p>
-<div class="loan-guide-meta">
-<p class="u-hero-byline">By <a href="/about.html">Adam Styer</a>, Senior Loan Officer · NMLS #513013 · Company NMLS #2072896</p>
-<p class="u-hero-reviewed">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
-</div>
-</div>
-</div>
-</section>
-<section class="u-section" id="can-i-qualify" aria-labelledby="self-employed-summary-heading">
-<div class="u-container">
-<article class="u-facts">
-<h2 id="self-employed-summary-heading">Quick Summary: How Self-Employed Mortgages Work in Texas</h2>
-<h3>What is a self-employed mortgage?</h3>
-<p>A self-employed mortgage is any home loan—including Conventional, FHA, VA, Jumbo, or Non-QM—tailored to business owners, freelancers, and 1099 contractors. In Texas, self-employed buyers can qualify using two years of tax returns (with eligible add-backs like depreciation) or through alternative documentation like 12–24 months of bank statements, 1099s, or a CPA-prepared profit and loss statement.</p>
-</article>
-</div>
-</section>
-<div class="loan-guide-review-row">
-<section class="u-section" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
-<div class="u-container" id="quick-options">
+<section class="se-hero" aria-labelledby="journey-title">
+  <div class="se-shell se-hero-grid">
+    <div class="se-hero-copy">
+      <h1 id="journey-title">Self-Employed Mortgages in Austin, TX</h1>
+      <p class="se-tagline"><strong>Strong business cash flow. Low taxable income on paper. Let’s get you approved for the home you actually afford.</strong></p>
+      <div class="se-actions">
+      <a class="se-button" href="#next-step" data-native-anchor>Send Your Scenario</a>
+      <a class="se-button se-button--secondary" href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">Book a 15-Min Call<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <div class="se-trust" role="group" aria-label="Client reviews">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Adam%20Styer&amp;query_place_id=ChIJYy5uEFPKRIYRmF-k_5gPk74" rel="noopener" target="_blank"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg><strong>5.0</strong> Google rating<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://www.zillow.com/lender-profile/adamstyer/" rel="noopener" target="_blank"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg><strong>4.98</strong> Zillow rating<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
+        <a href="/testimonials.html">141 reviews</a>
+      </div>
+      <p class="se-note">No hard credit pull. No tax returns required just to look at your numbers. I review every file myself.</p>
+    </div>
+    <section class="se-hero-form" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
+<div id="quick-options">
 <div class="journey-card pilot-contact-card" id="scenario-review">
 <h2 id="pilot-contact-heading">Request a mortgage review</h2>
 <p class="pilot-contact-intro">Briefly describe your business, how you’re paid, and what you’re looking to finance.</p>
@@ -500,107 +909,155 @@ body.simple .statewide-self-employed .u-hero-ctas .u-btn-secondary {
 <p id="detailed-review" class="u-form-footer-note">Prefer to talk? <a href="tel:+15129566010">Call (512) 956-6010</a> or <a href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">book a 15-minute call<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>. <a href="/privacy.html">Privacy Policy</a>.</p>
 </div>
 </div>
+    </section>
+    <div class="se-hero-context">
+      <p class="se-description">Big banks look at Line 31 of your tax return and punish you for smart write-offs. As an independent Austin mortgage broker, I compare traditional loans alongside Bank Statement, 1099, and CPA P&amp;L programs across dozens of lenders—so you get approved based on what your business actually brings in.</p>
+      <div class="se-credit">
+        <p>By <a href="/about.html">Adam Styer</a>, Senior Loan Officer · NMLS #513013 · Company NMLS #2072896</p>
+        <p>Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+      </div>
+    </div>
+  </div>
 </section>
-<div class="loan-guide-followup">
-<section class="u-section" aria-labelledby="self-employed-problem-heading">
-<div class="u-container">
-<h2 id="self-employed-problem-heading">The Problem: Your CPA and Your Bank Want Opposite Things</h2>
-<p>Every April, your CPA works hard to lower your taxable income. Every time you apply for a mortgage, a traditional bank uses that exact same low number to shrink your buying power.</p>
-<p>If you own 25% or more of a business, most big banks run a rigid formula on your last two years of tax returns. They miss retained earnings, ignore real cash flow, and leave you wondering why a successful business owner can't get a straight answer on a home loan.</p>
-</div>
+<section class="se-band" id="can-i-qualify" aria-labelledby="self-employed-summary-heading">
+  <div class="se-shell se-summary">
+    <h2 class="se-title" id="self-employed-summary-heading">Quick Summary: How Self-Employed Mortgages Work in Texas</h2>
+    <div>
+      <h3>What is a self-employed mortgage?</h3>
+      <p>A self-employed mortgage is any home loan—including Conventional, FHA, VA, Jumbo, or Non-QM—tailored to business owners, freelancers, and 1099 contractors. In Texas, self-employed buyers can qualify using two years of tax returns (with eligible add-backs like depreciation) or through alternative documentation like 12–24 months of bank statements, 1099s, or a CPA-prepared profit and loss statement.</p>
+    </div>
+  </div>
 </section>
-<section class="u-section" aria-labelledby="self-employed-costs-heading">
-<div class="u-container">
-<h2 id="self-employed-costs-heading">Why Guessing With the Wrong Lender Costs You</h2>
-<p>In a fast market like Austin, applying with a loan officer who only knows W-2 paystubs creates expensive problems:</p>
-<ul>
-<li><strong>Wasted weeks in underwriting:</strong> A bank pre-approves you off a quick phone call, only for an underwriter to slash your income three weeks into a contract.</li>
-<li><strong>Bad tax advice:</strong> A loan officer tells you to stop taking legal deductions or amend prior returns—costing you thousands with the IRS when a better loan program already exists.</li>
-<li><strong>Overpaying on rate:</strong> Some lenders push high-rate Non-QM loans right away without checking if standard tax-return add-backs would have qualified you for a cheaper Conventional loan.</li>
-</ul>
-</div>
+<section class="se-band se-band--paper" aria-labelledby="self-employed-problem-heading">
+  <div class="se-shell">
+    <h2 class="se-title" id="self-employed-problem-heading">The Problem: Your CPA and Your Bank Want Opposite Things</h2>
+    <p class="se-intro">Every April, your CPA works hard to lower your taxable income. Every time you apply for a mortgage, a traditional bank uses that exact same low number to shrink your buying power.</p>
+    <p class="se-intro">If you own 25% or more of a business, most big banks run a rigid formula on your last two years of tax returns. They miss retained earnings, ignore real cash flow, and leave you wondering why a successful business owner can't get a straight answer on a home loan.</p>
+    <section class="se-costs" aria-labelledby="self-employed-costs-heading">
+      <h2 class="se-title" id="self-employed-costs-heading">Why Guessing With the Wrong Lender Costs You</h2>
+      <p class="se-intro">In a fast market like Austin, applying with a loan officer who only knows W-2 paystubs creates expensive problems:</p>
+      <ul class="se-warning-grid" role="list">
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5 3 18a1.4 1.4 0 0 0 1.2 2h15.6a1.4 1.4 0 0 0 1.2-2L13.5 4.5a1.7 1.7 0 0 0-3 0ZM12 9v4m0 3h.01"/></svg><strong>Wasted weeks in underwriting:</strong><p>A bank pre-approves you off a quick phone call, only for an underwriter to slash your income three weeks into a contract.</p></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5 3 18a1.4 1.4 0 0 0 1.2 2h15.6a1.4 1.4 0 0 0 1.2-2L13.5 4.5a1.7 1.7 0 0 0-3 0ZM12 9v4m0 3h.01"/></svg><strong>Bad tax advice:</strong><p>A loan officer tells you to stop taking legal deductions or amend prior returns—costing you thousands with the IRS when a better loan program already exists.</p></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5 3 18a1.4 1.4 0 0 0 1.2 2h15.6a1.4 1.4 0 0 0 1.2-2L13.5 4.5a1.7 1.7 0 0 0-3 0ZM12 9v4m0 3h.01"/></svg><strong>Overpaying on rate:</strong><p>Some lenders push high-rate Non-QM loans right away without checking if standard tax-return add-backs would have qualified you for a cheaper Conventional loan.</p></li>
+      </ul>
+    </section>
+  </div>
 </section>
-<section class="u-section" id="business-owners" aria-labelledby="qualification-details-heading">
-<div class="u-container" id="income-paths">
-<h2 id="qualification-details-heading">The Solution: Compare Every Path Side-by-Side</h2>
-<p>You don't need to know which mortgage program to ask for before we talk. When you send over your scenario, I run your file two ways—the traditional tax-return way and the alternative-cash-flow way—across dozens of wholesale lenders.</p>
-<h3 id="low-taxable-income">1. Traditional Loans (Conventional, FHA, VA &amp; Jumbo)</h3>
-<p>If your tax returns already support the payment—or get there once we add back depreciation, depletion, or one-time business expenses—we go the traditional route. You get standard market rates and lower down payment options without paying a "self-employed penalty."</p>
-<h3 id="borrower-situations">2. <a href="/bank-statement-loans.html">Bank Statement Loans</a> (12 or 24 Months)</h3>
-<p>If write-offs keep your net income low, we qualify you using 12 or 24 months of business or personal bank deposits. Lenders apply an expense factor (often 50% standard, or as low as 10%–15% with a CPA expense letter) to calculate your real monthly cash flow.</p>
-<h3>3. <a href="/1099-only-mortgage-texas.html">1099-Only Mortgages</a></h3>
-<p>Built for independent contractors, realtors, and consultants paid via 1099. Instead of digging through Schedule C deductions, lenders take your gross 1099 earnings and apply a flat expense factor (typically 10%) to determine your qualifying income.</p>
-<h3 id="k1-multi-entity">4. <a href="/p-and-l-mortgage-texas.html">CPA Profit &amp; Loss (P&amp;L)</a> &amp; K-1 Loans</h3>
-<p>For established business owners with clean bookkeeping or multi-entity S-Corps/partnerships, certain programs allow a CPA-prepared P&amp;L statement or verified K-1 distributions to document income without full tax-return underwriting.</p>
-</div>
+<section class="se-band" id="business-owners" aria-labelledby="qualification-details-heading">
+  <div class="se-shell" id="income-paths">
+    <h2 class="se-title" id="qualification-details-heading">The Solution: Compare Every Path Side-by-Side</h2>
+    <p class="se-intro">You don't need to know which mortgage program to ask for before we talk. When you send over your scenario, I run your file two ways—the traditional tax-return way and the alternative-cash-flow way—across dozens of wholesale lenders.</p>
+    <div class="se-path-grid">
+      <article class="se-path">
+        <div class="se-path-top">
+          <span class="se-path-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5.5 9v11h13V9M10 20v-6h4v6"/></svg></span>
+          <span class="se-path-badge">Best for: Strong tax returns</span>
+        </div>
+        <h3 id="low-taxable-income">1. Traditional Loans (Conventional, FHA, VA &amp; Jumbo)</h3>
+        <p>If your tax returns already support the payment—or get there once we add back depreciation, depletion, or one-time business expenses—we go the traditional route. You get standard market rates and lower down payment options without paying a "self-employed penalty."</p>
+      </article>
+      <article class="se-path">
+        <div class="se-path-top">
+          <span class="se-path-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 9-4 9 4v2H3zm2 3v6m4-6v6m6-6v6m4-6v6M3 20h18"/></svg></span>
+          <span class="se-path-badge">Best for: Heavy write-offs</span>
+        </div>
+        <h3 id="borrower-situations">2. <a href="/bank-statement-loans.html">Bank Statement Loans</a> (12 or 24 Months)</h3>
+        <p>If write-offs keep your net income low, we qualify you using 12 or 24 months of business or personal bank deposits. Lenders apply an expense factor (often 50% standard, or as low as 10%–15% with a CPA expense letter) to calculate your real monthly cash flow.</p>
+      </article>
+      <article class="se-path">
+        <div class="se-path-top">
+          <span class="se-path-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V4h8v2M4 7h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM3 12a21 21 0 0 0 18 0M12 12v3"/></svg></span>
+          <span class="se-path-badge">Best for: 1099 Contractors</span>
+        </div>
+        <h3>3. <a href="/1099-only-mortgage-texas.html">1099-Only Mortgages</a></h3>
+        <p>Built for independent contractors, realtors, and consultants paid via 1099. Instead of digging through Schedule C deductions, lenders take your gross 1099 earnings and apply a flat expense factor (typically 10%) to determine your qualifying income.</p>
+      </article>
+      <article class="se-path">
+        <div class="se-path-top">
+          <span class="se-path-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8 16v-4m4 4V8m4 8v-5m4 5V6"/></svg></span>
+          <span class="se-path-badge">Best for: Established businesses</span>
+        </div>
+        <h3 id="k1-multi-entity">4. <a href="/p-and-l-mortgage-texas.html">CPA Profit &amp; Loss (P&amp;L)</a> &amp; K-1 Loans</h3>
+        <p>For established business owners with clean bookkeeping or multi-entity S-Corps/partnerships, certain programs allow a CPA-prepared P&amp;L statement or verified K-1 distributions to document income without full tax-return underwriting.</p>
+      </article>
+    </div>
+  </div>
 </section>
-<section class="u-section bg-light" id="cash-flow-example" style="padding: 56px 0; border-bottom: 1px solid var(--pwe-rule);">
-<div class="u-container" id="technical-guidelines" style="max-width: 880px;">
-<div class="u-section-header" style="text-align: center; margin-bottom: 32px;">
-<span class="u-kicker">A Clear Example</span>
-<h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">Why Tax Returns and Deposits Produce Different Answers</h2>
-<p style="font-size: 16px; color: var(--pwe-slate); max-width: 680px; margin: 0 auto; line-height: 1.6;">The same kind of file, counted two ways: the tax return, and a deposit formula. Gross deposits are not the income figure, and not every deduction comes back.</p>
-</div>
-<!-- ONE VISIBLE CONCISE EXAMPLE CARD -->
-<div class="u-case" style="background: #FFFFFF; border: 1px solid var(--pwe-rule); border-top: 3px solid var(--pwe-brass); border-radius: 4px; padding: clamp(16px, 4vw, 32px);">
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
-<span style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--pwe-brass);">Illustrative Scenario • Cash-Flow Comparison</span>
-<span style="font-size: 13px; color: var(--pwe-slate-light); font-weight: 500;">Sample deposit math</span>
-</div>
-<p style="font-size: 15.5px; line-height: 1.65; color: var(--pwe-slate); margin: 0 0 20px;">
-          One sample uses <strong>$480,000 of deposits ($40,000 a month)</strong> and a tax return that shows $85,000 after deductions. Here is why the two counts come out differently:
-        </p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 18px; margin-bottom: 20px;">
-<div style="background: var(--pwe-bg-warm); border: 1px solid var(--pwe-rule); border-radius: 4px; padding: 20px;">
-<span style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #a12c25; display: block; margin-bottom: 6px;">Traditional Bank (Tax Return Path)</span>
-<div style="font-size: 22px; font-weight: 700; color: var(--pwe-obsidian); margin-bottom: 6px;">$7,083/mo <span style="font-size: 13px; font-weight: 400; color: var(--pwe-slate);">($85,000/yr)</span></div>
-<p style="font-size: 13.5px; line-height: 1.5; color: var(--pwe-slate); margin: 0 0 10px;">Sample tax-return arithmetic: $85,000 divided by 12. Not every deduction is added back.</p>
-<div style="font-size: 13.5px; font-weight: 600; color: #a12c25;">Monthly income on the return.</div>
-</div>
-<div style="background: #FFFFFF; border: 2px solid var(--pwe-brass); border-radius: 4px; padding: 20px; box-shadow: 0 4px 16px rgba(154, 120, 68, 0.08);">
-<span style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--pwe-brass); display: block; margin-bottom: 6px;">Bank Statement Path</span>
-<div style="font-size: 22px; font-weight: 700; color: var(--pwe-obsidian); margin-bottom: 6px;">$20,000/mo <span style="font-size: 13px; font-weight: 400; color: var(--pwe-slate);">($240,000/yr)</span></div>
-<p style="font-size: 13.5px; line-height: 1.5; color: var(--pwe-slate); margin: 0 0 10px;">If this sample uses a 50% expense factor on $40,000 of eligible deposits, half is $20,000.</p>
-<div style="font-size: 13.5px; font-weight: 600; color: #2d6a4f;">Monthly income in this sample.</div>
-</div>
-</div>
-<p style="font-size: 13px; color: var(--pwe-slate-light); line-height: 1.5; margin: 0 0 18px; font-style: italic;">
-This sample uses 50% so the steps are easy to see. A CPA letter explains the business. Eligible deposits are the ones that belong.
-        </p>
-<!-- OPTIONAL ACCESSIBLE DETAIL: CALCULATION FORMULAS & MAPPING -->
-<details class="u-disclose" id="cash-flow-deep-dive" style="background: var(--pwe-bg-warm); border: 1px dashed var(--pwe-rule); border-radius: 4px;">
-<summary style="padding: 14px 18px; cursor: pointer; font-size: 14.5px; font-weight: 600; color: var(--pwe-obsidian); display: flex; justify-content: space-between; align-items: center;">
-<span>See detailed calculation formulas (Schedule C add-backs &amp; deposit math)</span>
-</summary>
-<div class="u-disclose-body" style="padding: 0 18px 18px; font-size: 14px; line-height: 1.6; color: var(--pwe-slate); border-top: 1px solid var(--pwe-rule); padding-top: 14px;">
-<h4 style="font-size: 14px; font-weight: 700; color: var(--pwe-obsidian); margin: 0 0 6px;">1. Conventional Schedule C Add-Back Formula (Original Baseline)</h4>
-<p style="margin: 0 0 8px;">Separate sample, not the card above. Assume $72,000 of net profit and $12,000 of depreciation. Adding back depreciation is not the same as adding back every deduction:</p>
-<p style="font-family: monospace; font-size: 13.5px; background: #FFFFFF; padding: 8px 12px; border: 1px solid var(--pwe-rule); border-radius: 2px; color: var(--pwe-obsidian); margin: 0 0 14px;">($72,000 net profit + $12,000 depreciation) ÷ 12 = $7,000 a month in this sample</p>
-<h4 style="font-size: 14px; font-weight: 700; color: var(--pwe-obsidian); margin: 0 0 6px;">2. Bank-Statement Deposit Calculation ($240,000 Baseline Receipts)</h4>
-<p style="margin: 0 0 6px;">Another sample, with different deposits than the card. Assume $240,000 of eligible deposits and a 50% factor. Same steps, with a smaller deposit total:</p>
-<p style="font-family: monospace; font-size: 13.5px; background: #FFFFFF; padding: 8px 12px; border: 1px solid var(--pwe-rule); border-radius: 2px; color: var(--pwe-obsidian); margin: 0 0 14px;">$240,000 ÷ 12 = $20,000 a month × (1 − 50% assumed expenses) = $10,000 a month in this sample</p>
-<p style="margin: 0;">
-              → For complete underwriting worksheets, formulas, and declining-income analysis, visit our <a href="/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html" style="color: var(--pwe-brass); font-weight: 600; text-decoration: underline;">Self-Employed Income Calculation Guide</a> or our dedicated <a href="/bank-statement-loans.html#income-calculation" style="color: var(--pwe-brass); font-weight: 600; text-decoration: underline;">Bank Statement Mortgage Guide</a>.
-            </p>
-</div>
-</details>
-</div>
-</div>
+<section class="se-band se-band--slate" id="cash-flow-example" aria-labelledby="se-math-heading">
+  <div class="se-shell" id="technical-guidelines">
+    <span class="se-example-kicker">A Clear Example</span>
+    <h2 class="se-title" id="se-math-heading">Why Tax Returns and Deposits Produce Different Answers</h2>
+    <p class="se-intro">The same kind of file, counted two ways: the tax return, and a deposit formula. Gross deposits are not the income figure, and not every deduction comes back.</p>
+    <div class="se-math-example">
+      <div class="se-math-labels">
+        <span>Illustrative Scenario • Cash-Flow Comparison</span>
+        <span>Sample deposit math</span>
+      </div>
+      <p>
+                One sample uses <strong>$480,000 of deposits ($40,000 a month)</strong> and a tax return that shows $85,000 after deductions. Here is why the two counts come out differently:
+              </p>
+      <div class="se-math-grid">
+        <div class="se-math-card">
+          <span class="se-math-path">Traditional Bank (Tax Return Path)</span>
+          <div class="se-math-monthly"><strong>$7,083/mo</strong> <span>($85,000/yr)</span></div>
+          <p>Sample tax-return arithmetic: $85,000 divided by 12. Not every deduction is added back.</p>
+          <p class="se-math-caption">Monthly income on the return.</p>
+        </div>
+        <div class="se-math-card se-math-card--deposits">
+          <span class="se-math-path">Bank Statement Path</span>
+          <div class="se-math-monthly"><strong>$20,000/mo</strong> <span>($240,000/yr)</span></div>
+          <p>If this sample uses a 50% expense factor on $40,000 of eligible deposits, half is $20,000.</p>
+          <p class="se-math-caption">Monthly income in this sample.</p>
+        </div>
+      </div>
+      <p class="se-math-note">
+      This sample uses 50% so the steps are easy to see. A CPA letter explains the business. Eligible deposits are the ones that belong.
+              </p>
+      <details class="se-disclosure se-formulas" id="cash-flow-deep-dive">
+      <summary>
+      <span>See detailed calculation formulas (Schedule C add-backs &amp; deposit math)</span>
+      </summary>
+      <div class="se-disclosure-content">
+      <h4>1. Conventional Schedule C Add-Back Formula (Original Baseline)</h4>
+      <p>Separate sample, not the card above. Assume $72,000 of net profit and $12,000 of depreciation. Adding back depreciation is not the same as adding back every deduction:</p>
+      <p class="se-formula">($72,000 net profit + $12,000 depreciation) ÷ 12 = $7,000 a month in this sample</p>
+      <h4>2. Bank-Statement Deposit Calculation ($240,000 Baseline Receipts)</h4>
+      <p>Another sample, with different deposits than the card. Assume $240,000 of eligible deposits and a 50% factor. Same steps, with a smaller deposit total:</p>
+      <p class="se-formula">$240,000 ÷ 12 = $20,000 a month × (1 − 50% assumed expenses) = $10,000 a month in this sample</p>
+      <p>
+                    → For complete underwriting worksheets, formulas, and declining-income analysis, visit our <a href="/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html">Self-Employed Income Calculation Guide</a> or our dedicated <a href="/bank-statement-loans.html#income-calculation">Bank Statement Mortgage Guide</a>.
+                  </p>
+      </div>
+      </details>
+    </div>
+  </div>
 </section>
-<section class="u-section" id="qualification-steps" aria-labelledby="self-employed-steps-heading">
-<div class="u-container" id="income-documents">
-<h2 id="self-employed-steps-heading">How We Put Your Plan Together (3 Steps)</h2>
-<h3 id="business-history-rules">1. Send what you have (No credit pull)</h3>
-<p>Share a quick note on how you get paid and what you're looking to buy or refinance. You don't need tax returns ready just to start a conversation.</p>
-<h3>2. I run the numbers across multiple lenders</h3>
-<p>I calculate your income under both traditional agency rules and Non-QM guidelines, shopping dozens of capital partners to compare rates, fees, and down payment requirements.</p>
-<h3>3. Pick your best option in writing</h3>
-<p>You get a clear, side-by-side breakdown of your monthly payment and cash to close—so you can make an offer in Austin knowing your financing is rock-solid.</p>
-</div>
+<section class="se-band se-band--navy" id="qualification-steps" aria-labelledby="self-employed-steps-heading">
+  <div class="se-shell" id="income-documents">
+    <h2 class="se-title" id="self-employed-steps-heading">How We Put Your Plan Together (3 Steps)</h2>
+    <div class="se-steps-grid">
+      <div class="se-step">
+        <span class="se-step-number" aria-hidden="true">01</span>
+        <h3 id="business-history-rules">1. Send what you have (No credit pull)</h3>
+        <p>Share a quick note on how you get paid and what you're looking to buy or refinance. You don't need tax returns ready just to start a conversation.</p>
+      </div>
+      <div class="se-step">
+        <span class="se-step-number" aria-hidden="true">02</span>
+        <h3>2. I run the numbers across multiple lenders</h3>
+        <p>I calculate your income under both traditional agency rules and Non-QM guidelines, shopping dozens of capital partners to compare rates, fees, and down payment requirements.</p>
+      </div>
+      <div class="se-step">
+        <span class="se-step-number" aria-hidden="true">03</span>
+        <h3>3. Pick your best option in writing</h3>
+        <p>You get a clear, side-by-side breakdown of your monthly payment and cash to close—so you can make an offer in Austin knowing your financing is rock-solid.</p>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="u-section" id="guide-details" aria-labelledby="tradeoffs">
-<div class="u-container" id="guide-details-heading">
-<h2 id="tradeoffs">Related guides</h2>
+<section class="se-band se-related" id="guide-details" aria-labelledby="tradeoffs">
+<div class="se-shell" id="guide-details-heading">
+<h2 class="se-title" id="tradeoffs">Related guides</h2>
 <ul>
 <li><a href="/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html">How qualifying income is calculated</a></li>
 <li><a href="/asset-depletion-mortgage-texas.html">Mortgages that use eligible assets</a></li>
@@ -610,39 +1067,37 @@ This sample uses 50% so the steps are easy to see. A CPA letter explains the bus
 </ul>
 </div>
 </section>
-<section class="u-section" id="faq" aria-labelledby="self-employed-faq-heading">
-<div class="u-container">
-<h2 id="self-employed-faq-heading">Common Questions About Self-Employed Mortgages in Austin</h2>
-<div class="u-faq-stack">
-<details class="u-faq-item">
+<section class="se-band se-band--paper" id="faq" aria-labelledby="self-employed-faq-heading">
+<div class="se-shell">
+<h2 class="se-title" id="self-employed-faq-heading">Common Questions About Self-Employed Mortgages in Austin</h2>
+<div class="se-faq-list">
+<details class="se-disclosure u-faq-item">
 <summary><h3>Can I get a mortgage in Austin if I write off most of my income?</h3></summary>
-<div class="u-faq-answer"><p><strong>Yes—you can qualify using 12 or 24 months of bank statements, 1099s, or a CPA profit and loss statement instead of your tax returns.</strong> While traditional banks look at your net taxable income after deductions, Non-QM lenders evaluate actual business cash flow. Before going that route, I also check whether standard Conventional add-backs (like depreciation) get you approved at a lower traditional rate.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>Yes—you can qualify using 12 or 24 months of bank statements, 1099s, or a CPA profit and loss statement instead of your tax returns.</strong> While traditional banks look at your net taxable income after deductions, Non-QM lenders evaluate actual business cash flow. Before going that route, I also check whether standard Conventional add-backs (like depreciation) get you approved at a lower traditional rate.</p></div>
 </details>
-<details class="u-faq-item">
+<details class="se-disclosure u-faq-item">
 <summary><h3>How much down payment and credit score do self-employed mortgages require?</h3></summary>
-<div class="u-faq-answer"><p><strong>For bank statement and 1099 loans, minimum credit scores typically start between 620 and 660, with down payments starting at 10% (90% LTV) for strong files.</strong> If your tax returns support a Conventional, FHA, or VA loan, you can still use standard low-down-payment options (0% to 5% down) with no extra self-employed restrictions.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>For bank statement and 1099 loans, minimum credit scores typically start between 620 and 660, with down payments starting at 10% (90% LTV) for strong files.</strong> If your tax returns support a Conventional, FHA, or VA loan, you can still use standard low-down-payment options (0% to 5% down) with no extra self-employed restrictions.</p></div>
 </details>
-<details class="u-faq-item">
+<details class="se-disclosure u-faq-item">
 <summary><h3>Do I need two full years of self-employment to qualify?</h3></summary>
-<div class="u-faq-answer"><p><strong>Usually yes, though some programs allow 12 months of self-employment if you worked in the exact same industry beforehand.</strong> Both Conventional lenders and most bank statement programs look for a two-year track record to prove income stability. If you recently transitioned from a W-2 role to a 1099 contractor or business owner in the same field, I can match your file with lenders that accept a one-year history.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>Usually yes, though some programs allow 12 months of self-employment if you worked in the exact same industry beforehand.</strong> Both Conventional lenders and most bank statement programs look for a two-year track record to prove income stability. If you recently transitioned from a W-2 role to a 1099 contractor or business owner in the same field, I can match your file with lenders that accept a one-year history.</p></div>
 </details>
-<details class="u-faq-item">
+<details class="se-disclosure u-faq-item">
 <summary><h3>Can I use money from my business bank account for my down payment?</h3></summary>
-<div class="u-faq-answer"><p><strong>Yes, as long as you own the business and can show that withdrawing the funds won't hurt daily operations.</strong> Lenders typically ask for a brief letter from your CPA—or a review of recent business bank statements—confirming the cash withdrawal won't negatively impact your company's cash flow. Tell me upfront if your down payment is sitting in a business account so we structure it cleanly from day one.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>Yes, as long as you own the business and can show that withdrawing the funds won't hurt daily operations.</strong> Lenders typically ask for a brief letter from your CPA—or a review of recent business bank statements—confirming the cash withdrawal won't negatively impact your company's cash flow. Tell me upfront if your down payment is sitting in a business account so we structure it cleanly from day one.</p></div>
 </details>
-<details class="u-faq-item">
+<details class="se-disclosure u-faq-item">
 <summary><h3>Are interest rates higher on bank statement and 1099 loans?</h3></summary>
-<div class="u-faq-answer"><p><strong>Yes, Non-QM rates are typically 0.5% to 1.5% higher than standard Conventional rates because they require manual underwriting outside Fannie Mae and Freddie Mac guidelines.</strong> For many Austin business owners, paying slightly more in rate beats giving up tens of thousands of dollars in legal tax deductions. Many clients also use a bank statement loan to buy the house now and refinance into a Conventional loan later once their tax returns align.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>Yes, Non-QM rates are typically 0.5% to 1.5% higher than standard Conventional rates because they require manual underwriting outside Fannie Mae and Freddie Mac guidelines.</strong> For many Austin business owners, paying slightly more in rate beats giving up tens of thousands of dollars in legal tax deductions. Many clients also use a bank statement loan to buy the house now and refinance into a Conventional loan later once their tax returns align.</p></div>
 </details>
-<details class="u-faq-item">
+<details class="se-disclosure u-faq-item">
 <summary><h3>Should I amend my tax returns or take fewer write-offs before buying a house?</h3></summary>
-<div class="u-faq-answer"><p><strong>Do not amend your tax returns or skip legal write-offs before having a mortgage broker review your full picture.</strong> Amending returns triggers red flags with underwriters and costs you extra money with the IRS. Send me your current returns and bank statements first—we can almost always structure a clean approval using the numbers you already have.</p></div>
+<div class="se-disclosure-content u-faq-answer"><p><strong>Do not amend your tax returns or skip legal write-offs before having a mortgage broker review your full picture.</strong> Amending returns triggers red flags with underwriters and costs you extra money with the IRS. Send me your current returns and bank statements first—we can almost always structure a clean approval using the numbers you already have.</p></div>
 </details>
 </div>
 </div>
 </section>
-</div>
-</div>
 </main>
 <footer class="site-footer" id="site-footer">
   <div class="container">
