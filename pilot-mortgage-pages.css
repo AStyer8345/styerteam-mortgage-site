@@ -60,7 +60,7 @@ body.simple .pilot-layout .u-hero > .container .u-hero-actions {
   padding: clamp(1rem, 2.25vw, 1.75rem);
 }
 
-body.simple main .pilot-contact-card h2 {
+body:is(.simple, .advisory-article) main .pilot-contact-card h2 {
   font: 700 clamp(1.45rem, 2.3vw, 1.8rem)/1.15 var(--pwe-serif) !important;
   max-width: none;
   margin: 0 0 .25rem !important;
@@ -119,7 +119,7 @@ body.simple .pilot-rest .u-faq-item > summary > h3 {
   min-width: 0;
 }
 
-body.simple .pilot-contact-card :is(.u-form-grid, .journey-fields, .name-split) {
+body:is(.simple, .advisory-article) .pilot-contact-card :is(.u-form-grid, .journey-fields, .name-split) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .625rem;
@@ -169,18 +169,18 @@ body.advisory-site main .pilot-contact-card details.personal-support > summary {
   resize: vertical;
 }
 
-body.simple .pilot-contact-card form label:not(.u-form-consent, .journey-consent) {
+body:is(.simple, .advisory-article) .pilot-contact-card form label:not(.u-form-consent, .journey-consent) {
   margin-bottom: .25rem;
   font-size: .8125rem;
   text-transform: none;
   letter-spacing: normal;
 }
 
-body.simple .pilot-contact-card .journey-hint {
+body:is(.simple, .advisory-article) .pilot-contact-card .journey-hint {
   margin: .25rem 0 0;
 }
 
-body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) {
+body:is(.simple, .advisory-article) .pilot-contact-card :is(.journey-consent, .u-form-consent) {
   display: flex;
   align-items: flex-start;
   gap: .5rem;
@@ -189,8 +189,8 @@ body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) {
   text-align: left;
 }
 
-body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent),
-body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) span {
+body:is(.simple, .advisory-article) .pilot-contact-card :is(.journey-consent, .u-form-consent),
+body:is(.simple, .advisory-article) .pilot-contact-card :is(.journey-consent, .u-form-consent) span {
   color: var(--simple-text) !important;
   font-size: .8125rem;
   line-height: 1.45;
@@ -207,7 +207,7 @@ body.simple .pilot-contact-card :is(.journey-consent, .u-form-consent) span {
   margin: .125rem 0 0;
 }
 
-body.simple .pilot-contact-card button[type="submit"] {
+body:is(.simple, .advisory-article) .pilot-contact-card button[type="submit"] {
   width: 100%;
   min-height: 44px;
   margin: var(--spacing-xs) 0 0;
@@ -362,7 +362,7 @@ body.simple main .loan-inquiry-row > .loan-inquiry-sidebar#next-step {
   padding: 0;
 }
 
-body.simple main .pilot-contact-card {
+body:is(.simple, .advisory-article) main .pilot-contact-card {
   background: var(--color-white) !important;
 }
 
@@ -419,7 +419,7 @@ body.simple main .pilot-contact-card {
 }
 
 @media (max-width: 480px) {
-  body.simple .pilot-contact-card .journey-fields,
+  body:is(.simple, .advisory-article) .pilot-contact-card .journey-fields,
   .pilot-contact-card .journey-fields {
     grid-template-columns: minmax(0, 1fr);
   }
