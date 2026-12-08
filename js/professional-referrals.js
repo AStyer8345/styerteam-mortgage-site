@@ -23,6 +23,7 @@
     if(button){button.disabled=true;button.dataset.label=button.textContent;button.textContent='Sending…';}
     if(status)status.textContent='';
     data.set('page_url',window.location.origin+window.location.pathname);
+    data.set('form_elapsed_ms',String((typeof performance !== 'undefined' ? Math.round(performance.now()) : '')));
     try{var ref=new URL(document.referrer);data.set('referrer',ref.origin+ref.pathname);}catch(ignore){data.set('referrer','');}
     try{
       var encoded=new URLSearchParams(data).toString();

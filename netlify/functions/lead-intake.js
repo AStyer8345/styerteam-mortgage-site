@@ -24,6 +24,7 @@
 
 const crypto = require("crypto");
 const { qualifyLead } = require("./lib/lead-qualification");
+const { checkSpam, logBlocked } = require("./lib/spam-check");
 
 const LIST_ID   = process.env.MAILCHIMP_BORROWER_LIST_ID || "";
 const _apiKey   = process.env.MAILCHIMP_API_KEY || process.env.mailchimp_api_key || "";
@@ -87,6 +88,16 @@ exports.handler = async (event) => {
   // Honeypot — silently succeed
   if (body["bot-field"] || body.honeypot) {
     return respond(200, { ok: true });
+  }
+
+  // Junk-name and timing screen. The form-backup path screens before calling
+  // in (event.spamChecked is set in-process only; HTTP requests can't set it).
+  if (!event.spamChecked) {
+    const spam = checkSpam(body);
+    if (spam.blocked) {
+      logBlocked(spam.reason, body, "lead-intake");
+      return respond(200, { ok: true });
+    }
   }
 
   if (typeof body.email !== 'string' || body.email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email.trim())) {

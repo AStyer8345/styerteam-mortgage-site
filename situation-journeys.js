@@ -23,6 +23,7 @@
   // travel in its supported situation field, so no backend rollout is needed.
   function makePayload(data, questions, intent, pageUrl) {
     var payload = Object.fromEntries(data.entries());
+    payload.form_elapsed_ms = (typeof performance !== 'undefined' ? Math.round(performance.now()) : '');
     // The Contact form keeps its established name/message fields for Forms.
     // Normalize them for the same primary intake used by the specialist forms.
     if (data.get('name') && !payload.first_name) {

@@ -839,6 +839,7 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             inquiry_id: window.StyerInquiryId(form),
+            form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''),
             'form-name': form.getAttribute('name'),
             email:        email,
             fname:        fname,
