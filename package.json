@@ -7,7 +7,7 @@
     "build": "npm run validate:knowledge -- --allow-expired && node scripts/bundle-assistant-knowledge.mjs && node scripts/bundle-admin-assets.mjs && node scripts/bundle-site-footer.mjs && npm run audit:forms && npm run audit:attribution && npm run audit:schema && npm run audit:navigation && npm run audit:design && (node scripts/gen-recent-updates.js || true) && node scripts/package-public-site.mjs && (node scripts/indexnow-submit.mjs || true)",
     "test": "node --test tests/*.test.js && tsx --test tests/assistant/*.test.ts",
     "audit:attribution": "node scripts/sync-inquiry-attribution.mjs --check",
-    "audit:forms": "node scripts/audit-form-notifications.mjs",
+    "audit:forms": "node scripts/audit-form-notifications.mjs && node scripts/sync-loan-inquiry-forms.mjs --check",
     "seo:audit": "node scripts/seo-audit.mjs",
     "seo:lastmod": "node scripts/sync-sitemap-lastmod.mjs",
     "seo:registry": "node scripts/generate-seo-registry.mjs",
