@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 const fields = readFileSync(new URL('./loan-inquiry-fields.html', import.meta.url), 'utf8').trimEnd();
 const retiredPages = JSON.parse(readFileSync(new URL('./retired-pages.json', import.meta.url), 'utf8'));
 const check = process.argv.includes('--check');
-const pages = ['.', 'loans'].flatMap(directory =>
+const pages = ['.', 'loans', 'resources/detailed-guides'].flatMap(directory =>
   readdirSync(directory).filter(file => file.endsWith('.html'))
     .map(file => directory === '.' ? file : `${directory}/${file}`)
 ).filter(file => !Object.hasOwn(retiredPages, `/${file}`));

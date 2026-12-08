@@ -3,3 +3,5 @@
 .preserved-guide .btn-primary{color:#172730!important}
 .preserved-guide .blog-card-category,.preserved-guide a strong{color:#70531f}
 .preserved-guide table:focus-visible{outline:2px solid #1b6b73;outline-offset:3px}
+
+.preserved-detail > .loan-inquiry-row { width: 100%; padding-block: 0 !important; }
