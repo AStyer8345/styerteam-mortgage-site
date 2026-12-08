@@ -403,7 +403,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="u-container" id="quick-options">
 <div class="journey-card pilot-contact-card" id="scenario-review">
 <h2 id="pilot-contact-heading">Request a mortgage review</h2>
-<p class="pilot-contact-intro">Please leave out sensitive information.</p>
+<p class="pilot-contact-intro">Sending this form does not trigger a credit check. I read these myself.</p>
+
 <span class="loan-guide-anchor" id="detailed-review"></span>
 <span class="loan-guide-anchor" id="intake-form"></span>
 <span class="loan-guide-anchor" id="reverse-review"></span>
@@ -434,54 +435,63 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <input name="cta_label" type="hidden" value="Request a review">
 <p aria-hidden="true" hidden=""><label>Leave this blank<input autocomplete="off" name="bot-field" tabindex="-1"></label></p>
 <p class="journey-progress" hidden="">Your message</p>
-<fieldset data-journey-step="2" style="border:none; padding:0; margin:0;">
-<legend class="sr-only" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Your financing goal and contact details</legend>
-<div class="u-form-grid">
-<div class="u-form-full">
-<label for="qf-loan-goal">Financing goal *</label>
-<select id="qf-loan-goal" name="loan_goal" required="">
-<option value="">Choose a financing goal</option>
-<option value="Purchase">Buy a home</option>
-<option value="Refinance">Refinance an existing mortgage</option>
-<option value="Invest">Finance an investment property</option>
-<option value="Access equity">Access home equity (cash-out)</option>
-<option value="Explore options">Explore my borrowing options</option>
-</select>
-</div>
-<div>
-<label for="qf-name">Your Name *</label>
-<span class="name-split"><input id="qf-name" aria-label="First name" autocomplete="given-name" maxlength="80" name="first_name" placeholder="First" required="" type="text"><input aria-label="Last name" autocomplete="family-name" maxlength="80" name="last_name" placeholder="Last" required="" type="text"><input data-full-name="" name="name" type="hidden" value=""></span>
-</div>
-<div>
-<label for="qf-email">Email Address *</label>
-<input autocomplete="email" id="qf-email" maxlength="160" name="email" placeholder="jane@example.com" required="" type="email">
-</div>
-<div class="u-form-full">
-<label for="qf-phone">Phone (optional)</label>
-<input autocomplete="tel" id="qf-phone" maxlength="30" name="phone" placeholder="(512) 555-0123" type="tel">
-</div>
-<div class="u-form-full">
-<label for="qf-message">Financing plans or questions (optional)</label>
-<textarea id="qf-message" maxlength="2000" name="message" placeholder="Purchase price, property type, income structure, or question..." rows="3"></textarea>
-</div>
-<details class="personal-support"><summary>How did you hear about The Styer Team? (optional)</summary><div class="u-form-full form-group self-reported-source-field">
-<label for="contact-heard-about">How did you first hear about Adam? (optional)</label>
-<select id="contact-heard-about" name="self_reported_source">
-<option value="">Choose if you remember</option>
-<option value="ChatGPT">ChatGPT</option>
-<option value="Gemini">Gemini</option>
-<option value="Other AI assistant">Other AI assistant</option>
-<option value="Google Search">Google Search</option>
-<option value="Referral">Referral / CPA / Realtor</option>
-<option value="Other / not sure">Other / not sure</option>
-</select>
-</div></details>
-<label class="u-form-consent">
-<input name="tcpa_consent" required="" type="checkbox" aria-required="true">
-<span>I agree to be contacted by Adam Styer via phone, email, or text about mortgage options. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to opt out. *</span>
-</label>
-<button class="u-form-submit" type="submit">Request a review</button>
-</div>
+<fieldset data-journey-step="2">
+  <legend class="conversation-legend sr-only">Your financing goal and contact details</legend>
+  <div class="journey-fields">
+    <div class="journey-field journey-full">
+      <label for="qf-loan-goal">Financing goal *</label>
+      <select id="qf-loan-goal" name="loan_goal" required>
+        <option value="">Choose a financing goal</option>
+        <option value="Purchase">Buy a home</option>
+        <option value="Refinance">Refinance</option>
+        <option value="Invest">Finance an investment property</option>
+        <option value="Access equity">Access home equity</option>
+        <option value="Explore options">Explore my options</option>
+      </select>
+    </div>
+    <div class="journey-field journey-full">
+      <label for="qf-name">Your name *</label>
+      <span class="name-split">
+        <input id="qf-name" aria-label="First name" autocomplete="given-name" maxlength="80" name="first_name" placeholder="First" required type="text">
+        <input aria-label="Last name" autocomplete="family-name" maxlength="80" name="last_name" placeholder="Last" required type="text">
+        <input data-full-name="" name="name" type="hidden" value="">
+      </span>
+    </div>
+    <div class="journey-field">
+      <label for="qf-email">Email *</label>
+      <input autocomplete="email" id="qf-email" maxlength="160" name="email" required type="email">
+    </div>
+    <div class="journey-field">
+      <label for="qf-phone">Phone (optional)</label>
+      <input autocomplete="tel" id="qf-phone" maxlength="30" name="phone" type="tel">
+    </div>
+    <div class="journey-field journey-full">
+      <label for="qf-message">Financing plans or questions (optional)</label>
+      <textarea aria-describedby="qf-message-hint" id="qf-message" maxlength="2000" name="message" placeholder="Share a question or a little about your plans…" rows="3"></textarea>
+      <p class="journey-hint" id="qf-message-hint">Please leave out sensitive financial information.</p>
+    </div>
+    <input name="preferred_follow_up" type="hidden" value="">
+  </div>
+  <details class="personal-support">
+    <summary>How did you hear about The Styer Team? (optional)</summary>
+    <div class="journey-field journey-full form-group self-reported-source-field">
+      <label for="contact-heard-about">How did you first hear about Adam? (optional)</label>
+      <select id="contact-heard-about" name="self_reported_source">
+        <option value="">Choose if you remember</option>
+        <option value="ChatGPT">ChatGPT</option>
+        <option value="Gemini">Gemini</option>
+        <option value="Other AI assistant">Other AI assistant</option>
+        <option value="Google Search">Google Search</option>
+        <option value="Referral">Referral</option>
+        <option value="Other / not sure">Other / not sure</option>
+      </select>
+    </div>
+  </details>
+  <label class="journey-consent">
+    <input name="tcpa_consent" required type="checkbox">
+    <span>I agree to be contacted by Adam Styer via phone, email, or text about mortgage options. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to opt out. *</span>
+  </label>
+  <button class="journey-button journey-submit" type="submit">Request a review</button>
 </fieldset>
 <div aria-atomic="true" aria-live="polite" class="journey-status" hidden="" role="status" tabindex="-1"></div>
 </form>

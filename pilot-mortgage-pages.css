@@ -318,3 +318,109 @@ body.simple .pilot-contact-card button[type="submit"] {
     --pilot-anchor-offset: 0px;
   }
 }
+
+.loan-direct-answer {
+  max-width: 68ch;
+  margin: 0 0 .875rem;
+  color: inherit;
+  font-size: clamp(1rem, 1.5vw, 1.1875rem);
+  line-height: 1.55;
+}
+
+body.simple .loan-answer-hero :is(.se-hero-copy, .dscr-hero-copy) {
+  padding-top: 0;
+}
+
+.loan-answer-hero :is(.se-hero-context, .dscr-hero-context) {
+  margin-top: 1rem;
+}
+
+body.simple main .loan-inquiry-opening {
+  padding-block: clamp(1.25rem, 3vw, 2.25rem) !important;
+}
+
+.loan-inquiry-row {
+  width: min(72rem, calc(100% - 2 * clamp(1.125rem, 3vw, 1.5rem)));
+  margin-inline: auto;
+}
+
+.loan-inquiry-sidebar,
+body.simple main .loan-inquiry-row > .loan-inquiry-sidebar#next-step {
+  min-width: 0;
+  width: min(100%, 42rem);
+  margin: 0 auto 1.5rem;
+  padding: 0 !important;
+  scroll-margin-top: 1rem !important;
+}
+
+.loan-inquiry-row > section:not(.loan-inquiry-sidebar) {
+  padding-block: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.loan-inquiry-sidebar > .u-container {
+  width: 100%;
+  padding: 0;
+}
+
+body.simple main .pilot-contact-card {
+  background: var(--color-white) !important;
+}
+
+.pilot-contact-card .journey-form {
+  margin: 0;
+  max-width: none;
+}
+
+.pilot-contact-card .journey-fields,
+.pilot-contact-card .name-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .625rem;
+}
+
+.pilot-contact-card .journey-hint {
+  margin: .25rem 0 0;
+}
+
+@media (min-width: 1024px) {
+  .loan-inquiry-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(21rem, 26rem);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: start;
+    margin-block-end: 1.5rem;
+  }
+
+  .loan-inquiry-row > section:not(.loan-inquiry-sidebar) {
+    grid-area: 1 / 1;
+    min-width: 0;
+    padding-block: 0;
+  }
+
+  .loan-inquiry-row > section:not(.loan-inquiry-sidebar) > :is(.container, .u-container, .se-shell, .dscr-shell, .asset-shell, .rental-shell, .ten99-wrap) {
+    width: 100%;
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  .loan-inquiry-row > .loan-inquiry-sidebar {
+    grid-area: 1 / 2;
+    margin-block-end: 0;
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 860px) {
+  .loan-inquiry-row > .loan-inquiry-sidebar,
+  .loan-guide-review-row > #next-step {
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+  }
+}
+
+@media (max-width: 480px) {
+  body.simple .pilot-contact-card .journey-fields,
+  .pilot-contact-card .journey-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

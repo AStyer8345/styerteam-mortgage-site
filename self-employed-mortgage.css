@@ -527,10 +527,7 @@ body.simple .investment-layout .se-costs .se-title {
 .investment-layout .se-band--navy { color: #fff; }
 .investment-layout .se-step-number { color: rgba(221, 237, 255, .4); }
 .investment-layout .investment-extra-review { margin-top: 1.75rem; scroll-margin-top: var(--se-anchor); }
-.investment-extra-review .hero-quick-form { margin: 0 auto; }
-.investment-extra-review :is(#hero-quick-form-success, #hero-quick-form-wrap) {
-  scroll-margin-top: var(--se-anchor);
-}
+.investment-extra-review p + p { margin-top: .5rem; }
 
 @media (max-width: 34rem) {
   .investment-layout .se-trust { column-gap: .35rem; }
