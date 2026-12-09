@@ -15,7 +15,17 @@ test('every retired page returns exactly one 301 to a live page', async () => {
       const hop = matchRequest(config, { path: source });
       assert.deepEqual(hop && [hop.status, hop.destination], [301, destination], source);
     }
-    const [target, anchor] = destination.split('#');
+    const targetUrl = new URL(destination, 'https://styerteam.com');
+    const target = targetUrl.pathname;
+    const anchor = targetUrl.hash.slice(1);
+    if (destination.startsWith('https://styerteam.com/')) {
+      for (const host of ['styermortgage.com', 'www.styermortgage.com', 'www.styerteam.com']) {
+        for (const source of [page, page.replace(/\.html$/, '')]) {
+          const hop = matchRequest(config, { host, path: source });
+          assert.deepEqual(hop && [hop.status, hop.destination], [301, destination], host + source);
+        }
+      }
+    }
     assert.equal(matchRequest(config, { path: target }), null, `${target} must not redirect again`);
     assert.ok(fs.existsSync(path.join(root, target)), `${target} must exist`);
     assert.ok(!retired[target], `${target} must not be retired`);

@@ -1,3 +1,11 @@
+# Consolidated community guides. Match before the legacy-domain catch-all.
+/liberty-hill-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill  301!
+/liberty-hill-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill  301!
+/marble-falls-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#marble-falls  301!
+/marble-falls-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#marble-falls  301!
+/taylor-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#taylor  301!
+/taylor-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#taylor  301!
+
 # Primary-domain consolidation. One hop from adamstyer.com and styermortgage.com
 # onto https://styerteam.com. These rules apply only after those domains are
 # attached to this site. This change does not attach domains or edit DNS.
@@ -51,13 +59,10 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /hutto-mortgage-lender  /hutto-mortgage-lender.html  301!
 /jarrell-mortgage-lender  /jarrell-mortgage-lender.html  301!
 /lakeway-mortgage-lender  /lakeway-mortgage-lender.html  301!
-/liberty-hill-mortgage-lender  /liberty-hill-mortgage-lender.html  301!
 /manor-mortgage-lender  /manor-mortgage-lender.html  301!
-/marble-falls-mortgage-lender  /marble-falls-mortgage-lender.html  301!
 /new-braunfels-mortgage-lender  /new-braunfels-mortgage-lender.html  301!
 /smithville-mortgage-lender  /smithville-mortgage-lender.html  301!
 /spicewood-mortgage-lender  /spicewood-mortgage-lender.html  301!
-/taylor-mortgage-lender  /taylor-mortgage-lender.html  301!
 
 # Niche cluster (SEO pivot 2026-05-25 — self-employed + HNW non-QM)
 /bank-statement-loans  /bank-statement-loans.html  301!

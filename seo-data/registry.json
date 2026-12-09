@@ -669,36 +669,9 @@
       "consolidationStatus": "canonical"
     },
     {
-      "url": "https://styermortgage.com/liberty-hill-mortgage-lender.html",
-      "intent": "liberty hill mortgage lender",
-      "queryGroup": "liberty hill mortgage lender",
-      "pageType": "location",
-      "owner": "Adam Styer",
-      "reviewed": "2026-08-19",
-      "consolidationStatus": "canonical"
-    },
-    {
       "url": "https://styermortgage.com/spicewood-mortgage-lender.html",
       "intent": "spicewood mortgage lender",
       "queryGroup": "spicewood mortgage lender",
-      "pageType": "location",
-      "owner": "Adam Styer",
-      "reviewed": null,
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/marble-falls-mortgage-lender.html",
-      "intent": "marble falls mortgage lender",
-      "queryGroup": "marble falls mortgage lender",
-      "pageType": "location",
-      "owner": "Adam Styer",
-      "reviewed": null,
-      "consolidationStatus": "canonical"
-    },
-    {
-      "url": "https://styermortgage.com/taylor-mortgage-lender.html",
-      "intent": "taylor mortgage lender",
-      "queryGroup": "taylor mortgage lender",
       "pageType": "location",
       "owner": "Adam Styer",
       "reviewed": null,

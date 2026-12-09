@@ -1,0 +1,174 @@
+.local-buying-guide {
+  --local-ink: #182939;
+  --local-copy: #35495a;
+  --local-line: #d7e1e7;
+  --local-paper: #f2f6f8;
+  color: var(--local-copy);
+}
+
+.local-buying-guide .local-shell {
+  width: min(100% - 2.25rem, 68rem);
+  margin-inline: auto;
+}
+
+.local-buying-guide .local-hero {
+  background: var(--local-paper);
+  border-block: 1px solid var(--local-line);
+  padding-block: clamp(2.25rem, 6vw, 4.75rem);
+}
+
+.local-buying-guide .local-hero-grid,
+.local-buying-guide .local-inquiry {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.local-buying-guide h1,
+.local-buying-guide h2,
+.local-buying-guide h3 {
+  color: var(--local-ink);
+  text-wrap: balance;
+}
+
+.local-buying-guide .local-hero h1 {
+  max-width: 22ch;
+  margin: 0 0 1rem;
+  font-size: clamp(2.05rem, 5.15vw, 4rem);
+  line-height: 1.09;
+}
+
+.local-buying-guide .local-lede {
+  max-width: 62ch;
+  font-size: clamp(1.08rem, 1.8vw, 1.25rem);
+  line-height: 1.58;
+}
+
+.local-buying-guide .local-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  margin-block: 1.25rem 1rem;
+}
+
+.local-buying-guide .local-byline {
+  margin: 0;
+  font-size: .9rem;
+}
+
+.local-buying-guide .local-hero-photo {
+  width: 100%;
+  height: auto;
+  align-self: center;
+  border-radius: .65rem;
+}
+
+.local-buying-guide .local-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem 1.35rem;
+  padding-block: 1.3rem;
+  border-bottom: 1px solid var(--local-line);
+}
+
+.local-buying-guide .local-jump a,
+.local-buying-guide .local-text-link {
+  font-weight: 650;
+}
+
+.local-buying-guide :is(.local-section, .local-inquiry, .local-area-list article, .local-community-links li, [id="quick-quote"]) {
+  scroll-margin-top: 7rem;
+}
+
+.local-buying-guide .local-section {
+  padding-block: clamp(1.65rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--local-line);
+}
+
+.local-buying-guide .local-section > :is(p, ol, ul):not(.local-community-links) {
+  max-width: 73ch;
+}
+
+.local-buying-guide :is(.local-section, .local-inquiry) h2 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1.5rem, 3.3vw, 2.2rem);
+  line-height: 1.23;
+}
+
+.local-buying-guide .local-section h3 {
+  margin: 0 0 .45rem;
+  font-size: 1.25rem;
+}
+
+.local-buying-guide .local-section p,
+.local-buying-guide .local-inquiry p {
+  margin: 0 0 .85rem;
+}
+
+.local-buying-guide .local-checklist {
+  padding-inline-start: 1.4rem;
+  margin-block: .8rem 1rem;
+}
+
+.local-buying-guide .local-checklist li + li {
+  margin-top: .55rem;
+}
+
+.local-buying-guide .local-area-list article {
+  max-width: 73ch;
+  padding-block: 1.15rem;
+}
+
+.local-buying-guide .local-area-list article + article {
+  border-top: 1px solid var(--local-line);
+}
+
+.local-buying-guide .local-sources {
+  font-size: .93rem;
+}
+
+.local-buying-guide .local-area-list article > :last-child,
+.local-buying-guide .local-section > :last-child {
+  margin-bottom: 0;
+}
+
+.local-buying-guide .local-inquiry {
+  padding: clamp(1rem, 4vw, 2.25rem);
+  margin-top: clamp(1.75rem, 5vw, 3.75rem);
+  background: var(--local-paper);
+  border: 1px solid var(--local-line);
+  border-radius: .65rem;
+}
+
+.local-buying-guide .local-form {
+  min-width: 0;
+  padding: clamp(.85rem, 3vw, 1.35rem);
+  background: #fff;
+  border: 1px solid var(--local-line);
+  border-radius: .5rem;
+}
+
+.local-buying-guide .local-form .btn {
+  white-space: normal;
+}
+
+.local-buying-guide .local-community-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr));
+  gap: .55rem 1.15rem;
+  padding-inline-start: 1.15rem;
+  margin-block: 1rem 0;
+}
+
+@media (max-width: 46rem) {
+  .local-buying-guide .local-hero-grid,
+  .local-buying-guide .local-inquiry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .local-buying-guide .local-hero-photo {
+    max-width: 36rem;
+  }
+}
