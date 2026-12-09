@@ -401,15 +401,15 @@ body.simple .self-employed-layout .se-faq-list .se-disclosure > summary {
   .se-hero-context { grid-area: context; }
 }
 @media (min-width: 1000px) and (max-width: 1119px) {
-  body.simple:has(> main#main.self-employed-layout) > header .nav-links { gap: 2px !important; }
-  body.simple:has(> main#main.self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
+  body.simple:has(> main:is(#main, #main-content).self-employed-layout) > header .nav-links { gap: 2px !important; }
+  body.simple:has(> main:is(#main, #main-content).self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
     padding-inline: .4rem !important;
   }
 }
 /* At the shared menu breakpoint, the text contact link is also visible. */
 @media (width: 1000px) {
-  body.simple:has(> main#main.self-employed-layout) > header .nav-links { gap: 0 !important; }
-  body.simple:has(> main#main.self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
+  body.simple:has(> main:is(#main, #main-content).self-employed-layout) > header .nav-links { gap: 0 !important; }
+  body.simple:has(> main:is(#main, #main-content).self-employed-layout) > header .nav-links > li > a:not(.nav-phone) {
     padding-inline: .1875rem !important;
   }
 }
