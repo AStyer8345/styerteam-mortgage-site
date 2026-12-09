@@ -11,6 +11,36 @@
   },
   "redirects": [
     {
+      "source": "/liberty-hill-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill",
+      "statusCode": 301
+    },
+    {
+      "source": "/liberty-hill-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill",
+      "statusCode": 301
+    },
+    {
+      "source": "/marble-falls-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#marble-falls",
+      "statusCode": 301
+    },
+    {
+      "source": "/marble-falls-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#marble-falls",
+      "statusCode": 301
+    },
+    {
+      "source": "/taylor-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#taylor",
+      "statusCode": 301
+    },
+    {
+      "source": "/taylor-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#taylor",
+      "statusCode": 301
+    },
+    {
       "source": "/about",
       "has": [
         {
@@ -263,18 +293,8 @@
       "statusCode": 301
     },
     {
-      "source": "/liberty-hill-mortgage-lender",
-      "destination": "/liberty-hill-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
       "source": "/manor-mortgage-lender",
       "destination": "/manor-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/marble-falls-mortgage-lender",
-      "destination": "/marble-falls-mortgage-lender.html",
       "statusCode": 301
     },
     {
@@ -290,11 +310,6 @@
     {
       "source": "/spicewood-mortgage-lender",
       "destination": "/spicewood-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/taylor-mortgage-lender",
-      "destination": "/taylor-mortgage-lender.html",
       "statusCode": 301
     },
     {

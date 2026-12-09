@@ -138,7 +138,14 @@ export function buildConfig({ redirectsText, tomlText } = {}) {
     if (retiredSources.has(rule.source)) redirects.splice(index, 1);
     else if (retiredSources.has(rule.destination)) rule.destination = retiredSources.get(rule.destination);
   }
-  for (const [source, destination] of retiredSources) redirects.push({ source, destination, statusCode: 301 });
+  const canonicalRetirements = [];
+  for (const [source, destination] of retiredSources) {
+    const rule = { source, destination, statusCode: 301 };
+    // Absolute targets also apply on legacy hosts, ahead of their catch-all redirects.
+    if (destination.startsWith('https://styerteam.com/')) canonicalRetirements.push(rule);
+    else redirects.push(rule);
+  }
+  redirects.unshift(...canonicalRetirements);
 
   const headers = parseTomlHeaders(toml).map((block) => ({
     source: headerSource(block.source),
