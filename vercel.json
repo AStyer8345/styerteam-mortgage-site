@@ -41,6 +41,166 @@
       "statusCode": 301
     },
     {
+      "source": "/bastrop-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#bastrop",
+      "statusCode": 301
+    },
+    {
+      "source": "/bastrop-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#bastrop",
+      "statusCode": 301
+    },
+    {
+      "source": "/bee-cave-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#bee-cave",
+      "statusCode": 301
+    },
+    {
+      "source": "/bee-cave-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#bee-cave",
+      "statusCode": 301
+    },
+    {
+      "source": "/elgin-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#elgin",
+      "statusCode": 301
+    },
+    {
+      "source": "/elgin-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#elgin",
+      "statusCode": 301
+    },
+    {
+      "source": "/florence-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#florence",
+      "statusCode": 301
+    },
+    {
+      "source": "/florence-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#florence",
+      "statusCode": 301
+    },
+    {
+      "source": "/hutto-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#hutto",
+      "statusCode": 301
+    },
+    {
+      "source": "/hutto-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#hutto",
+      "statusCode": 301
+    },
+    {
+      "source": "/jarrell-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#jarrell",
+      "statusCode": 301
+    },
+    {
+      "source": "/jarrell-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#jarrell",
+      "statusCode": 301
+    },
+    {
+      "source": "/lakeway-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#lakeway",
+      "statusCode": 301
+    },
+    {
+      "source": "/lakeway-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#lakeway",
+      "statusCode": 301
+    },
+    {
+      "source": "/leander-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#leander",
+      "statusCode": 301
+    },
+    {
+      "source": "/leander-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#leander",
+      "statusCode": 301
+    },
+    {
+      "source": "/pflugerville-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#pflugerville",
+      "statusCode": 301
+    },
+    {
+      "source": "/pflugerville-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#pflugerville",
+      "statusCode": 301
+    },
+    {
+      "source": "/round-rock-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#round-rock",
+      "statusCode": 301
+    },
+    {
+      "source": "/round-rock-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#round-rock",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-marcos-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#san-marcos",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-marcos-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#san-marcos",
+      "statusCode": 301
+    },
+    {
+      "source": "/smithville-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#smithville",
+      "statusCode": 301
+    },
+    {
+      "source": "/smithville-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#smithville",
+      "statusCode": 301
+    },
+    {
+      "source": "/spicewood-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#spicewood",
+      "statusCode": 301
+    },
+    {
+      "source": "/spicewood-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#spicewood",
+      "statusCode": 301
+    },
+    {
+      "source": "/westlake-mortgage-lender.html",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#westlake",
+      "statusCode": 301
+    },
+    {
+      "source": "/westlake-mortgage-lender",
+      "destination": "https://styerteam.com/austin-area-mortgage-lender.html#westlake",
+      "statusCode": 301
+    },
+    {
+      "source": "/dallas-mortgage-lender.html",
+      "destination": "https://styerteam.com/products.html#dallas",
+      "statusCode": 301
+    },
+    {
+      "source": "/dallas-mortgage-lender",
+      "destination": "https://styerteam.com/products.html#dallas",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-antonio-mortgage-lender.html",
+      "destination": "https://styerteam.com/products.html#san-antonio",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-antonio-mortgage-lender",
+      "destination": "https://styerteam.com/products.html#san-antonio",
+      "statusCode": 301
+    },
+    {
       "source": "/about",
       "has": [
         {
@@ -208,18 +368,8 @@
       "statusCode": 301
     },
     {
-      "source": "/round-rock-mortgage-lender",
-      "destination": "/round-rock-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
       "source": "/cedar-park-mortgage-lender",
       "destination": "/cedar-park-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/leander-mortgage-lender",
-      "destination": "/leander-mortgage-lender.html",
       "statusCode": 301
     },
     {
@@ -228,23 +378,8 @@
       "statusCode": 301
     },
     {
-      "source": "/pflugerville-mortgage-lender",
-      "destination": "/pflugerville-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
       "source": "/kyle-mortgage-lender",
       "destination": "/kyle-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/san-marcos-mortgage-lender",
-      "destination": "/san-marcos-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/westlake-mortgage-lender",
-      "destination": "/westlake-mortgage-lender.html",
       "statusCode": 301
     },
     {
@@ -253,43 +388,8 @@
       "statusCode": 301
     },
     {
-      "source": "/bastrop-mortgage-lender",
-      "destination": "/bastrop-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/bee-cave-mortgage-lender",
-      "destination": "/bee-cave-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
       "source": "/dripping-springs-mortgage-lender",
       "destination": "/dripping-springs-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/elgin-mortgage-lender",
-      "destination": "/elgin-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/florence-mortgage-lender",
-      "destination": "/florence-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/hutto-mortgage-lender",
-      "destination": "/hutto-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/jarrell-mortgage-lender",
-      "destination": "/jarrell-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/lakeway-mortgage-lender",
-      "destination": "/lakeway-mortgage-lender.html",
       "statusCode": 301
     },
     {
@@ -300,16 +400,6 @@
     {
       "source": "/new-braunfels-mortgage-lender",
       "destination": "/new-braunfels-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/smithville-mortgage-lender",
-      "destination": "/smithville-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/spicewood-mortgage-lender",
-      "destination": "/spicewood-mortgage-lender.html",
       "statusCode": 301
     },
     {
@@ -1533,11 +1623,6 @@
       "statusCode": 301
     },
     {
-      "source": "/dallas-mortgage-lender",
-      "destination": "/dallas-mortgage-lender.html",
-      "statusCode": 301
-    },
-    {
       "source": "/dscr-calculator",
       "destination": "/dscr-calculator.html",
       "statusCode": 301
@@ -1605,11 +1690,6 @@
     {
       "source": "/reverse-mortgage-financial-advisors-texas",
       "destination": "/reverse-mortgage-financial-advisors-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/san-antonio-mortgage-lender",
-      "destination": "/san-antonio-mortgage-lender.html",
       "statusCode": 301
     },
     {

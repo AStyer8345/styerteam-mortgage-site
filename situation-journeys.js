@@ -177,6 +177,8 @@
     } else if (params.get('context') === 'calculator') {
       var missing=root.document.createElement('p');missing.className='journey-hint';missing.setAttribute('role','status');missing.textContent='Your calculator numbers could not be restored. Go back to the calculator and choose review again, or share the estimates you know below.';first.before(missing);
     }
+    var taggedSourcePage = params.has('cta_source_page') ? cleanUrl(params.get('cta_source_page')) : '';
+    if (!taggedSourcePage.startsWith(root.location.origin + '/')) taggedSourcePage = '';
     function reconcileSource() {
       if (form.id === 'form-homepage-contact') {
         form.elements.cta_source_page.value = cleanUrl(root.location.href);
@@ -195,6 +197,9 @@
       } else if (pageUrlFallback(form.elements.cta_source_page && form.elements.cta_source_page.value)) {
         // Static value is only the no-JS fallback. A real visit records this page.
         form.elements.cta_source_page.value = cleanUrl(root.location.href);
+      } else if (taggedSourcePage) {
+        // The site’s referrer policy may reduce the contact form’s referrer to the origin.
+        form.elements.cta_source_page.value = taggedSourcePage;
       } else if (root.document.referrer) {
         form.elements.cta_source_page.value = cleanUrl(root.document.referrer);
       }
@@ -407,7 +412,9 @@
         form.elements.inquiry_id.value = root.StyerInquiryId(form);
         remember();
         var data = new FormData(form);
-        var payload = makePayload(data, questions, intent, cleanUrl(root.location.href));
+        // Use the tagged guide as the source page when its shared contact form is submitted.
+        var sourcePage = form.id === 'form-contact' && taggedSourcePage ? taggedSourcePage : cleanUrl(root.location.href);
+        var payload = makePayload(data, questions, intent, sourcePage);
         if (analysis && root.StyerAnalysis) payload.situation += '\n\n' + root.StyerAnalysis.summary(analysis, 'handoff');
         if (payload.preferred_follow_up) payload.situation += '\nPreferred follow-up: ' + payload.preferred_follow_up;
         ['page_url', 'entry_referrer', 'first_touch_page', 'first_touch_referrer', 'cta_source_page'].forEach(function (key) {
