@@ -22,9 +22,13 @@ for (const page of pages) {
     const hasHeroInquiry = heroInquiryPages.has(page) &&
       /class="se-hero-copy"[\s\S]*?<p class="(?:hub-hero-body|se-description)">[^<]+<\/p>[\s\S]*?<section class="se-hero-form" id="next-step"/.test(preceding) &&
       /id="can-i-qualify"[\s\S]*?<h2\b[^>]*>[^<]+<\/h2>\s*(?:<\/div>\s*<div>\s*)?<p id="direct-answer">[^<]+<\/p>/.test(main.slice(offset + form.length));
+    const hasProgramHeroInquiry =
+      /<main\b[^>]*class="[^"]*\bloan-program-layout\b[^"]*"/.test(preceding) &&
+      /class="se-hero-copy"[\s\S]*?<p class="se-description loan-program-hero-body">\s*[^<\s][\s\S]*?<\/p>[\s\S]*?<section class="se-hero-form" id="next-step"/.test(preceding) &&
+      /<section\b[^>]*id="can-i-qualify"[^>]*>[\s\S]*?<h2\b[^>]*>[^<]+<\/h2>[\s\S]*?<p id="direct-answer">\s*[^<\s][\s\S]*?<\/p>/.test(main.slice(offset + form.length));
     const hasPrecedingEducation =
       /<h2\b[^>]*>[\s\S]*?<\/h2>[\s\S]*?<\/section>[\s\S]*?id="pilot-contact-heading"/.test(preceding);
-    if (!/<\/h1>\s*<p\b/.test(preceding) || !(hasPrecedingEducation || hasHeroInquiry)) {
+    if (!/<\/h1>\s*<p\b/.test(preceding) || !(hasPrecedingEducation || hasHeroInquiry || hasProgramHeroInquiry)) {
       throw new Error(`${page} must show a direct answer and loan education alongside the hero form or before the inquiry form.`);
     }
     formCount += 1;
