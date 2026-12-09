@@ -1,0 +1,268 @@
+.loan-program-layout > .se-hero {
+  padding-block: clamp(1.75rem, 4vw, 3.5rem);
+}
+
+body.simple-nav:has(> .loan-program-layout) > header .mobile-menu-toggle {
+  margin-inline-end: 0 !important;
+}
+
+.loan-program-layout .se-hero-grid {
+  grid-template-areas: "copy" "form" "credit";
+  grid-template-rows: auto;
+}
+
+.loan-program-layout .se-hero-copy {
+  grid-area: copy;
+}
+
+.loan-program-layout .se-hero-form {
+  grid-area: form;
+  scroll-margin-top: var(--se-anchor);
+}
+
+.loan-program-layout .se-hero h1 {
+  font-size: clamp(2rem, 4.65vw, 4rem);
+  text-wrap: balance;
+  line-height: 1.06;
+  margin: 0 0 1rem;
+}
+
+.loan-program-hero-body {
+  max-width: 59ch;
+}
+
+.loan-program-layout .se-credit {
+  grid-area: credit;
+  margin-top: 0;
+}
+
+.loan-program-layout .se-trust a + a::before {
+  content: "·";
+  margin-right: .2rem;
+  color: var(--se-muted);
+}
+
+body.advisory-article .loan-program-layout .se-title,
+.loan-program-layout .se-title {
+  margin: 0;
+  color: var(--se-section-heading, var(--se-navy)) !important;
+  font-size: var(--se-section-title-size, clamp(1.9rem, 3.7vw, 3rem)) !important;
+}
+
+.loan-program-layout :is(.se-band h3, #pilot-contact-heading) {
+  margin: 0 0 .45rem;
+  color: var(--se-section-heading, var(--se-navy));
+  font: 700 clamp(1.08rem, 1.8vw, 1.25rem)/1.35 var(--se-sans);
+}
+
+.loan-program-layout .se-step :is(h3, p) {
+  color: inherit !important;
+}
+
+body.simple main.loan-program-layout > .se-band#can-i-qualify {
+  padding-block: var(--se-space) !important;
+}
+
+.loan-program-layout .se-hero-form .pilot-contact-card {
+  text-align: left;
+}
+
+body main.loan-program-layout .se-hero-form#next-step {
+  padding: 0 !important;
+  margin: 0;
+}
+
+body .loan-program-layout .se-hero-form .pilot-contact-card .journey-fields {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: .55rem .7rem;
+}
+
+body .loan-program-layout .se-hero-form .pilot-contact-card .journey-field:has(> .name-split) {
+  grid-column: auto !important;
+}
+
+.loan-program-layout .pilot-contact-card .journey-field {
+  min-width: 0;
+  gap: .2rem;
+}
+
+.loan-program-layout .pilot-contact-card .journey-field:has(input[type="tel"]) {
+  grid-column: 1 / -1;
+}
+
+body .loan-program-layout .pilot-contact-card form .journey-field label {
+  min-height: 0;
+  margin-bottom: .1rem;
+}
+
+.loan-program-layout .pilot-contact-card .name-split {
+  gap: .3rem;
+}
+
+.loan-program-layout .pilot-contact-card .name-split input {
+  min-width: 0;
+}
+
+.loan-program-layout .pilot-contact-card .journey-hint {
+  font-size: .8rem;
+}
+
+.loan-program-layout .pilot-contact-card textarea[rows] {
+  min-height: 3.5rem;
+  height: 3.5rem;
+}
+
+body .loan-program-layout .pilot-contact-card .journey-consent {
+  margin-block: .55rem !important;
+  cursor: pointer;
+}
+
+body .loan-program-layout .pilot-contact-card .journey-consent span {
+  font-size: .8125rem !important;
+  line-height: 1.45;
+}
+
+body .loan-program-layout .pilot-contact-card .journey-consent input[type="checkbox"] {
+  width: 1.125rem !important;
+  min-width: 1.125rem !important;
+  height: 1.125rem !important;
+  min-height: 1.125rem !important;
+  flex: 0 0 1.125rem !important;
+  accent-color: var(--se-navy);
+}
+
+body .loan-program-layout .se-hero-form .pilot-contact-card .journey-submit {
+  min-height: 46px !important;
+  border: 1px solid var(--se-navy) !important;
+  border-radius: .65rem !important;
+  background: var(--se-navy) !important;
+  color: #fff !important;
+}
+
+body .loan-program-layout .se-hero-form .pilot-contact-card .journey-submit:hover {
+  background: var(--se-navy-hover) !important;
+}
+
+.loan-program-layout .pilot-contact-card .u-form-footer-note {
+  margin-top: .6rem;
+}
+
+.loan-program-eyebrow {
+  margin-bottom: .3rem;
+  color: var(--se-muted);
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.loan-program-layout :is(.se-summary, .se-related, .loan-program-guidelines) a {
+  color: var(--se-navy);
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
+
+.loan-program-option {
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .loan-program-option:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--se-shadow);
+  }
+}
+
+.loan-program-guidelines {
+  display: grid;
+  gap: 1px;
+  margin: 1.5rem 0 2rem;
+  overflow: hidden;
+  border: 1px solid var(--se-line);
+  border-radius: .85rem;
+  background: var(--se-line);
+}
+
+.loan-program-guidelines > div {
+  padding: 1rem 1.2rem;
+  background: #fff;
+}
+
+.loan-program-guidelines dt {
+  color: var(--se-navy);
+  font-weight: 750;
+}
+
+.loan-program-guidelines dd {
+  margin: .3rem 0 0;
+  line-height: 1.55;
+}
+
+.loan-program-comparison {
+  margin-top: .75rem;
+}
+
+.loan-program-comparison ul {
+  padding-left: 1.25rem;
+}
+
+.loan-program-comparison li + li {
+  margin-top: .3rem;
+}
+
+.loan-program-layout .se-related p + p {
+  margin-top: .65rem;
+}
+
+.loan-program-layout .se-related .loan-program-links {
+  grid-template-columns: 1fr;
+}
+
+.loan-program-anchor {
+  display: block;
+  scroll-margin-top: var(--se-anchor);
+}
+
+.loan-program-layout .se-faq-list .se-disclosure > summary h3 {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+@media (min-width: 46rem) {
+  .loan-program-guidelines {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 62rem) {
+  .loan-program-layout .se-hero-grid {
+    grid-template-areas: "copy form" "credit form";
+    grid-template-rows: auto 1fr;
+  }
+}
+
+@media (max-width: 45.999rem) {
+  .loan-program-layout .se-hero .loan-program-hero-body {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .loan-program-layout .se-trust {
+    column-gap: .65rem;
+    row-gap: 0;
+  }
+
+  .loan-program-layout .se-trust a {
+    min-height: 32px;
+    font-size: .8125rem;
+  }
+
+  .loan-program-layout .se-trust a + a::before {
+    content: none;
+  }
+}
+
+@media (max-width: 22.5rem) {
+  body .loan-program-layout .se-hero-form .pilot-contact-card .journey-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
