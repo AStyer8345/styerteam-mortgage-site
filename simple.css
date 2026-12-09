@@ -15,6 +15,12 @@ body.simple-nav {
   --simple-width: 760px;
 }
 
+@media (max-width: 999px) {
+  html body:is(.simple, .simple-home, .simple-calc, .simple-nav) > header > .container > nav .mobile-menu-toggle {
+    margin-inline-end: 0 !important;
+  }
+}
+
 /* ---------- Floating pill menu ----------
    Mortgage Options, Calculators, About Adam, a Contact-style button
    (See My Options), Apply Now, and a round phone button. Borrower Stories,

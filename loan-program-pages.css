@@ -2,10 +2,6 @@
   padding-block: clamp(1.75rem, 4vw, 3.5rem);
 }
 
-body.simple-nav:has(> .loan-program-layout) > header .mobile-menu-toggle {
-  margin-inline-end: 0 !important;
-}
-
 .loan-program-layout .se-hero-grid {
   grid-template-areas: "copy" "form" "credit";
   grid-template-rows: auto;
