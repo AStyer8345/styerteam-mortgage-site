@@ -1,0 +1,121 @@
+.bbs-hero-grid {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.buy-before-sell-layout .se-hero-copy .se-description {
+  max-width: 61ch;
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+}
+
+.buy-before-sell-layout .se-credit { margin-top: 1rem; }
+
+.buy-before-sell-layout .se-trust { column-gap: .55rem; }
+.buy-before-sell-layout .se-trust a + a::before {
+  content: "";
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--se-muted);
+}
+
+body.simple main.buy-before-sell-layout #can-i-qualify { padding-block: var(--se-space) !important; }
+body.simple main.buy-before-sell-layout #can-i-qualify .se-title { margin-bottom: 0 !important; }
+.buy-before-sell-layout .se-summary { align-items: center; }
+
+.buy-before-sell-layout :is(.loan-guide-anchor, #guide-details, #detailed-review) {
+  scroll-margin-top: var(--se-anchor);
+}
+
+.buy-before-sell-layout #pilot-contact-heading { margin-bottom: .65rem; }
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-fields {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: .55rem .65rem;
+}
+
+body.simple .buy-before-sell-layout .pilot-contact-card .name-split { gap: .35rem; }
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-field:has(> .name-split) {
+  grid-column: auto !important;
+}
+.buy-before-sell-layout .pilot-contact-card .journey-field:has(> input[type="tel"]) { grid-column: 1 / -1; }
+
+body.simple .buy-before-sell-layout .pilot-contact-card form .journey-field label {
+  min-height: 0;
+  margin-bottom: .1rem;
+  font-size: .8125rem;
+}
+.buy-before-sell-layout .pilot-contact-card .journey-field { gap: .15rem; }
+.buy-before-sell-layout .pilot-contact-card .journey-fields textarea[rows] { min-height: 3.5rem; height: 3.5rem; }
+.buy-before-sell-layout .pilot-contact-card .journey-hint { font-size: .8rem; }
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-consent span {
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-consent input[type="checkbox"] {
+  accent-color: var(--se-navy);
+}
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-submit {
+  background: var(--se-navy) !important;
+  border: 1px solid var(--se-navy);
+  border-radius: .65rem;
+  min-height: 46px;
+  color: #fff !important;
+}
+
+body.simple .buy-before-sell-layout .pilot-contact-card .journey-submit:hover {
+  background: var(--se-navy-hover) !important;
+}
+
+body.simple .buy-before-sell-layout .se-band .bbs-subheading {
+  margin-top: 1.5rem !important;
+  font: 500 clamp(1.55rem, 2.8vw, 2.125rem)/1.15 var(--se-serif) !important;
+}
+
+body.simple .buy-before-sell-layout .se-costs .bbs-subheading { margin-top: 0 !important; }
+
+.buy-before-sell-layout .se-warning-grid p { grid-column: auto; }
+
+.buy-before-sell-layout .bbs-card-note {
+  margin-top: .65rem;
+  color: var(--se-muted);
+  font-size: .9rem;
+}
+
+.bbs-guidelines { margin-bottom: 0; }
+.bbs-guidelines dt { color: var(--se-navy); font-weight: 700; }
+.bbs-guidelines dd { margin: .35rem 0 0; line-height: 1.65; }
+
+.bbs-comparison { margin-top: 1.35rem; }
+.bbs-comparison .se-math-card { gap: .25rem; }
+.bbs-comparison ul { padding-left: 1.2rem; }
+.bbs-comparison li + li { margin-top: .3rem; }
+
+.buy-before-sell-layout .se-steps-grid { padding: 0; list-style: none; }
+.buy-before-sell-layout .se-step a { color: #fff; text-decoration: underline; text-underline-offset: .16em; }
+
+@media (min-width: 62rem) {
+  .bbs-hero-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-areas: "copy form";
+  }
+}
+
+@media (max-width: 34rem) {
+  .bbs-hero-grid { gap: 1.25rem; }
+  .buy-before-sell-layout .se-hero-copy .se-description { line-height: 1.55; }
+  .buy-before-sell-layout .se-trust { column-gap: .4rem; }
+  .buy-before-sell-layout .se-trust a { font-size: .75rem; }
+  body.simple .buy-before-sell-layout .pilot-contact-card .journey-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 24rem) {
+  .buy-before-sell-layout .se-trust a + a::before { display: none; }
+}

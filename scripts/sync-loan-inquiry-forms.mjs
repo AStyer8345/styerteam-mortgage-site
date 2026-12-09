@@ -8,7 +8,7 @@ const pages = ['.', 'loans', 'resources/detailed-guides'].flatMap(directory =>
     .map(file => directory === '.' ? file : `${directory}/${file}`)
 ).filter(file => !Object.hasOwn(retiredPages, `/${file}`));
 const quickForm = /<form\b(?=[^>]*\bdata-quick-form="true")[^>]*>[\s\S]*?<\/form>/g;
-const heroInquiryPages = new Set(['non-qm-loans.html', 'investor-loans.html', 'loans/jumbo.html']);
+const heroInquiryPages = new Set(['non-qm-loans.html', 'investor-loans.html', 'loans/jumbo.html', 'buy-before-you-sell-austin.html']);
 const fieldset = /<fieldset\b(?=[^>]*\bdata-journey-step="2")[^>]*>[\s\S]*?<\/fieldset>/;
 let formCount = 0;
 
