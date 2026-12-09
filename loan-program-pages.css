@@ -3,7 +3,7 @@
 }
 
 .loan-program-layout .se-hero-grid {
-  grid-template-areas: "copy" "form";
+  grid-template-areas: "copy" "form" "credit";
   grid-template-rows: auto;
 }
 
@@ -28,7 +28,8 @@
 }
 
 .loan-program-layout .se-credit {
-  margin-top: 1rem;
+  grid-area: credit;
+  margin-top: 0;
 }
 
 .loan-program-layout .se-trust a + a::before {
@@ -37,10 +38,11 @@
   color: var(--se-muted);
 }
 
+body.advisory-article .loan-program-layout .se-title,
 .loan-program-layout .se-title {
   margin: 0;
-  color: var(--se-section-heading, var(--se-navy));
-  font-size: var(--se-section-title-size, clamp(1.9rem, 3.7vw, 3rem));
+  color: var(--se-section-heading, var(--se-navy)) !important;
+  font-size: var(--se-section-title-size, clamp(1.9rem, 3.7vw, 3rem)) !important;
 }
 
 .loan-program-layout :is(.se-band h3, #pilot-contact-heading) {
@@ -49,8 +51,12 @@
   font: 700 clamp(1.08rem, 1.8vw, 1.25rem)/1.35 var(--se-sans);
 }
 
-.loan-program-layout .se-step p {
-  color: inherit;
+.loan-program-layout .se-step :is(h3, p) {
+  color: inherit !important;
+}
+
+body.simple main.loan-program-layout > .se-band#can-i-qualify {
+  padding-block: var(--se-space) !important;
 }
 
 .loan-program-layout .se-hero-form .pilot-contact-card {
@@ -225,7 +231,29 @@ body .loan-program-layout .se-hero-form .pilot-contact-card .journey-submit:hove
 
 @media (min-width: 62rem) {
   .loan-program-layout .se-hero-grid {
-    grid-template-areas: "copy form";
+    grid-template-areas: "copy form" "credit form";
+    grid-template-rows: auto 1fr;
+  }
+}
+
+@media (max-width: 45.999rem) {
+  .loan-program-layout .se-hero .loan-program-hero-body {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .loan-program-layout .se-trust {
+    column-gap: .65rem;
+    row-gap: 0;
+  }
+
+  .loan-program-layout .se-trust a {
+    min-height: 32px;
+    font-size: .8125rem;
+  }
+
+  .loan-program-layout .se-trust a + a::before {
+    content: none;
   }
 }
 
