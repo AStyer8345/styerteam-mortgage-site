@@ -78,7 +78,7 @@
   font-weight: 650;
 }
 
-.local-buying-guide :is(.local-section, .local-inquiry, .local-area-list article, .local-community-links li, [id="quick-quote"]) {
+.local-buying-guide :is(.local-section, .local-inquiry, .local-area-list article, .local-market-notes > div, .local-community-links li, [id="quick-quote"]) {
   scroll-margin-top: 7rem;
 }
 
@@ -123,6 +123,23 @@
 
 .local-buying-guide .local-area-list article + article {
   border-top: 1px solid var(--local-line);
+}
+
+.local-buying-guide .local-market-notes {
+  margin-block: .75rem 1rem;
+}
+
+.local-buying-guide .local-market-notes > div + div {
+  margin-top: .8rem;
+}
+
+.local-buying-guide .local-market-notes dt {
+  color: var(--local-ink);
+  font-weight: 700;
+}
+
+.local-buying-guide .local-market-notes dd {
+  margin: .15rem 0 0;
 }
 
 .local-buying-guide .local-sources {

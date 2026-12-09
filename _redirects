@@ -5,6 +5,38 @@
 /marble-falls-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#marble-falls  301!
 /taylor-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#taylor  301!
 /taylor-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#taylor  301!
+/bastrop-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#bastrop  301!
+/bastrop-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#bastrop  301!
+/bee-cave-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#bee-cave  301!
+/bee-cave-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#bee-cave  301!
+/elgin-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#elgin  301!
+/elgin-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#elgin  301!
+/florence-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#florence  301!
+/florence-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#florence  301!
+/hutto-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#hutto  301!
+/hutto-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#hutto  301!
+/jarrell-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#jarrell  301!
+/jarrell-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#jarrell  301!
+/lakeway-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#lakeway  301!
+/lakeway-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#lakeway  301!
+/leander-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#leander  301!
+/leander-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#leander  301!
+/pflugerville-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#pflugerville  301!
+/pflugerville-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#pflugerville  301!
+/round-rock-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#round-rock  301!
+/round-rock-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#round-rock  301!
+/san-marcos-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#san-marcos  301!
+/san-marcos-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#san-marcos  301!
+/smithville-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#smithville  301!
+/smithville-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#smithville  301!
+/spicewood-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#spicewood  301!
+/spicewood-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#spicewood  301!
+/westlake-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#westlake  301!
+/westlake-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#westlake  301!
+/dallas-mortgage-lender.html  https://styerteam.com/products.html#dallas  301!
+/dallas-mortgage-lender  https://styerteam.com/products.html#dallas  301!
+/san-antonio-mortgage-lender.html  https://styerteam.com/products.html#san-antonio  301!
+/san-antonio-mortgage-lender  https://styerteam.com/products.html#san-antonio  301!
 
 # Primary-domain consolidation. One hop from adamstyer.com and styermortgage.com
 # onto https://styerteam.com. These rules apply only after those domains are
@@ -42,27 +74,13 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /loans/refinance  /loans/refinance.html  301!
 
 # Suburb pages
-/round-rock-mortgage-lender  /round-rock-mortgage-lender.html  301!
 /cedar-park-mortgage-lender  /cedar-park-mortgage-lender.html  301!
-/leander-mortgage-lender  /leander-mortgage-lender.html  301!
 /georgetown-mortgage-lender  /georgetown-mortgage-lender.html  301!
-/pflugerville-mortgage-lender  /pflugerville-mortgage-lender.html  301!
 /kyle-mortgage-lender  /kyle-mortgage-lender.html  301!
-/san-marcos-mortgage-lender  /san-marcos-mortgage-lender.html  301!
-/westlake-mortgage-lender  /westlake-mortgage-lender.html  301!
 /buda-mortgage-lender  /buda-mortgage-lender.html  301!
-/bastrop-mortgage-lender  /bastrop-mortgage-lender.html  301!
-/bee-cave-mortgage-lender  /bee-cave-mortgage-lender.html  301!
 /dripping-springs-mortgage-lender  /dripping-springs-mortgage-lender.html  301!
-/elgin-mortgage-lender  /elgin-mortgage-lender.html  301!
-/florence-mortgage-lender  /florence-mortgage-lender.html  301!
-/hutto-mortgage-lender  /hutto-mortgage-lender.html  301!
-/jarrell-mortgage-lender  /jarrell-mortgage-lender.html  301!
-/lakeway-mortgage-lender  /lakeway-mortgage-lender.html  301!
 /manor-mortgage-lender  /manor-mortgage-lender.html  301!
 /new-braunfels-mortgage-lender  /new-braunfels-mortgage-lender.html  301!
-/smithville-mortgage-lender  /smithville-mortgage-lender.html  301!
-/spicewood-mortgage-lender  /spicewood-mortgage-lender.html  301!
 
 # Niche cluster (SEO pivot 2026-05-25 — self-employed + HNW non-QM)
 /bank-statement-loans  /bank-statement-loans.html  301!
@@ -339,7 +357,6 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /blog/2026-11-09-mortgage-low-taxable-income-self-employed-texas  /blog/2026-11-09-mortgage-low-taxable-income-self-employed-texas.html  301!
 /buy-before-you-sell-austin  /buy-before-you-sell-austin.html  301!
 /construction-loan-scenario-review  /construction-loan-scenario-review.html  301!
-/dallas-mortgage-lender  /dallas-mortgage-lender.html  301!
 /dscr-calculator  /dscr-calculator.html  301!
 /dscr-cash-out-refinance-texas  /dscr-cash-out-refinance-texas.html  301!
 /home-equity-loans-texas  /home-equity-loans-texas.html  301!
@@ -385,7 +402,6 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /resources/detailed-guides/reverse-mortgage-texas  /resources/detailed-guides/reverse-mortgage-texas.html  301!
 /resources/mortgage-options-for-business-owners  /self-employed-mortgage-austin.html#income-documents  301!
 /reverse-mortgage-financial-advisors-texas  /reverse-mortgage-financial-advisors-texas.html  301!
-/san-antonio-mortgage-lender  /san-antonio-mortgage-lender.html  301!
 /scenarios/assets-limited-income-history  /scenarios/assets-limited-income-history.html  301!
 /scenarios/build-on-owned-land-before-selling  /scenarios/build-on-owned-land-before-selling.html  301!
 /scenarios/buying-current-rental-gift-funds  /scenarios/buying-current-rental-gift-funds.html  301!
