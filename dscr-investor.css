@@ -53,9 +53,6 @@ body.simple .dscr-layout .dscr-band :is(h3, h4, dt) {
   color: var(--dscr-section-heading, var(--dscr-navy)) !important;
   font: 700 var(--dscr-card-heading-size, clamp(1.08rem, 1.8vw, 1.25rem))/1.35 var(--dscr-sans) !important;
 }
-body.simple .dscr-layout .dscr-band .dscr-subtitle {
-  font: 500 clamp(1.55rem, 3vw, 2.35rem)/1.18 var(--dscr-serif) !important;
-}
 .dscr-intro { max-width: 67ch; }
 .dscr-title + .dscr-intro { margin-top: .9rem; }
 .dscr-intro + .dscr-intro { margin-top: .75rem; }
@@ -185,18 +182,13 @@ body.simple .dscr-layout .dscr-hero-form .u-form-footer-note a {
   background: var(--dscr-slate);
   align-items: start;
 }
-.dscr-costs {
-  margin-top: clamp(2rem, 4vw, 3.25rem);
-  padding-top: clamp(1.75rem, 3vw, 2.5rem);
-  border-top: 1px solid var(--dscr-line);
-}
-.dscr-warning-grid, .dscr-path-grid, .dscr-math-grid, .dscr-steps-grid {
+.dscr-reason-grid, .dscr-path-grid, .dscr-math-grid, .dscr-steps-grid {
   display: grid;
   gap: clamp(.8rem, 2.3vw, 1.35rem);
   margin-top: 1.5rem;
 }
-.dscr-warning-grid { list-style: none; padding: 0; }
-.dscr-warning-grid li {
+.dscr-reason-grid { list-style: none; padding: 0; }
+.dscr-reason-grid li {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: start;
@@ -204,14 +196,14 @@ body.simple .dscr-layout .dscr-hero-form .u-form-footer-note a {
   column-gap: .65rem;
   row-gap: .5rem;
   padding: clamp(1rem, 2vw, 1.35rem);
-  border: 1px solid #e6dccb;
+  border: 1px solid var(--dscr-line);
   border-radius: .85rem;
-  background: #fffcf6;
+  background: #fff;
   font-size: .95rem;
 }
-.dscr-warning-grid li p { grid-column: 2; }
-.dscr-warning-grid strong { color: var(--dscr-navy); }
-.dscr-warning-grid svg { width: 1.2rem; height: 1.2rem; margin-top: .15rem; color: var(--dscr-gold); }
+.dscr-reason-grid li p { grid-column: 2; }
+.dscr-reason-grid strong { color: var(--dscr-navy); }
+.dscr-reason-grid svg { width: 1.2rem; height: 1.2rem; margin-top: .15rem; color: var(--dscr-navy); }
 .dscr-path {
   min-width: 0;
   padding: clamp(1.125rem, 2.8vw, 1.75rem);
@@ -420,7 +412,7 @@ body.simple .dscr-layout .dscr-faq-list .dscr-disclosure > summary {
   .dscr-summary { grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr); }
 }
 @media (min-width: 53rem) {
-  .dscr-warning-grid, .dscr-steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dscr-reason-grid, .dscr-steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 62rem) {
   .dscr-hero-grid {
