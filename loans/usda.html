@@ -247,6 +247,8 @@
 <link href="/pilot-mortgage-pages.css" rel="stylesheet"/>
 <link href="/situation-journeys.css" rel="stylesheet"/>
 <link href="/loan-guides.css" rel="stylesheet"/>
+<link href="/self-employed-mortgage.css" rel="stylesheet"/>
+<link href="/loan-program-pages.css" rel="stylesheet"/>
 </head>
 <body class="premium-interior public-header-page advisory-site simple-nav simple">
 <!-- Google Tag Manager (noscript) -->
@@ -354,43 +356,29 @@
 </nav>
 </div>
 </header>
-<main id="main" class="statewide-loan-guide">
+<main id="main" class="statewide-loan-guide self-employed-layout loan-program-layout">
 <nav aria-label="Breadcrumb" class="blueprint-breadcrumb">
 <ol><li><a href="/">Home</a></li><li><a href="/products.html">Mortgage Options</a></li><li><span aria-current="page">USDA Home Loans in Texas</span></li></ol>
 </nav>
-<section class="u-hero" aria-labelledby="journey-title">
-<div class="container">
-<div class="u-hero-inner">
-<h1 id="journey-title">USDA Home Loans in Texas</h1>
-<p class="u-hero-lead">A USDA guaranteed home loan can finance an eligible primary home with no down payment. Eligibility depends on the property address, household income, and the lender’s review of the borrower.</p>
-<p class="u-hero-ctas"><a class="u-btn-primary" href="#next-step" data-native-anchor>Go to the contact form</a></p>
-<div class="loan-guide-meta">
-<p class="u-hero-byline">By <a href="/about.html">Adam Styer</a>, Senior Loan Officer · NMLS #513013 · Company NMLS #2072896</p>
-<p class="u-hero-reviewed">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
-</div>
-</div>
-</div>
-</section>
-<section class="u-section" id="can-i-qualify">
-<div class="u-container">
-<span class="loan-guide-anchor" id="guide-section-1"></span>
-<h2>How is USDA eligibility checked?</h2>
-<h3>Check the exact property address</h3>
-<p>The USDA eligibility map is address-specific. Some properties near a metro area may qualify, and nearby addresses can have different results.</p>
-</div>
-</section>
-<div class="loan-guide-review-row">
-<section class="u-section" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
-<div class="u-container" id="quick-options">
-<div class="journey-card pilot-contact-card" id="scenario-review">
-<h2 id="pilot-contact-heading">Request a mortgage review</h2>
-<p class="pilot-contact-intro">Sending this form does not trigger a credit check. I read these myself.</p>
-
-<span class="loan-guide-anchor" id="hero-quick-form-wrap"></span>
-<span class="loan-guide-anchor" id="hero-quick-form"></span>
-<span class="loan-guide-anchor" id="hero-quick-form-heard-about"></span>
-<span class="loan-guide-anchor" id="hero-quick-form-success"></span>
-
+<section class="se-hero" id="hero-heading" aria-labelledby="journey-title">
+  <div class="se-shell se-hero-grid">
+    <div class="se-hero-copy">
+      <h1 id="journey-title">USDA Home Loans in Texas</h1>
+      <p class="se-description loan-program-hero-body">A USDA guaranteed home loan can finance an eligible primary home with no down payment. Eligibility depends on the property address, household income, and the lender’s review of the borrower.</p>
+      <div class="se-actions">
+        <a class="se-button" href="#next-step" data-native-anchor>Request a mortgage review</a>
+        <a class="se-button se-button--secondary" href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">Book a 15-Min Call<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <p class="se-note">Sending this form does not trigger a credit check. I read these myself.</p>
+    </div>
+    <section class="se-hero-form" id="next-step" aria-labelledby="pilot-contact-heading" tabindex="-1">
+      <div id="quick-options">
+        <div class="journey-card pilot-contact-card" id="scenario-review">
+          <h2 id="pilot-contact-heading">Request a mortgage review</h2>
+          <span class="loan-program-anchor" id="hero-quick-form-wrap"></span>
+          <span class="loan-program-anchor" id="hero-quick-form"></span>
+          <span class="loan-program-anchor" id="hero-quick-form-heard-about"></span>
+          <span class="loan-program-anchor" id="hero-quick-form-success"></span>
 <form action="/contact-thank-you.html" class="journey-form" data-journey="general" data-journey-mode="conversation" data-netlify="true" data-quick-form="true" id="form-quick-loans-usda" method="POST" name="contact" netlify-honeypot="bot-field">
 <input name="form-name" type="hidden" value="contact">
 <input name="inquiry_id" type="hidden" value="">
@@ -478,76 +466,104 @@
 </fieldset>
 <div aria-atomic="true" aria-live="polite" class="journey-status" hidden="" role="status" tabindex="-1"></div>
 </form>
-</div>
-</div>
+        </div>
+      </div>
+    </section>
+    <div class="se-credit">
+      <p>By <a href="/about.html">Adam Styer</a>, Senior Loan Officer · NMLS #513013 · Company NMLS #2072896</p>
+      <p>Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+    </div>
+  </div>
 </section>
-<div class="loan-guide-followup">
-<section class="u-section" aria-labelledby="qualification-details-heading">
-<div class="u-container">
-<h2 id="qualification-details-heading">How household income and costs affect USDA eligibility</h2>
-<p>Income limits depend on the area and household size. Review the program fees, other closing costs, and lender requirements before relying on a zero-down estimate.</p>
-</div>
+<section class="se-band" id="can-i-qualify" aria-labelledby="summary-heading">
+  <span class="loan-program-anchor" id="guide-section-1"></span>
+  <div class="se-shell se-summary">
+    <div>
+      <p class="loan-program-eyebrow">At a glance</p>
+      <h2 class="se-title" id="summary-heading">How is USDA eligibility checked?</h2>
+    </div>
+    <div>
+      <h3>Check the exact property address</h3>
+      <p id="direct-answer">The USDA eligibility map is address-specific. Some properties near a metro area may qualify, and nearby addresses can have different results.</p>
+    </div>
+  </div>
 </section>
-<section class="u-section" id="loan-details">
-<div class="u-container">
-<span class="loan-guide-anchor" id="hqf-name"></span>
-<span class="loan-guide-anchor" id="hqf-email"></span>
-<span class="loan-guide-anchor" id="hqf-phone"></span>
-<span class="loan-guide-anchor" id="hqf-goal"></span>
-<span class="loan-guide-anchor" id="guide-section-2"></span>
-<span class="loan-guide-anchor" id="guide-section-3"></span>
-<span class="loan-guide-anchor" id="guide-section-4"></span>
-<span class="loan-guide-anchor" id="guide-section-5"></span>
-<span class="loan-guide-anchor" id="guide-section-6"></span>
-<h2>What information helps with a USDA review?</h2>
-<p>Have the property address or target area, household size, and general sources of income available. Compare USDA with FHA, conventional, or VA options where eligible.</p>
-<h3>Related guides</h3>
-<ul>
-<li><a href="https://eligibility.sc.egov.usda.gov/eligibility/welcomeAction.do">USDA property and income eligibility</a></li>
-<li><a href="/loans/fha.html">FHA mortgages</a></li>
-<li><a href="/first-time-home-buyer.html">First-time homebuyer guide</a></li>
-</ul>
-</div>
+<section class="se-band se-band--paper" aria-labelledby="qualification-details-heading">
+  <div class="se-shell">
+    <h2 class="se-title" id="qualification-details-heading">How household income and costs affect USDA eligibility</h2>
+    <p class="se-intro">Income limits depend on the area and household size. Review the program fees, other closing costs, and lender requirements before relying on a zero-down estimate.</p>
+  </div>
 </section>
+<section class="se-band" id="loan-details" aria-labelledby="loan-details-heading">
+  <div class="se-shell se-related">
+    <span class="loan-program-anchor" id="hqf-name"></span>
+    <span class="loan-program-anchor" id="hqf-email"></span>
+    <span class="loan-program-anchor" id="hqf-phone"></span>
+    <span class="loan-program-anchor" id="hqf-goal"></span>
+    <span class="loan-program-anchor" id="guide-section-2"></span>
+    <span class="loan-program-anchor" id="guide-section-3"></span>
+    <span class="loan-program-anchor" id="guide-section-4"></span>
+    <span class="loan-program-anchor" id="guide-section-5"></span>
+    <span class="loan-program-anchor" id="guide-section-6"></span>
+    <h2 class="se-title" id="loan-details-heading">What information helps with a USDA review?</h2>
+    <div class="se-path-grid">
+      <div class="se-path">
+        <p>Have the property address or target area, household size, and general sources of income available. Compare USDA with FHA, conventional, or VA options where eligible.</p>
+      </div>
+      <div class="se-path">
+        <h3>Related guides</h3>
+        <ul class="loan-program-links">
+        <li><a href="https://eligibility.sc.egov.usda.gov/eligibility/welcomeAction.do">USDA property and income eligibility</a></li>
+        <li><a href="/loans/fha.html">FHA mortgages</a></li>
+        <li><a href="/first-time-home-buyer.html">First-time homebuyer guide</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="se-band se-band--slate" id="guide-details" aria-labelledby="guide-details-heading">
+  <div class="se-shell">
+    <h2 class="se-title" id="guide-details-heading">Check property, household, and cash-to-close requirements</h2>
+    <div class="se-path-grid">
+      <div class="se-path">
+        <h3>Use the property address rather than the city name</h3>
+        <p>Properties near communities such as Bastrop, Wimberley, or Liberty Hill can have different results by address. Use the current eligibility map and confirm the lender’s property review.</p>
+      </div>
+      <div class="se-path">
+        <h3>Calculate household income carefully</h3>
+        <p>Household eligibility and the income used to repay the loan are separate calculations. Provide household size, income sources, and documentation for any applicable adjustments the program considers.</p>
+      </div>
+      <div class="se-path">
+        <h3>Compare the guarantee fee and closing costs</h3>
+        <p>The USDA guaranteed loan can have both an upfront guarantee fee and an annual fee. Include them in the comparison with other loan programs and confirm allowable concessions or credits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="se-band" id="faq" aria-labelledby="faq-heading">
+  <div class="se-shell">
 
-
-<section class="u-section" id="guide-details" aria-labelledby="guide-details-heading">
-<div class="u-container">
-<h2 id="guide-details-heading">Check property, household, and cash-to-close requirements</h2>
-<h3>Use the property address rather than the city name</h3>
-<p>Properties near communities such as Bastrop, Wimberley, or Liberty Hill can have different results by address. Use the current eligibility map and confirm the lender’s property review.</p>
-<h3>Calculate household income carefully</h3>
-<p>Household eligibility and the income used to repay the loan are separate calculations. Provide household size, income sources, and documentation for any applicable adjustments the program considers.</p>
-<h3>Compare the guarantee fee and closing costs</h3>
-<p>The USDA guaranteed loan can have both an upfront guarantee fee and an annual fee. Include them in the comparison with other loan programs and confirm allowable concessions or credits.</p>
-</div>
+    <h2 class="se-title" id="faq-heading">Common questions</h2>
+    <div class="se-faq-list">
+      <details class="se-disclosure u-faq-item">
+        <summary><h3>Can a property near Austin qualify?</h3></summary>
+        <div class="se-disclosure-content u-faq-answer"><p>It can if the exact address is in an eligible area. Check the current USDA map.</p></div>
+      </details>
+      <details class="se-disclosure u-faq-item">
+        <summary><h3>Can a USDA purchase loan be used for a rental?</h3></summary>
+        <div class="se-disclosure-content u-faq-answer"><p>The USDA guaranteed purchase program is for an eligible primary home.</p></div>
+      </details>
+      <details class="se-disclosure u-faq-item">
+        <summary><h3>Do borrowers still have closing costs?</h3></summary>
+        <div class="se-disclosure-content u-faq-answer"><p>Closing costs and program fees can apply even when no down payment is required.</p></div>
+      </details>
+      <details class="se-disclosure u-faq-item">
+        <summary><h3>Does a low household income automatically qualify the borrower?</h3></summary>
+        <div class="se-disclosure-content u-faq-answer"><p>The property must be eligible and the lender must verify the borrower can repay the loan. The program applies both household eligibility and underwriting requirements.</p></div>
+      </details>
+    </div>
+  </div>
 </section>
-<section class="u-section" id="faq">
-<div class="u-container">
-
-<h2>Common questions</h2>
-<div class="u-faq-stack">
-<details class="u-faq-item">
-<summary><h3>Can a property near Austin qualify?</h3></summary>
-<div class="u-faq-answer"><p>It can if the exact address is in an eligible area. Check the current USDA map.</p></div>
-</details>
-<details class="u-faq-item">
-<summary><h3>Can a USDA purchase loan be used for a rental?</h3></summary>
-<div class="u-faq-answer"><p>The USDA guaranteed purchase program is for an eligible primary home.</p></div>
-</details>
-<details class="u-faq-item">
-<summary><h3>Do borrowers still have closing costs?</h3></summary>
-<div class="u-faq-answer"><p>Closing costs and program fees can apply even when no down payment is required.</p></div>
-</details>
-<details class="u-faq-item">
-<summary><h3>Does a low household income automatically qualify the borrower?</h3></summary>
-<div class="u-faq-answer"><p>The property must be eligible and the lender must verify the borrower can repay the loan. The program applies both household eligibility and underwriting requirements.</p></div>
-</details>
-</div>
-</div>
-</section>
-</div>
-</div>
 </main>
 <footer class="site-footer" id="site-footer">
   <div class="container">
