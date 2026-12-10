@@ -259,6 +259,42 @@ main .bank-statement-list + p { margin-top: 1em; }
 <link href="/loan-guides.css" rel="stylesheet"/>
 <link href="/self-employed-mortgage.css" rel="stylesheet"/>
 <link href="/loan-program-pages.css" rel="stylesheet"/>
+<style>
+.se-shell.se-related .bsc-income-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #e6dccb;
+  border-left: 4px solid #8a5a12;
+  border-radius: 0.85rem;
+  background: #fffcf6;
+}
+.se-shell.se-related .bsc-income-cta p {
+  margin: 0;
+  max-width: 40rem;
+  color: #1c2836;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.se-shell.se-related .bsc-income-cta a.bsc-income-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.75rem 1.1rem;
+  border-radius: 6px;
+  background: #16324a;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.se-shell.se-related .bsc-income-cta a.bsc-income-cta-link:hover { background: #0f2436; color: #ffffff; }
+.se-shell.se-related .bsc-income-cta a.bsc-income-cta-link:focus-visible { outline: 3px solid #8a5a12; outline-offset: 3px; }
+</style>
 </head>
 <body class="premium-interior advisory-site simple">
 <!-- Google Tag Manager (noscript) -->
@@ -333,6 +369,7 @@ main .bank-statement-list + p { margin-top: 1em; }
 <li><a href="/calculators.html">All Calculators</a></li>
 <li><a href="/dscr-calculator.html">DSCR Calculator</a></li>
 <li><a href="/asset-depletion-calculator.html">Asset Utilization Calculator</a></li>
+<li><a href="/bank-statement-calculator.html">Bank Statement Calculator</a></li>
 <li><a href="/wrap-mortgage-calculator.html">WRAP Calculator</a></li>
 <li><a href="/calculator-payment.html">Payment Calculator</a></li>
 <li><a href="/resources/first-time-buyer-guide">First-Time Buyer Guide</a></li>
@@ -561,6 +598,10 @@ main .bank-statement-list + p { margin-top: 1em; }
     <span class="loan-program-anchor" id="business_owner-context"></span>
     <span class="loan-program-anchor" id="business_owner-follow-up"></span>
     <h2 class="se-title" id="loan-details-heading">What documents help with a review?</h2>
+    <aside class="bsc-income-cta" aria-label="Bank statement income calculator">
+      <p>Estimate qualifying income from eligible deposits, then see a planning loan amount.</p>
+      <a class="bsc-income-cta-link" href="/bank-statement-calculator.html">Open the bank statement calculator</a>
+    </aside>
     <div class="se-path-grid">
       <div class="se-path">
         <p>Start with consecutive statements for the account that receives business income, proof of ownership, and an explanation for large or unusual credits. Compare the result with tax-return, 1099, or profit-and-loss qualification for the same loan.</p>

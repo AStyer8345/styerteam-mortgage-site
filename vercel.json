@@ -1628,6 +1628,11 @@
       "statusCode": 301
     },
     {
+      "source": "/bank-statement-calculator",
+      "destination": "/bank-statement-calculator.html",
+      "statusCode": 301
+    },
+    {
       "source": "/dscr-cash-out-refinance-texas",
       "destination": "/dscr-cash-out-refinance-texas.html",
       "statusCode": 301

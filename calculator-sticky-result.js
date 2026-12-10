@@ -1,10 +1,12 @@
 // Keeps the live answer reachable on phones while someone edits a long input group.
-// Used by the DSCR, asset-depletion, rate-buydown and WRAP calculators; the payment and affordability
+// Used by the bank-statement, DSCR, asset-depletion, rate-buydown and WRAP calculators; the payment and affordability
 // calculators have the same behavior built into calculator-suite.js.
 // The full result, assumptions and disclaimers stay in their original location.
 (function () {
   'use strict';
   var CONFIGS = [
+    { main: '#bsc-main', inputs: '.bsc-grid > .bsc-card', result: '.bsc-score-card',
+      label: 'Qualifying monthly income', value: '#bsc-income' },
     { main: '#dscr-calc-main', inputs: '.dscr-grid > .dscr-card', result: '.dscr-score-card',
       label: 'Estimated DSCR', value: '#dscr-score', suffix: 'x' },
     { main: '#adc-main', inputs: '.adc-grid > div:first-child', result: '.adc-hero',
