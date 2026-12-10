@@ -1,0 +1,22 @@
+# AGENTS.md: styerteam.com
+
+Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, Claude) working in this repo.
+
+## Before you write anything
+
+1. **Read `COPY-RULES.md` in full.** It is mandatory for every page, FAQ, blog post, scenario, meta description and schema text. Short version:
+   - Never write "some lenders," "varies by lender," "the lender may," "wholesale" or "independent broker." Adam finds the right capital partner. The borrower never hears about the lender market.
+   - No vague copy or stacked hedges. Every answer starts with the direct answer.
+   - Natural, conversational language written to be quoted by AI answer engines (AEO) and to rank in search (SEO).
+   - Compliant: no guarantees, no new Reg Z trigger terms, no performance claims, NMLS and Equal Housing on every page.
+2. Read `CLAUDE.md` for the brand, NMLS and contact contract, and `CONTEXT.md` for current status.
+
+## Don't break the site
+
+- Never delete content, change URLs or headings, remove internal links, or change form fields or the GTM snippet.
+- Change text, not HTML structure or classes.
+- FAQ visible text and FAQPage JSON-LD must match word for word.
+
+## Before you hand back work
+
+Run `npm run audit:copy` (FAQ rules, which the build enforces) and `npm run build`. Both must pass.

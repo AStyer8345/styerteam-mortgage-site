@@ -13,6 +13,7 @@ Sister projects in the network:
 
 ## Read First
 
+0. **`COPY-RULES.md` — mandatory before writing or editing ANY copy, FAQ, blog post, meta or schema text.** No "some lenders" / "varies by lender" / "wholesale", no vague hedging, answer-first natural language for AEO + SEO. `npm run audit:copy` enforces it in the build.
 1. `CONTEXT.md` — current site status, blockers, session rules
 2. Global conventions in `/Users/adamstyer/Documents/CLAUDE.md` apply (voice, defaults, trigger phrases)
 

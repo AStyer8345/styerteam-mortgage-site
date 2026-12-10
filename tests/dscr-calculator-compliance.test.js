@@ -22,7 +22,7 @@ const DSCR_PAGES = [
   'blog/2026-03-31-dscr-loans-austin-tx-2026.html',
 ];
 const FAQ = [
-  ['How does a DSCR calculator work?', 'A DSCR calculator divides the property\'s eligible monthly rent by its full monthly payment: principal, interest, taxes, insurance, and any HOA dues. A result of 1.25 means the rent is 1.25 times the payment. Lenders set their own minimums, so treat the result as a screening estimate only.'],
+  ['How does a DSCR calculator work?', 'It divides the property\'s monthly rent by the full monthly payment: principal, interest, taxes, insurance and HOA dues. A result of 1.25 means the rent is 1.25 times the payment. Above 1.0 means the rent covers the payment. Use it as a quick screen, then send me the deal for real numbers.'],
   ['Which interest rate should I enter?', 'Use the interest rate from your lender\'s written quote. This calculator does not supply or predict a rate, and results change as the rate, taxes, insurance, or HOA dues change. Enter your own figures, then ask for a current quote before you write an offer.'],
   ['Is this calculator a loan approval?', 'No. This calculator is an educational estimate, not a loan approval, a rate quote, or a commitment to lend. Underwriting reviews the property, verified rent, your credit, down payment, and reserves. Lending is offered on Texas properties only, through The Styer Team, Powered by Go Rascal Inc.'],
 ];
