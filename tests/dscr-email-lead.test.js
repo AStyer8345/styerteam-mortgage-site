@@ -82,6 +82,7 @@ function createElement(tag) {
   };
   element.getAttribute = (name) => (Object.prototype.hasOwnProperty.call(element.attributes, name) ? element.attributes[name] : null);
   element.removeAttribute = (name) => { delete element.attributes[name]; };
+  element.focus = function focus() { element.focused = true; };
   element.addEventListener = (type, fn) => { (element.listeners[type] ||= []).push(fn); };
   element.dispatchEvent = async (event) => {
     event.target ||= element;
@@ -228,6 +229,7 @@ test('a confirmed DSCR submission sends the rate and payment rows, the disclaime
     captured: true,
     inquiry_id: 'stored-inquiry-123',
   }));
+  document.getElementById('dscr-rate').value = '7.5';
   const form = await submit(document, {
     name: 'Ada Borrower',
     email: 'ada@example.com',
@@ -282,14 +284,38 @@ test('a confirmed DSCR submission sends the rate and payment rows, the disclaime
   assert.equal(form.querySelector('[type="submit"]').disabled, false);
 });
 
+test('DSCR email requires a valid calculation before any request is sent', async () => {
+  const { document, calls } = loadCalculator(async () => jsonResponse({ captured: true }));
+  const field = document.getElementById('dscr-rate');
+  const values = { name: 'Ada Borrower', email: 'ada@example.com', notes: 'Keep my notes' };
+  await submit(document, values);
+  assert.equal(calls.length, 0);
+  assert.equal(field.focused, true);
+  assert.match(document.getElementById('dscr-lead-status').textContent, /written quote/);
+  assert.equal(document.getElementById('dscr-lead-notes').value, values.notes);
+
+  field.validity = { badInput: true };
+  await submit(document, {});
+  assert.equal(calls.length, 0);
+  assert.equal(field.getAttribute('aria-invalid'), 'true');
+
+  field.validity = { badInput: false };
+  field.value = '7.125';
+  await submit(document, {});
+  assert.equal(calls.length, 2);
+  assert.match(JSON.parse(calls[1].options.body).situation, /7\.125 %/);
+});
+
 test('DSCR success waits for captured:true and a failed or empty receipt does not emit generate_lead', async () => {
   const failed = loadCalculator(async () => jsonResponse({ captured: false }, false));
+  failed.document.getElementById('dscr-rate').value = '7.125';
   await submit(failed.document, { name: 'Ada Borrower', email: 'ada@example.com' });
   assert.equal(failed.sandbox.dataLayer.filter((entry) => entry.event === 'generate_lead').length, 0);
   assert.equal(failed.document.getElementById('dscr-lead-status').textContent, 'Something went wrong. Please try again or call Adam at (512) 956-6010.');
   assert.equal(failed.document.getElementById('dscr-lead-name').value, 'Ada Borrower');
 
   const unconfirmed = loadCalculator(async () => jsonResponse({ ok: true }));
+  unconfirmed.document.getElementById('dscr-rate').value = '7.125';
   await submit(unconfirmed.document, { name: 'Ada Borrower', email: 'ada@example.com' });
   assert.equal(unconfirmed.calls.length, 2);
   assert.equal(unconfirmed.sandbox.dataLayer.filter((entry) => entry.event === 'generate_lead').length, 0);

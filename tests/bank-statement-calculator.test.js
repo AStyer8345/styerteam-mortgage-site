@@ -26,9 +26,13 @@ function extractFunction(name) {
 const math = { Math, Number, isFinite };
 vm.createContext(math);
 vm.runInContext(
-  ['num', 'optionalMoney', 'monthlyPI', 'loanFromPayment', 'scenarioFromInputs'].map(extractFunction).join('\n') + '\nvar RATE_BAND = 0.5;\n',
+  ['num', 'optionalMoney', 'monthlyPI', 'loanFromPayment', 'scenarioFromInputs'].map(extractFunction).join('\n'),
   math,
 );
+
+function estimate(inputs) {
+  return math.scenarioFromInputs(inputs, { income: true, budget: true, terms: inputs.rate !== null, loan: true });
+}
 
 function oracleFactor(rate, years) {
   const n = years * 12;
@@ -54,24 +58,24 @@ const base = {
 };
 
 test('qualifying income is deposits times one minus the expense ratio times ownership', () => {
-  assert.equal(math.scenarioFromInputs(base).income, 10000);
-  assert.equal(math.scenarioFromInputs({ ...base, expense: 0 }).income, 20000);
-  assert.equal(math.scenarioFromInputs({ ...base, expense: 100 }).income, 0);
-  assert.equal(math.scenarioFromInputs({ ...base, ownership: 1 }).income, 100);
-  assert.equal(math.scenarioFromInputs({ ...base, ownership: 40, deposits: 12500 }).income, 2500);
-  assert.equal(math.scenarioFromInputs({ ...base, deposits: 0 }).income, 0);
-  assert.equal(math.scenarioFromInputs({ ...base, deposits: 1000.5, expense: 0, ownership: 100 }).income, 1000.5);
+  assert.equal(estimate(base).income, 10000);
+  assert.equal(estimate({ ...base, expense: 0 }).income, 20000);
+  assert.equal(estimate({ ...base, expense: 100 }).income, 0);
+  assert.equal(estimate({ ...base, ownership: 1 }).income, 100);
+  assert.equal(estimate({ ...base, ownership: 40, deposits: 12500 }).income, 2500);
+  assert.equal(estimate({ ...base, deposits: 0 }).income, 0);
+  assert.equal(estimate({ ...base, deposits: 1000.5, expense: 0, ownership: 100 }).income, 1000.5);
 });
 
 test('personal accounts ignore the expense ratio and ownership share', () => {
-  const personal = math.scenarioFromInputs({ ...base, account: 'personal', expense: 50, ownership: 40 });
+  const personal = estimate({ ...base, account: 'personal', expense: 50, ownership: 40 });
   assert.equal(personal.expense, 0);
   assert.equal(personal.ownership, 100);
   assert.equal(personal.income, 20000);
 });
 
 test('the statement period does not divide an average that is already monthly', () => {
-  assert.equal(math.scenarioFromInputs({ ...base, months: 24 }).income, math.scenarioFromInputs(base).income);
+  assert.equal(estimate({ ...base, months: 24 }).income, estimate(base).income);
 });
 
 test('parsers accept commas and zero and reject blank or partial numbers', () => {
@@ -88,7 +92,7 @@ test('parsers accept commas and zero and reject blank or partial numbers', () =>
 });
 
 test('maximum loan uses the payment budget and a blank loan amount follows that maximum', () => {
-  const snap = math.scenarioFromInputs(base);
+  const snap = estimate(base);
   assert.equal(snap.allowance, 4500);
   assert.equal(snap.piBudget, 3400);
   const expected = 3400 * oracleFactor(7.5, 30);
@@ -98,13 +102,13 @@ test('maximum loan uses the payment budget and a blank loan amount follows that 
 });
 
 test('a chosen loan amount, a zero rate, and no remaining payment room stay explicit', () => {
-  const chosen = math.scenarioFromInputs({ ...base, loanAmount: 400000 });
+  const chosen = estimate({ ...base, loanAmount: 400000 });
   assert.equal(chosen.paymentLoan, 400000);
   assert.ok(Math.abs(chosen.pi - 400000 / oracleFactor(7.5, 30)) < 0.01);
-  const zeroRate = math.scenarioFromInputs({ ...base, rate: 0 });
+  const zeroRate = estimate({ ...base, rate: 0 });
   assert.equal(zeroRate.maxLoan, 3400 * 360);
   assert.equal(zeroRate.pi, 3400);
-  const crowded = math.scenarioFromInputs({ ...base, debts: 5000 });
+  const crowded = estimate({ ...base, debts: 5000 });
   assert.equal(crowded.maxLoan, 0);
   assert.equal(crowded.piBudget, 0);
   assert.equal(crowded.pi, 0);
@@ -121,16 +125,12 @@ test('payment and loan functions round-trip, including a zero rate', () => {
   }
 });
 
-test('the planning range stays 0.50 points from the entered rate and clamps at 0 and 20', () => {
-  const mid = math.scenarioFromInputs(base);
-  assert.equal(mid.lowRate, 7);
-  assert.equal(mid.highRate, 8);
-  const floor = math.scenarioFromInputs({ ...base, rate: 0.25 });
-  assert.equal(floor.lowRate, 0);
-  assert.equal(floor.highRate, 0.75);
-  const cap = math.scenarioFromInputs({ ...base, rate: 20 });
-  assert.equal(cap.lowRate, 19.5);
-  assert.equal(cap.highRate, 20);
+test('an absent rate leaves income and the payment budget without quoting a loan or payment', () => {
+  const snap = estimate({ ...base, rate: null });
+  assert.equal(snap.income, 10000);
+  assert.equal(snap.piBudget, 3400);
+  assert.equal(snap.maxLoan, null);
+  assert.equal(snap.pi, null);
 });
 
 test('the loans page keeps its income anchor and adds a calculator link without replacing the guide copy', () => {
@@ -364,9 +364,12 @@ test('the page calculator updates income, edges, account type, and the payment l
   assert.equal(text(document, 'bsc-income'), '$10,000');
   assert.match(text(document, 'bsc-formula'), /\$20,000 × \(1 − 50%\) × 100% = \$10,000/);
   assert.match(text(document, 'bsc-summary'), /not a quoted|planning rate you entered|Estimated qualifying income \$10,000/);
-  assert.match(text(document, 'bsc-max-loan'), /^\$\d/);
-  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 7%');
-  assert.equal(text(document, 'bsc-pi-high-label'), 'Planning range at 8%');
+  assert.equal(document.getElementById('bsc-rate').value, '');
+  assert.equal(text(document, 'bsc-max-loan'), '—');
+  assert.equal(text(document, 'bsc-pi'), '—');
+  assert.equal(document.getElementById('bsc-use-max').disabled, true);
+  await type(document, 'bsc-rate', '7.125');
+  assert.equal(text(document, 'bsc-max-loan'), '$504,662');
 
   await type(document, 'bsc-deposits', '12,500');
   await type(document, 'bsc-ownership', '80');
@@ -402,16 +405,13 @@ test('the page calculator updates income, edges, account type, and the payment l
   await type(document, 'bsc-ownership', '100');
   await type(document, 'bsc-rate', '0');
   assert.equal(text(document, 'bsc-max-loan'), '$1,224,000');
-  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 0%');
   await type(document, 'bsc-rate', '21');
   assert.match(text(document, 'bsc-rate-err'), /0 to 20%/);
-  assert.equal(text(document, 'bsc-income'), '—');
+  assert.equal(text(document, 'bsc-income'), '$10,000');
+  assert.equal(text(document, 'bsc-max-loan'), '—');
 
   await type(document, 'bsc-rate', '7.125');
   assert.equal(text(document, 'bsc-pi-label'), 'Principal and interest at 7.125%');
-  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 6.625%');
-  assert.equal(text(document, 'bsc-pi-high-label'), 'Planning range at 7.625%');
-  assert.match(text(document, 'bsc-summary'), /7\.125% planning rate/);
   assert.doesNotMatch(text(document, 'bsc-summary'), /7\.1%/);
   await type(document, 'bsc-rate', '7.5');
   await type(document, 'bsc-loan', '400,000');
@@ -443,6 +443,7 @@ async function submit(document, values) {
 
 test('a confirmed submission serializes the scenario and does not copy the page query', async () => {
   const { document, sandbox, calls } = loadCalculator(async () => jsonResponse({ captured: true, inquiry_id: 'stored-inquiry-123' }));
+  await type(document, 'bsc-rate', '7.5');
   await submit(document, { name: 'Ada Borrower', email: 'ada@example.com', notes: 'Personal account deposits', utm: 'newsletter' });
   assert.equal(calls.length, 2);
   assert.equal(calls[1].url, '/.netlify/functions/lead-intake');
@@ -479,14 +480,46 @@ test('an eighth-point planning rate stays exact in the labels and the lead hando
   const { document, calls } = loadCalculator(async () => jsonResponse({ captured: true }));
   await type(document, 'bsc-rate', '7.125');
   assert.equal(text(document, 'bsc-pi-label'), 'Principal and interest at 7.125%');
-  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 6.625%');
-  assert.equal(text(document, 'bsc-pi-high-label'), 'Planning range at 7.625%');
   await submit(document, { name: 'Ada Borrower', email: 'ada@example.com' });
   const payload = JSON.parse(calls[1].options.body);
   assert.match(payload.situation, /Planning interest rate \(entered by the visitor, not a quote\): 7\.125%/);
-  assert.match(payload.situation, /Planning principal and interest at 6\.625%: /);
-  assert.match(payload.situation, /Planning principal and interest at 7\.625%: /);
   assert.doesNotMatch(payload.situation, /7\.1%/);
+});
+
+test('income-only review sends real income without supplying a rate, loan, or payment', async () => {
+  const { document, calls } = loadCalculator(async () => jsonResponse({ captured: true }));
+  await submit(document, { name: 'Ada Borrower', email: 'ada@example.com' });
+  const payload = JSON.parse(calls[1].options.body);
+  assert.match(payload.situation, /Qualifying monthly income: \$10,000/);
+  assert.match(payload.situation, /Maximum loan estimate was not available/);
+  assert.match(payload.situation, /Payment estimate was not available/);
+  assert.doesNotMatch(payload.situation, /Planning interest rate|7\.5%|Rough monthly principal/);
+});
+
+test('cleared assumptions, unreasonable amounts, and rates outside the displayed precision are rejected', async () => {
+  const { document } = loadCalculator(async () => jsonResponse({ captured: true }));
+  await type(document, 'bsc-expense', '');
+  await type(document, 'bsc-ownership', '');
+  await document.getElementById('bsc-account-personal').dispatchEvent({ type: 'click' });
+  await document.getElementById('bsc-account-business').dispatchEvent({ type: 'click' });
+  assert.equal(document.getElementById('bsc-expense').value, '');
+  assert.equal(document.getElementById('bsc-ownership').value, '');
+
+  await type(document, 'bsc-expense', '50');
+  await type(document, 'bsc-ownership', '100');
+  await type(document, 'bsc-rate', '7.123');
+  assert.equal(text(document, 'bsc-pi-label'), 'Principal and interest at 7.123%');
+  await type(document, 'bsc-rate', '7.1234');
+  assert.match(text(document, 'bsc-rate-err'), /3 decimal places/);
+  assert.equal(text(document, 'bsc-pi'), '—');
+
+  await type(document, 'bsc-rate', '0');
+  await type(document, 'bsc-deposits', '1e308');
+  assert.equal(document.getElementById('bsc-deposits').getAttribute('aria-invalid'), 'true');
+  assert.equal(text(document, 'bsc-max-loan'), '—');
+  await type(document, 'bsc-deposits', '10,000,001');
+  assert.match(text(document, 'bsc-deposits-err'), /\$10,000,000/);
+  assert.equal(text(document, 'bsc-income'), '—');
 });
 
 test('an unconfirmed receipt or a honeypot does not emit generate_lead', async () => {

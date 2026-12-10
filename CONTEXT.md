@@ -7,7 +7,6 @@ Current state only. Replace, don't append. Verified Nov 13, 2026.
 * Do NOT read or use GOALS.md, or anything in `_archive/`. Outdated.
 * This file replaces the old CONTEXT.md. If another file disagrees with it, this file wins.
 * Do not push to production, merge into the production branch, or submit live test leads without Adam's approval.
-* Bank statement calculator (`/bank-statement-calculator.html`) is in review. Not live until that PR is approved.
 
 ## What the site is
 

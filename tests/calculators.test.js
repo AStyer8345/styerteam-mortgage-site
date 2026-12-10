@@ -37,8 +37,8 @@ test('amortize matches closed-form remaining balance', () => {
   assert.ok(Math.abs(res.balance - 379124.46) < 1);
 });
 
-test('DSCR reference case: rent / PITIA at the documented defaults', () => {
-  // 500k, 20% down, 7.5%/30, tax 9000/yr, ins 2500/yr, rent 3500
+test('DSCR reference case: rent / PITIA at the reference inputs', () => {
+  // 500k, 20% down, 7.5%/30, tax 9000/yr, ins 2500/yr, rent 3500. The page no longer prefills this rate.
   const pi = Suite.monthlyPayment(400000, 7.5, 30);
   const pitia = pi + 9000 / 12 + 2500 / 12;
   assert.ok(Math.abs(pitia - 3755.19) < 0.05);
@@ -188,6 +188,8 @@ test('DSCR validation rejects missing costs and out-of-range rate without discar
  assert.equal(dscrHelpers.validate(i),true);
  for(const patch of [{tax:NaN},{hoa:NaN},{downRaw:NaN},{rate:21},{price:0},{downAmount:500001},{rent:-1}])assert.equal(dscrHelpers.validate({...i,...patch}),false);
  assert.equal(dscrHelpers.validate({...i,tax:0,ins:0,hoa:0,rent:0,rate:0}),true);
+ assert.equal(dscrHelpers.validate({...i,rate:NaN,rateBlank:true}),true);
+ assert.equal(dscrHelpers.validate({...i,rate:NaN}),false);
 });
 test('inline DSCR payment matches independent amortizing payment oracle including near zero',()=>{
  for(const rate of [0,1e-15,7.5,20])for(const years of [15,30]){let factor=0;for(let month=1;month<=years*12;month++)factor+=Math.pow(1+rate/1200,-month);assert.ok(Math.abs(dscrHelpers.monthlyPI(400000,rate,years)-400000/factor)<.000001);}

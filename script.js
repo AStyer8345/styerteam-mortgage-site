@@ -1315,6 +1315,7 @@ function initNativeFormErrors() {
   document.addEventListener('invalid', (event) => {
     const field = event.target;
     if (!field || !field.matches || !field.matches('input, textarea, select')) return;
+    if (field.closest('[data-calculator-validation]')) return;
     event.preventDefault();
     const message = field.validationMessage || 'Please complete this field.';
     let errorContainer = field.parentElement && field.parentElement.querySelector('.error-message, .field-error');
@@ -1345,6 +1346,7 @@ function initNativeFormErrors() {
   document.addEventListener('input', (event) => {
     const field = event.target;
     if (!field || !field.matches || !field.matches('input, textarea, select')) return;
+    if (field.closest('[data-calculator-validation]')) return;
     if (field.getAttribute('aria-invalid') !== 'true' || !field.checkValidity()) return;
     const errorContainer = field.parentElement && field.parentElement.querySelector('.error-message, .field-error');
     if (errorContainer) {
