@@ -22,7 +22,7 @@ Mortgage website for Adam Styer, Senior Loan Officer, NMLS #513013, licensed in 
 ## DSCR hub (December 10, 2026)
 
 * `/dscr-loans-texas.html` is the Texas DSCR hub. Guideline ranges Adam confirmed: 660–680 credit floor for 1–4 units (620+ at lower LTV); 20–25% down / 75–80% purchase LTV; cash-out up to 75% LTV; ratios below 1.00 including no-ratio; prepayment options of 0, 1, 2, 3, 4, or 5 years (step-down or flat 5%). Reserves, property types beyond 1–4 units, and loan amounts vary by lender and loan size.
-* `/dscr-loan-austin-tx.html` is the Austin spoke. `/dscr-cash-out-refinance-texas.html` owns the cash-out query. The June 5 post is the BRRRR strategy spoke.
+* `/dscr-loan-austin-tx.html` keeps Adam's Austin StoryBrand copy. Guideline numbers match the hub. Location notes stay to property taxes and local short-term rental permits, with a link to the statewide page. `/dscr-cash-out-refinance-texas.html` owns the cash-out query. The June 5 post is the BRRRR strategy spoke.
 * `/blog/2026-03-31-dscr-loans-austin-tx-2026.html` is retired in `scripts/retired-pages.json` and 301s to `https://styerteam.com/dscr-loan-austin-tx.html`. Do not link to it.
 
 ## Stack and release
