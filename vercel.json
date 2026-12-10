@@ -201,6 +201,16 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/2026-03-31-dscr-loans-austin-tx-2026.html",
+      "destination": "https://styerteam.com/dscr-loan-austin-tx.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/2026-03-31-dscr-loans-austin-tx-2026",
+      "destination": "https://styerteam.com/dscr-loan-austin-tx.html",
+      "statusCode": 301
+    },
+    {
       "source": "/about",
       "has": [
         {
@@ -1230,11 +1240,6 @@
     {
       "source": "/blog/2026-04-01-how-to-choose-a-mortgage-lender-austin-tx",
       "destination": "/blog/2026-04-01-how-to-choose-a-mortgage-lender-austin-tx.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/2026-03-31-dscr-loans-austin-tx-2026",
-      "destination": "/blog/2026-03-31-dscr-loans-austin-tx-2026.html",
       "statusCode": 301
     },
     {
