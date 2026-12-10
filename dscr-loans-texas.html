@@ -275,44 +275,66 @@
 <link href="/self-employed-mortgage.css" rel="stylesheet"/>
 <link href="/loan-program-pages.css" rel="stylesheet"/>
 <style>
+  main.dscr-landing {
+    --se-gutter: clamp(1.25rem, 5vw, 3rem);
+    --se-space: clamp(2.75rem, 5.5vw, 4.75rem);
+  }
+  .dscr-landing .se-shell { max-width: 72rem; }
+  .dscr-landing > .se-band .se-intro {
+    max-width: 64ch;
+    line-height: 1.7;
+  }
+  .dscr-landing .se-title + .se-intro { margin-top: 1rem; }
+  .dscr-landing :is(.se-path-grid, .dscr-rent-example) + .se-intro { margin-top: 1.5rem; }
+  .dscr-landing .se-path-grid { gap: clamp(1rem, 2.2vw, 1.6rem); margin-top: 1.65rem; }
+  .dscr-landing .se-path {
+    padding: clamp(1.25rem, 2.4vw, 1.8rem);
+    border-color: var(--se-line);
+    border-radius: .9rem;
+    box-shadow: 0 2px 8px rgba(18, 31, 47, .035);
+  }
+  .dscr-landing .se-path:hover { transform: none; }
+  .dscr-landing .se-path :is(p, dd) { line-height: 1.65; }
+  .dscr-landing .se-path p + p { margin-top: .9rem; }
   .dscr-landing .dscr-hero-grid { display: grid; gap: clamp(1.25rem, 4vw, 3rem); align-items: center; }
   .dscr-landing .dscr-hero-grid .se-hero-copy { grid-area: auto; padding-top: 0; }
   .dscr-landing .dscr-product-label { margin: 0 0 .65rem; color: var(--se-navy); font-weight: 700; }
   .dscr-landing .dscr-hero-photo { width: 100%; height: auto; display: block; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 1.125rem; }
   .dscr-landing .se-trust { margin-top: .95rem; }
   .dscr-landing .se-hero-copy .se-note { font-size: 1rem; }
-  .dscr-landing .se-credit { margin-top: .5rem; }
+  .dscr-landing .se-credit { margin-top: .75rem; }
   .dscr-landing :is(.dscr-rent-example, .dscr-review-grid) { display: grid; gap: clamp(1rem, 4vw, 3rem); }
-  .dscr-landing .dscr-rent-example { margin-top: 1.15rem; align-items: center; }
-  .dscr-landing .dscr-rent-example .dscr-ratio { display: block; font-size: clamp(1.35rem, 2.5vw, 1.9rem); line-height: 1.2; color: var(--se-navy); }
+  .dscr-landing .dscr-rent-example { margin-top: 1.65rem; align-items: stretch; gap: clamp(1rem, 2.2vw, 1.6rem); }
+  .dscr-landing .dscr-ratio { display: block; margin-block: .5rem .85rem; font-size: clamp(1.25rem, 2.25vw, 1.7rem); line-height: 1.3; color: var(--se-navy); }
   .dscr-landing .dscr-review-grid { align-items: start; }
   .dscr-landing .dscr-review-grid .se-hero-form { grid-area: auto; }
-  .dscr-landing .dscr-review-grid .dscr-review-plan { padding-left: 1.15rem; }
+  .dscr-landing .dscr-review-grid .dscr-review-plan { padding-left: 1.3rem; margin-block: 1.4rem; }
   .dscr-landing .dscr-review-plan li + li { margin-top: .8rem; }
-  .dscr-landing .dscr-jump-links { padding-block: .8rem; border-bottom: 1px solid var(--se-line); }
-  .dscr-landing .dscr-jump-links ul { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; list-style: none; padding: 0; margin-block: 0; }
-  .dscr-landing .dscr-jump-links a { display: inline-block; padding-block: .4rem; font-weight: 650; }
+  .dscr-landing .dscr-jump-links { padding-block: .75rem; border-bottom: 1px solid var(--se-line); }
+  .dscr-landing .dscr-jump-links ul { display: flex; flex-wrap: wrap; gap: .2rem 1.35rem; list-style: none; padding: 0; margin-block: 0; }
+  .dscr-landing .dscr-jump-links a { display: inline-block; padding-block: .5rem; font-weight: 650; text-underline-offset: .22em; }
   .dscr-landing .dscr-content-list { padding-inline-start: 1.2rem; margin-block: .6rem 0; }
   .dscr-landing .dscr-content-list li + li { margin-top: .5rem; }
   .dscr-landing .dscr-followup { margin-top: 1.25rem; }
-  .dscr-landing .dscr-table-scroll { min-width: 0; margin-block: 1rem; overflow-x: auto; overscroll-behavior-inline: contain; border: 1px solid var(--se-line); border-radius: .8rem; background: #fff; }
-  .dscr-landing .dscr-table-scroll:focus-visible { outline: 2px solid var(--se-navy); outline-offset: 3px; }
-  .dscr-landing .dscr-table { width: 100%; margin: 0; border-collapse: collapse; color: var(--se-text); }
-  .dscr-landing .dscr-table caption { padding: .8rem 1rem; text-align: left; color: var(--se-navy); font-weight: 700; }
-  .dscr-landing .dscr-table :is(th, td) { padding: .7rem 1rem; border-bottom: 1px solid var(--se-line); text-align: left; vertical-align: top; }
-  .dscr-landing .dscr-table thead th { background: var(--se-navy); color: #fff; }
-  .dscr-landing .dscr-table tbody th { color: var(--se-navy); width: 28%; }
-  .dscr-landing .dscr-table tbody tr:nth-child(even) { background: var(--se-paper); }
-  .dscr-landing .dscr-table tbody tr:last-child > * { border-bottom: 0; }
-  .dscr-landing .dscr-table--payment td { text-align: right; white-space: nowrap; }
-  .dscr-landing .dscr-table--wide { min-width: 39rem; }
-  .dscr-landing .dscr-table--wide tbody th { width: 20%; }
-  .dscr-landing .dscr-table-hint { display: none; }
-  @media (max-width: 43rem) {
-    .dscr-landing .dscr-table-hint { display: block; font-size: .875rem; margin-top: 1rem; }
-    .dscr-landing .dscr-table :is(th, td) { padding: .6rem .65rem; }
+  .dscr-landing .dscr-card-details { margin: .9rem 0 0; }
+  .dscr-landing .dscr-card-details div + div { margin-top: .9rem; }
+  .dscr-landing .dscr-card-details dt { font-weight: 700; color: var(--se-navy); }
+  .dscr-landing .dscr-card-details dd { margin: .25rem 0 0; }
+  .dscr-landing .dscr-card-stack { display: flex; flex-direction: column; }
+  .dscr-landing .dscr-card-stack .dscr-card-link { margin-top: auto; padding-top: 1rem; }
+  .dscr-landing .dscr-rent-example .dscr-payment-items { margin: .75rem 0 0; }
+  .dscr-landing .dscr-payment-items div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .8rem; padding-block: .5rem; }
+  .dscr-landing .dscr-payment-items div + div { border-top: 1px solid var(--se-line); }
+  .dscr-landing .dscr-payment-items div:last-child { font-weight: 700; color: var(--se-navy); }
+  .dscr-landing .dscr-payment-items dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .dscr-landing .dscr-highlight { background: var(--se-slate); }
+  .dscr-landing .se-faq-list { max-width: 54rem; margin-top: 1.4rem; }
+  .dscr-landing .se-faq-list .se-disclosure + .se-disclosure { margin-top: .65rem; }
+  @media (max-width: 46rem) {
+    .dscr-landing .dscr-jump-links a { font-size: .9375rem; }
+    .dscr-landing .dscr-jump-links ul { column-gap: 1.1rem; }
   }
-  .dscr-landing :is(#dripping-springs, #fredericksburg, #austin) { scroll-margin-top: var(--se-anchor); }
+  .dscr-landing :is(#dripping-springs, #fredericksburg, #austin, #payment-breakdown) { scroll-margin-top: var(--se-anchor); }
   @media (min-width: 53rem) {
     .dscr-landing .dscr-fit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
@@ -501,21 +523,26 @@
     <span class="loan-program-anchor" id="dscr-options"></span>
     <h2 class="se-title" id="dscr-guidelines-heading">How much cash and credit do you need?</h2>
     <p class="se-intro">Here’s where I’d start when we run the numbers on your Texas rental. Your credit, the property, loan size and rent coverage will help me narrow down the options.</p>
-    <div class="dscr-table-scroll borrower-comparison">
-      <table class="dscr-table">
-        <caption>Texas DSCR loan requirements at a glance</caption>
-        <thead><tr><th scope="col">What to check</th><th scope="col">What to expect</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Down payment</th><td>Budget for roughly <strong>20–25% down</strong> on many 1–4 unit purchases, plus closing costs and reserves.</td></tr>
-          <tr><th scope="row">Credit score</th><td>A <strong>660–680 credit score</strong> is a common starting range for 1–4 units. I can look at options around 620 if you have more equity or can put more down.</td></tr>
-          <tr><th scope="row">Cash-out refinance</th><td>I can go up to <strong>75% of property value</strong> on eligible cash-out deals. Your existing payoff and closing costs come out of the new loan before you receive cash. <a href="/dscr-cash-out-refinance-texas.html">See DSCR cash-out options</a>.</td></tr>
-          <tr><th scope="row">Rent coverage</th><td>I can work with a ratio below 1.00 and shop no-ratio options. We’ll compare the cash you need upfront and what you’d cover out of pocket each month. <a href="/blog/2026-06-23-no-ratio-low-dscr-loans-texas.html">See low-DSCR and no-ratio options</a>.</td></tr>
-          <tr><th scope="row">Reserves and loan size</th><td>I’ll show you how much you can borrow and how many months of payments to keep in reserve after closing.</td></tr>
-          <tr><th scope="row">Eligible properties</th><td>I finance Texas investment properties, including single-family rentals, townhomes, condos, short-term rentals and 5–8 unit buildings.</td></tr>
-          <tr><th scope="row">LLC ownership</th><td>I can set the loan up so your LLC takes title at closing. I’ll walk you through the personal guarantee if the loan calls for one.</td></tr>
-          <tr><th scope="row">Early payoff</th><td>If you’re planning to sell or refinance, I can compare options with and without a prepayment penalty and show you what each would cost at your planned exit date.</td></tr>
-        </tbody>
-      </table>
+    <div class="se-path-grid">
+      <article class="se-path">
+        <h3>Down payment and reserves</h3>
+        <p>Budget for roughly <strong>20–25% down</strong> on many 1–4 unit purchases, plus closing costs. I’ll show you how much you can borrow and how many months of payments to keep in reserve after closing.</p>
+      </article>
+      <article class="se-path">
+        <h3>Credit score and rent coverage</h3>
+        <p>A <strong>660–680 credit score</strong> is a common starting range for 1–4 units. I can look at options around 620 if you have more equity or can put more down.</p>
+        <p>I can work with a ratio below 1.00 and shop no-ratio options. We’ll compare the cash you need upfront and what you’d cover out of pocket each month. <a href="/blog/2026-06-23-no-ratio-low-dscr-loans-texas.html">See low-DSCR and no-ratio options</a>.</p>
+      </article>
+      <article class="se-path">
+        <h3>Cash out and early payoff</h3>
+        <p>I can go up to <strong>75% of property value</strong> on eligible cash-out deals. Your existing payoff and closing costs come out of the new loan before you receive cash. <a href="/dscr-cash-out-refinance-texas.html">See DSCR cash-out options</a>.</p>
+        <p>If you plan to sell or refinance, I’ll compare options with and without a prepayment penalty at your planned exit date.</p>
+      </article>
+      <article class="se-path">
+        <h3>Property type and LLC ownership</h3>
+        <p>I finance Texas investment properties, including single-family rentals, townhomes, condos, short-term rentals and 5–8 unit buildings.</p>
+        <p>I can set up the loan so your LLC takes title at closing. I’ll walk you through the personal guarantee if the loan calls for one.</p>
+      </article>
     </div>
     <p class="se-intro"><a href="/blog/2026-06-16-dscr-loan-requirements-texas.html">See the full Texas DSCR loan requirements</a>.</p>
   </div>
@@ -653,23 +680,22 @@
     <h2 class="se-title" id="math-heading">Will the rent cover the payment?</h2>
     <p class="se-intro">DSCR stands for debt service coverage ratio. Divide the monthly rent we can use to qualify the property by the full monthly payment. That usually includes principal, interest, taxes, insurance and association dues (PITIA). With an interest-only loan, I’ll show you which payment we use to calculate the ratio.</p>
     <div class="dscr-rent-example" id="example">
-      <div class="dscr-table-scroll borrower-comparison" id="payment-breakdown">
-        <table class="dscr-table dscr-table--payment">
-          <caption>Illustrative monthly payment</caption>
-          <tbody>
-            <tr><th scope="row">Principal and interest</th><td>$1,650</td></tr>
-            <tr><th scope="row">Property taxes</th><td>$420</td></tr>
-            <tr><th scope="row">Landlord insurance</th><td>$180</td></tr>
-            <tr><th scope="row">HOA dues</th><td>$50</td></tr>
-            <tr><th scope="row">Full payment</th><td><strong>$2,300</strong></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="se-path">
+      <article class="se-path" id="payment-breakdown">
+        <h3>Illustrative monthly payment</h3>
+        <dl class="dscr-payment-items">
+          <div><dt>Principal and interest</dt><dd>$1,650</dd></div>
+          <div><dt>Property taxes</dt><dd>$420</dd></div>
+          <div><dt>Landlord insurance</dt><dd>$180</dd></div>
+          <div><dt>HOA dues</dt><dd>$50</dd></div>
+          <div><dt>Full payment</dt><dd>$2,300</dd></div>
+        </dl>
+      </article>
+      <article class="se-path dscr-highlight">
+        <h3>Rent coverage</h3>
         <strong class="dscr-ratio">$2,875 rent ÷ $2,300 payment = 1.25 DSCR</strong>
         <p>That leaves $575 before vacancy, repairs and management. At 1.00, the rent covers the payment exactly. Below 1.00, you’d need to cover part of the payment yourself.</p>
         <p><a href="/dscr-calculator.html">Run your own numbers in the DSCR calculator</a>.</p>
-      </div>
+      </article>
     </div>
     <p class="se-intro">A $100 increase in the insurance quote raises the payment to $2,400 and drops the ratio to about 1.20. If the payment stays at $2,300 and we qualify with $2,070 in rent, the ratio drops to 0.90.</p>
   </div>
@@ -679,17 +705,23 @@
   <div class="se-shell">
     <h2 class="se-title" id="compare-heading">DSCR or conventional for the same rental?</h2>
     <p class="se-intro">Say a rental brings in $2,800 a month and the full payment is $2,400. Here’s how the same numbers can work under each loan.</p>
-    <p class="dscr-table-hint">Scroll the table to compare both loans.</p>
-    <div class="dscr-table-scroll borrower-comparison" role="region" aria-labelledby="loan-comparison-caption" tabindex="0">
-      <table class="dscr-table dscr-table--wide">
-        <caption id="loan-comparison-caption">How each loan treats the same rental</caption>
-        <thead><tr><th scope="col">What to compare</th><th scope="col">Conventional</th><th scope="col">DSCR</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Rent used to qualify</th><td><strong>$2,100</strong> using Fannie Mae’s 75% calculation for this purchase example.</td><td><strong>$2,800</strong> when the full rent qualifies.</td></tr>
-          <tr><th scope="row">What that means</th><td>Subtract the $2,400 payment. The <strong>$300 monthly shortfall</strong> goes into the debt-to-income calculation along with your other debts.</td><td>Divide $2,800 by the $2,400 payment. The property has a <strong>1.17 DSCR</strong> in this example.</td></tr>
-          <tr><th scope="row">What else matters</th><td>Your income, debts, credit and cash to close.</td><td>Your credit, cash to close and reserves. I can also compare LLC ownership and early payoff terms.</td></tr>
-        </tbody>
-      </table>
+    <div class="se-path-grid">
+      <article class="se-path">
+        <h3>Conventional</h3>
+        <dl class="dscr-card-details">
+          <div><dt>Rent used to qualify</dt><dd><strong>$2,100</strong> using Fannie Mae’s 75% calculation for this purchase example.</dd></div>
+          <div><dt>Effect on the loan</dt><dd>The $2,400 payment leaves a <strong>$300 monthly shortfall</strong> in the debt-to-income calculation.</dd></div>
+          <div><dt>What else matters</dt><dd>Your income, debts, credit and cash to close.</dd></div>
+        </dl>
+      </article>
+      <article class="se-path dscr-highlight">
+        <h3>DSCR</h3>
+        <dl class="dscr-card-details">
+          <div><dt>Rent used to qualify</dt><dd><strong>$2,800</strong> when the full rent qualifies.</dd></div>
+          <div><dt>Effect on the loan</dt><dd>Divide $2,800 by the $2,400 payment for a <strong>1.17 DSCR</strong>.</dd></div>
+          <div><dt>What else matters</dt><dd>Your credit, cash to close and reserves. I can also compare LLC ownership and early payoff terms.</dd></div>
+        </dl>
+      </article>
     </div>
     <p class="se-intro">If you qualify for both, compare the monthly payment, fees, cash left after closing and any charge if you sell or refinance early. <a href="/blog/2026-06-14-dscr-vs-conventional-investment-property-loan-texas.html">Read the full comparison</a>. <a href="https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property">Fannie Mae rental income guide</a>.</p>
   </div>
@@ -698,22 +730,27 @@
 <section class="se-band" id="rental-scenarios" aria-labelledby="rental-scenarios-heading">
   <div class="se-shell">
     <h2 class="se-title" id="rental-scenarios-heading">What counts as rent for your deal?</h2>
-    <p class="dscr-table-hint">Scroll the table to see all three scenarios.</p>
-    <div class="dscr-table-scroll borrower-comparison" role="region" aria-labelledby="rental-comparison-caption" tabindex="0">
-      <table class="dscr-table dscr-table--wide">
-        <caption id="rental-comparison-caption">Compare three rental loan scenarios</caption>
-        <thead><tr><th scope="col">What to compare</th><th scope="col">Long-term rental</th><th scope="col">Short-term rental</th><th scope="col">Cash-out refinance</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Rent we can work with</th><td>Signed lease or market rent from the appraisal.</td><td>Booking and payout history, an approved projection or appraised rent.</td><td>Current lease, rent you’re collecting or market rent.</td></tr>
-          <tr><th scope="row">What to check early</th><td>If it’s vacant, send me the listing. I can work with the appraiser’s market rent estimate.</td><td>Check whether the address allows your rental use. Look at a full year of bookings to account for slower months.</td><td>Gather the payoff and the date you bought the property. I’ll check which value we can use after the rehab and show you what you’d receive after costs.</td></tr>
-          <tr><th scope="row">Where to go deeper</th><td><a href="/blog/2026-06-16-dscr-loan-requirements-texas.html">DSCR requirements</a></td><td><a href="/blog/2026-06-05-dscr-airbnb-str-loan-texas.html">Short-term rental financing</a></td><td><a href="/blog/2026-06-05-dscr-cash-out-refinance-texas-brrrr.html">Cash out after a rehab</a></td></tr>
-        </tbody>
-      </table>
+    <div class="se-path-grid dscr-fit-grid">
+      <article class="se-path dscr-card-stack">
+        <h3>Long-term rental</h3>
+        <p>Send the signed lease if the property is occupied. If it’s vacant, send me the listing and I can work with the appraiser’s market rent estimate.</p>
+        <p class="dscr-card-link"><a href="/blog/2026-06-16-dscr-loan-requirements-texas.html">DSCR requirements</a></p>
+      </article>
+      <article class="se-path dscr-card-stack">
+        <h3>Short-term rental</h3>
+        <p>I can work with booking and payout history, an approved projection or appraised rent. Check whether you can rent short term at that address and look at a full year of bookings to account for slower months.</p>
+        <p class="dscr-card-link"><a href="/blog/2026-06-05-dscr-airbnb-str-loan-texas.html">Short-term rental financing</a></p>
+      </article>
+      <article class="se-path dscr-card-stack">
+        <h3>Cash-out refinance</h3>
+        <p>Send the current lease or what it rents for, your payoff and the date you bought it. I’ll check which value we can use after a rehab and show you what you’d receive after costs.</p>
+        <p class="dscr-card-link"><a href="/blog/2026-06-05-dscr-cash-out-refinance-texas-brrrr.html">Cash out after a rehab</a></p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="se-band" id="central-texas" aria-labelledby="central-texas-heading">
+<section class="se-band se-band--paper" id="central-texas" aria-labelledby="central-texas-heading">
   <div class="se-shell">
     <span class="loan-program-anchor" id="hill-country-dscr"></span>
     <h2 class="se-title" id="central-texas-heading">What to check in Austin and the Hill Country</h2>
