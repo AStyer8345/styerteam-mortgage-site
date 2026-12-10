@@ -407,6 +407,12 @@ test('the page calculator updates income, edges, account type, and the payment l
   assert.match(text(document, 'bsc-rate-err'), /0 to 20%/);
   assert.equal(text(document, 'bsc-income'), '—');
 
+  await type(document, 'bsc-rate', '7.125');
+  assert.equal(text(document, 'bsc-pi-label'), 'Principal and interest at 7.125%');
+  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 6.625%');
+  assert.equal(text(document, 'bsc-pi-high-label'), 'Planning range at 7.625%');
+  assert.match(text(document, 'bsc-summary'), /7\.125% planning rate/);
+  assert.doesNotMatch(text(document, 'bsc-summary'), /7\.1%/);
   await type(document, 'bsc-rate', '7.5');
   await type(document, 'bsc-loan', '400,000');
   assert.match(text(document, 'bsc-summary'), /loan amount you entered/);
@@ -467,6 +473,20 @@ test('a confirmed submission serializes the scenario and does not copy the page 
   assert.equal(leadEvents[0].page_path, '/bank-statement-calculator.html');
   assert.equal(JSON.stringify(leadEvents[0]).includes('ada@'), false);
   assert.equal(document.getElementById('bsc-lead-status').textContent, 'Thanks — Adam will follow up shortly.');
+});
+
+test('an eighth-point planning rate stays exact in the labels and the lead handoff', async () => {
+  const { document, calls } = loadCalculator(async () => jsonResponse({ captured: true }));
+  await type(document, 'bsc-rate', '7.125');
+  assert.equal(text(document, 'bsc-pi-label'), 'Principal and interest at 7.125%');
+  assert.equal(text(document, 'bsc-pi-low-label'), 'Planning range at 6.625%');
+  assert.equal(text(document, 'bsc-pi-high-label'), 'Planning range at 7.625%');
+  await submit(document, { name: 'Ada Borrower', email: 'ada@example.com' });
+  const payload = JSON.parse(calls[1].options.body);
+  assert.match(payload.situation, /Planning interest rate \(entered by the visitor, not a quote\): 7\.125%/);
+  assert.match(payload.situation, /Planning principal and interest at 6\.625%: /);
+  assert.match(payload.situation, /Planning principal and interest at 7\.625%: /);
+  assert.doesNotMatch(payload.situation, /7\.1%/);
 });
 
 test('an unconfirmed receipt or a honeypot does not emit generate_lead', async () => {

@@ -954,6 +954,11 @@
       var text = Math.abs(rounded - Math.round(rounded)) < 1e-9 ? String(Math.round(rounded)) : rounded.toFixed(1);
       return text + "%";
     }
+    function rateLabel(n) {
+      if (!Number.isFinite(n)) return "—";
+      var rounded = Math.round(n * 1000) / 1000;
+      return rounded.toFixed(3).replace(/\.?0+$/, "") + "%";
+    }
 
     var accountMode = "business";
     var periodMonths = 12;
@@ -1075,14 +1080,14 @@
       show("bsc-pi", money(snap.pi));
       show("bsc-pi-low", money(snap.lowPi));
       show("bsc-pi-high", money(snap.highPi));
-      show("bsc-pi-label", "Principal and interest at " + pctLabel(snap.rate));
-      show("bsc-pi-low-label", "Planning range at " + pctLabel(snap.lowRate));
-      show("bsc-pi-high-label", "Planning range at " + pctLabel(snap.highRate));
+      show("bsc-pi-label", "Principal and interest at " + rateLabel(snap.rate));
+      show("bsc-pi-low-label", "Planning range at " + rateLabel(snap.lowRate));
+      show("bsc-pi-high-label", "Planning range at " + rateLabel(snap.highRate));
       var basis = snap.loanAmount == null ? "The payment uses the estimated maximum because the loan amount box is blank." : "The payment uses the loan amount you entered.";
       var room = snap.piBudget > 0
         ? "About " + money(snap.piBudget) + " a month is left for principal and interest after debts and housing costs."
         : "Existing debts and housing costs use the full planning allowance, so the estimated maximum loan is $0.";
-      show("bsc-summary", "Estimated qualifying income " + money(snap.income) + ". Estimated maximum loan " + money(snap.maxLoan) + ". " + room + " " + basis + " Rough principal and interest " + money(snap.pi) + " at the " + pctLabel(snap.rate) + " planning rate you entered.");
+      show("bsc-summary", "Estimated qualifying income " + money(snap.income) + ". Estimated maximum loan " + money(snap.maxLoan) + ". " + room + " " + basis + " Rough principal and interest " + money(snap.pi) + " at the " + rateLabel(snap.rate) + " planning rate you entered.");
     }
 
     function setPeriod(months) {
@@ -1178,13 +1183,13 @@
         lines.push("Existing monthly debts: " + money(snap.debts));
         lines.push("Target DTI: " + pctLabel(snap.dti));
         lines.push("Estimated monthly taxes and insurance: " + money(snap.housing));
-        lines.push("Planning interest rate (entered by the visitor, not a quote): " + pctLabel(snap.rate));
+        lines.push("Planning interest rate (entered by the visitor, not a quote): " + rateLabel(snap.rate));
         lines.push("Term: " + snap.years + " years");
         lines.push("Estimated maximum loan: " + money(snap.maxLoan));
         lines.push("Loan amount used for the payment: " + money(snap.paymentLoan) + (snap.loanAmount == null ? " (estimated maximum)" : " (entered by the visitor)"));
         lines.push("Rough monthly principal and interest: " + money(snap.pi));
-        lines.push("Planning principal and interest at " + pctLabel(snap.lowRate) + ": " + money(snap.lowPi));
-        lines.push("Planning principal and interest at " + pctLabel(snap.highRate) + ": " + money(snap.highPi));
+        lines.push("Planning principal and interest at " + rateLabel(snap.lowRate) + ": " + money(snap.lowPi));
+        lines.push("Planning principal and interest at " + rateLabel(snap.highRate) + ": " + money(snap.highPi));
         lines.push("The planning range is math around the entered rate. It is not a quoted rate.");
       }
       if (userNotes) lines.push("Visitor notes: " + userNotes);
