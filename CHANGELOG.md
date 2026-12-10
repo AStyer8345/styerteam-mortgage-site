@@ -1,3 +1,10 @@
+## 2026-12-10 — Week 1 DSCR hub refresh and spoke consolidation
+
+- `/dscr-loans-texas.html` is the Texas DSCR hub: new title, direct answer, entity block, December 10 requirement table, rent-to-payment example, document checklist, and a six-question FAQ with matching FAQPage JSON-LD. No interest rate is quoted. Dripping Springs and Fredericksburg short-term-rental checks stay.
+- `/blog/2026-03-31-dscr-loans-austin-tx-2026.html` is retired. `scripts/retired-pages.json` 301s the `.html` and extensionless URLs to `https://styerteam.com/dscr-loan-austin-tx.html`. The post is out of the sitemap, blog manifest, and blog index. `/dscr-loan-austin-tx.html` keeps Adam's StoryBrand copy, including 5–8 unit multifamily notes, with December 10 guideline numbers and a two-sentence note on non-homestead taxes and local short-term rental permits.
+- `/blog/2026-06-05-dscr-cash-out-refinance-texas-brrrr.html` is angled to the BRRRR strategy. Cash-out up to 75% LTV. The cash-out query stays on `/dscr-cash-out-refinance-texas.html`.
+- `/blog/2026-06-16-dscr-loan-requirements-texas.html` uses the same December 10 ranges: 660–680 credit floor (620+ at lower LTV), 20–25% down (75–80% purchase LTV), cash-out up to 75% LTV, flexible ratios below 1.00 including no-ratio, and 0–5 year prepayment options. Reserves, other property types, and loan amounts stay general.
+
 ## 2026-12-10 — Bank statement and DSCR calculator compliance fixes
 
 - The bank statement calculator keeps the income estimate available with a blank rate and calculates loans and payments only from the visitor’s rate. It validates input limits and precision and keeps focused controls visible.
