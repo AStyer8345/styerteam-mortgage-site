@@ -144,3 +144,30 @@ test('both retired mortgage hosts preserve specialty paths and query strings', a
     }
   }
 });
+
+test('Austin DSCR and retired article links lead directly to the Texas DSCR page', async () => {
+  const { matchRequest } = await import('../scripts/vercel-config.mjs');
+  const config = {
+    ...JSON.parse(fs.readFileSync('vercel.json', 'utf8')),
+    blocked: JSON.parse(fs.readFileSync('api/lib/blocked-paths.json', 'utf8')),
+  };
+  const canonical = '/dscr-loans-texas.html';
+  for (const host of ['styerteam.com', 'styermortgage.com']) {
+    for (const path of [
+      '/dscr-loan-austin-tx',
+      '/dscr-loan-austin-tx.html',
+      '/blog/2026-03-31-dscr-loans-austin-tx-2026.html',
+    ]) {
+      const redirect = matchRequest(config, { host, path: path + '?utm_source=referral' });
+      assert.equal(redirect.status, 301);
+      assert.equal(redirect.destination, 'https://styerteam.com' + canonical + '?utm_source=referral');
+    }
+  }
+  assert.equal(matchRequest(config, { host: 'styerteam.com', path: canonical }), null);
+  const products = fs.readFileSync('products.html', 'utf8');
+  assert.match(products, /<a href="\/dscr-loans-texas\.html">DSCR Investor Loans<\/a>/);
+  assert.doesNotMatch(products, /href="\/dscr-loan-austin-tx\.html"/);
+  const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+  assert.match(sitemap, /<loc>https:\/\/styerteam\.com\/dscr-loans-texas\.html<\/loc>/);
+  assert.doesNotMatch(sitemap, /\/dscr-loan-austin-tx\.html/);
+});
