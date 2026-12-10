@@ -68,6 +68,9 @@ body.simple .self-employed-layout .se-band h3 {
   border-block: 1px solid var(--se-line);
 }
 .se-hero-grid { display: grid; gap: clamp(1.25rem, 3vw, 2rem); align-items: start; }
+.se-hero-stack { display: grid; gap: 1rem; }
+.self-employed-layout > .se-review-band { padding-block: var(--se-space); }
+.se-review-shell { max-width: 46rem; }
 .se-hero-copy { min-width: 0; }
 body.simple .self-employed-layout .se-hero h1 {
   max-width: none;
