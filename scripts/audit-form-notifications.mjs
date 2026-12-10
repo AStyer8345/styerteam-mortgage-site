@@ -57,6 +57,7 @@ for (const absolute of htmlFiles) {
     customForms += 1;
     const calculatorLeads = {
       'asset-depletion-calculator.html': { names: ['adc-email-form', 'asset-depletion-calculator'], leadType: 'asset_depletion_calculator' },
+      'bank-statement-calculator.html': { names: ['bsc-lead-form', 'bank-statement-calculator'], leadType: 'bank_statement_calculator' },
       'dscr-calculator.html': { names: ['dscr-lead-form', 'dscr-calculator'], leadType: 'dscr_calculator' },
     };
     const calculatorLead = calculatorLeads[file];

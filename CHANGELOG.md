@@ -1,3 +1,12 @@
+## 2026-12-10 — Bank statement loan calculator (review only, not live)
+
+- New page `/bank-statement-calculator.html`. It estimates qualifying income as eligible deposits × (1 − expense ratio) × ownership, then a planning maximum loan and a rough principal-and-interest payment from a rate the visitor types.
+- Business accounts start at a 50% expense ratio and 100% ownership. Personal accounts use a 0% expense factor. The 12/24-month toggle records the statement history and does not divide an average that is already monthly.
+- Light LoanOS form: `form-name="bank-statement-calculator"`, lead source "Bank Statement Calculator". The scenario is written into `situation`. No phone field.
+- Linked from the bank statement guide at `#income-calculation`, the calculator hub, the resources library, the sitemap, and the Calculators menu.
+- Educational planning estimate only. Not a rate quote, approval, or commitment to lend.
+- Planning rates keep three decimal places in the labels and the lead handoff, so 7.125% is not shown as 7.1%.
+
 ## 2026-11-17 (batch 4, live `dpl_Gpb11NyBWJ8SAGjxAZMa2MyVqd45`; previous live `dpl_AXkSJvNTLMSarVcb4i4fv9PXksZu`) — Flow: menu button, Calendly, shared form heading, shorter phone homepage
 
 - Menu on 217 pages: "Contact" → "See My Options" (opens the slide-over form) as the gold button; Apply Now is now a plain text link.

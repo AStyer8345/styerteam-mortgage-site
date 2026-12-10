@@ -42,6 +42,7 @@
 - [First-time buyer guide](https://styerteam.com/resources/first-time-buyer-guide)
 - [Austin down payment assistance](https://styerteam.com/resources/detailed-guides/austin-down-payment-assistance.html)
 - [Mortgage calculators](https://styerteam.com/calculators.html)
+- [Bank statement loan calculator](https://styerteam.com/bank-statement-calculator.html)
 - [Mortgage glossary](https://styerteam.com/mortgage-glossary.html)
 - [Mortgage scenarios](https://styerteam.com/scenarios.html)
 - [Blog](https://styerteam.com/blog.html)

@@ -124,9 +124,10 @@ test('asset depletion: coverage target marker sits where the fill maps 100% (50%
   assert.match(assetPage, /left:50%/);
 });
 
-test('calculators hub schema lists all 8 calculators including DSCR + asset depletion', () => {
+test('calculators hub schema lists DSCR, asset depletion, and the bank statement calculator', () => {
   assert.match(hub, /dscr-calculator\.html/);
   assert.match(hub, /asset-depletion-calculator\.html/);
+  assert.match(hub, /bank-statement-calculator\.html/);
 });
 
 test('wrap calculator has no dead inputs', () => {
@@ -139,6 +140,7 @@ test('currency inputs use comma formatting with comma-tolerant parsers', () => {
   const pages = {
     'dscr-calculator.html': ['dscr-price', 'dscr-rent'],
     'asset-depletion-calculator.html': ['adc-checking', 'adc-target'],
+    'bank-statement-calculator.html': ['bsc-deposits', 'bsc-debts'],
     'rate-buydown-calculator.html': ['bd-loan-input', 'bd-seller-credit'],
     'refinance-calculator.html': ['loan-amount', 'lenders-title'],
   };

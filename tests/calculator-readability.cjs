@@ -4,7 +4,7 @@ const base=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
 if(!/^http:\/\/127\.0\.0\.1:4173$|^https:\/\/[\w-]+--shiny-paprenjak-c7e741\.netlify\.app$/.test(base))throw Error('Controlled preview required');
 const out=process.env.REVIEW_OUTPUT||'/tmp/calculator-readability';fs.mkdirSync(out,{recursive:true});
 const axe=fs.readFileSync(process.env.AXE_SOURCE||'/tmp/styer-experience-a11y/node_modules/axe-core/axe.min.js','utf8');
-const routes=['calculators.html','calculator-payment.html','calculator-affordability.html','calculator-refinance-breakeven.html','refinance-calculator.html','dscr-calculator.html','asset-depletion-calculator.html','rate-buydown-calculator.html','wrap-mortgage-calculator.html'];
+const routes=['calculators.html','calculator-payment.html','calculator-affordability.html','calculator-refinance-breakeven.html','refinance-calculator.html','dscr-calculator.html','asset-depletion-calculator.html','bank-statement-calculator.html','rate-buydown-calculator.html','wrap-mortgage-calculator.html'];
 (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});const page=await browser.newPage();const findings=[];try{
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:960});
