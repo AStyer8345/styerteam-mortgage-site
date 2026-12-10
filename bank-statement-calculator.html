@@ -417,6 +417,7 @@
       "logo": { "@type": "ImageObject", "url": "https://styerteam.com/assets/brand/gorascal/gorascal-wordmark.png" },
       "description": "Loans are arranged through third party lenders.",
       "sameAs": [
+        "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2072896",
         "https://www.google.com/maps?cid=13732336838581182360",
         "https://www.facebook.com/StyerTeam/",
         "https://www.instagram.com/styerteam/",
@@ -463,6 +464,7 @@
       "@id": "https://styerteam.com/bank-statement-calculator.html#webpage",
       "url": "https://styerteam.com/bank-statement-calculator.html",
       "name": "Bank statement loan calculator",
+      "dateModified": "2026-12-10",
       "isPartOf": { "@id": "https://styerteam.com/#website" },
       "publisher": { "@id": "https://styerteam.com/#organization" }
     }
@@ -606,7 +608,7 @@
 <button aria-pressed="true" class="is-active" id="bsc-account-business" type="button">Business</button>
 <button aria-pressed="false" id="bsc-account-personal" type="button">Personal</button>
 </div>
-<p class="bsc-helper" id="bsc-account-help">Business accounts apply an expense ratio and your ownership share. Personal accounts in this model count eligible deposits at 100%.</p>
+<p class="bsc-helper" id="bsc-account-help">Business accounts use an expense ratio and your ownership share. For personal accounts, the calculator assumes a 0% expense factor. A lender may use a different factor based on the program and how the income is documented.</p>
 </div>
 <div class="bsc-field">
 <label class="bsc-label" for="bsc-expense">Expense ratio</label>
@@ -614,7 +616,7 @@
 <input aria-describedby="bsc-expense-help bsc-expense-err" class="bsc-input has-suffix" id="bsc-expense" inputmode="decimal" max="100" min="0" step="0.1" type="number" value="50"/>
 <span class="bsc-input-suffix">%</span>
 </div>
-<p class="bsc-helper" id="bsc-expense-help">Share of deposits treated as expenses. 50% is a common starting point for a business account.</p>
+<p class="bsc-helper" id="bsc-expense-help">Share of deposits treated as expenses. 50% is the calculator’s starting assumption for business accounts. You can change it.</p>
 <div aria-live="polite" class="bsc-error" id="bsc-expense-err"></div>
 </div>
 <div class="bsc-field">
@@ -776,14 +778,17 @@
 <section class="bsc-edu">
 <div class="container">
 <h2>What this estimate does and does not do</h2>
-<p>Qualifying income in this model is average monthly eligible deposits × (1 − expense ratio) × ownership percentage. A business account starts at a 50% expense ratio, which you can change. A personal account starts at a 0% expense factor, so eligible deposits count at 100%. Ownership applies to a business account and defaults to 100%.</p>
+<p>Qualifying income in this model is average monthly eligible deposits × (1 − expense ratio) × ownership percentage. A business account starts at a 50% expense ratio, which you can change. For a personal account, the calculator assumes a 0% expense factor. The lender decides which deposits count and whether to apply an expense factor based on the program and how the income is documented. Ownership applies to a business account and defaults to 100%.</p>
 <h3>Maximum loan</h3>
 <p>The maximum loan starts from qualifying income times the target debt ratio, then subtracts the monthly debts you entered and the monthly taxes and insurance you entered. What remains is treated as principal and interest. That amount is converted to a loan using the term and the planning rate you typed. If debts and housing costs use the whole allowance, the estimated maximum is $0.</p>
 <h3>What a lender still checks</h3>
-<p>A program may require 12 or 24 months of consecutive statements, proof of ownership, and an explanation of large credits. Transfers between accounts should be counted once. The expense treatment depends on the program and the business. This page does not know those rules.</p>
+<p>A program may require 12 or 24 months of consecutive statements, proof of ownership, and an explanation of large credits. Transfers between accounts should be counted once. The lender may also ask for business records to verify income that reaches a personal account.</p>
 <p>When a file is ready for a full application, use the <a href="https://gorascal.my1003app.com/513013/register" rel="noopener" target="_blank">loan application<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>. For the written guide, see <a href="/bank-statement-loans.html#income-calculation">how bank statement loans treat deposits</a>.</p>
 <ul class="bsc-links">
+<li><a href="/blog/2026-06-30-bank-statement-loans-texas.html">How lenders review bank statements</a></li>
 <li><a href="/self-employed-mortgage-austin.html">Self-employed mortgage guide</a></li>
+<li><a href="/1099-only-mortgage-texas.html">1099 mortgages</a></li>
+<li><a href="/p-and-l-mortgage-texas.html">Profit-and-loss mortgages</a></li>
 <li><a href="/calculators.html">All calculators</a></li>
 <li><a href="tel:+15129566010">(512) 956-6010</a></li>
 </ul>
@@ -1112,12 +1117,12 @@
       if (personal) {
         expenseEl.value = "0";
         ownershipEl.value = "100";
-        expenseHelp.textContent = "Personal accounts use a 0% expense factor here, so eligible deposits count at 100%.";
+        expenseHelp.textContent = "The calculator assumes 0% expenses for personal accounts. Your lender may apply a different factor.";
         ownershipHelp.textContent = "Ownership is not applied to a personal account in this model.";
       } else {
         expenseEl.value = savedExpense;
         ownershipEl.value = savedOwnership;
-        expenseHelp.textContent = "Share of deposits treated as expenses. 50% is a common starting point for a business account.";
+        expenseHelp.textContent = "Share of deposits treated as expenses. 50% is the calculator’s starting assumption for business accounts. You can change it.";
         ownershipHelp.textContent = "Your ownership share. Use 100% when you own the whole business.";
       }
       compute();
