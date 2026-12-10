@@ -6,9 +6,9 @@
   'use strict';
   var CONFIGS = [
     { main: '#bsc-main', inputs: '.bsc-grid > .bsc-card', result: '.bsc-score-card',
-      label: 'Qualifying monthly income', value: '#bsc-income' },
+      label: 'Qualifying monthly income', value: '#bsc-income', keepFocusVisible: true },
     { main: '#dscr-calc-main', inputs: '.dscr-grid > .dscr-card', result: '.dscr-score-card',
-      label: 'Estimated DSCR', value: '#dscr-score', suffix: 'x' },
+      label: 'Estimated DSCR', value: '#dscr-score', suffix: 'x', keepFocusVisible: true },
     { main: '#adc-main', inputs: '.adc-grid > div:first-child', result: '.adc-hero',
       label: 'Illustrative monthly asset income', value: '#adc-hero-amount', detail: '#adc-hero-period' },
     { main: '#calc-main', inputs: '.bd-inputs-panel', result: '.bd-summary-cards',
@@ -36,6 +36,25 @@
       more.textContent = 'View result & assumptions →';
       summary.append(label, amount, more);
       main.appendChild(summary);
+      if (cfg.keepFocusVisible) {
+        main.addEventListener('focusin', function (event) {
+          var target = event.target;
+          if (target === summary || !target.matches(':focus-visible')) return;
+          requestAnimationFrame(function () {
+            if (document.activeElement !== target) return;
+            var headerRect = document.querySelector('body > header')?.getBoundingClientRect();
+            var top = Math.max(0, headerRect?.bottom || 0) + 8;
+            var bottom = window.innerHeight;
+            [summary, document.querySelector('.advisory-contact-bar')].forEach(function (bar) {
+              var rect = bar?.getBoundingClientRect();
+              if (rect?.height) bottom = Math.min(bottom, rect.top);
+            });
+            var bounds = target.getBoundingClientRect();
+            var offset = bounds.top < top ? bounds.top - top : Math.max(0, bounds.bottom - bottom + 8);
+            if (offset) window.scrollBy({ top: offset, behavior: 'instant' });
+          });
+        });
+      }
       function refresh() {
         var text = value.textContent.trim();
         var hasNumber = /\d/.test(text);

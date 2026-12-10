@@ -953,7 +953,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="dscr-inner">
 <h2 class="dscr-section-title" id="dscr-calc-heading">DSCR Calculator</h2>
 <p class="dscr-section-sub">Defaults are placeholders. Adjust the numbers to match the property.</p>
-<div class="dscr-grid">
+<div class="dscr-grid" data-calculator-validation>
 <!-- Inputs -->
 <div class="dscr-card">
 <h3 class="dscr-card-title">Property &amp; Loan Inputs</h3>
@@ -983,7 +983,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="dscr-field">
 <label class="dscr-label" for="dscr-rate">Interest rate</label>
 <div class="dscr-input-wrap">
-<input aria-describedby="dscr-rate-help dscr-rate-err" autocomplete="off" class="dscr-input has-suffix" id="dscr-rate" inputmode="decimal" max="20" min="0" placeholder="Rate from your lender's quote" step="0.125" type="number"/>
+<input aria-describedby="dscr-rate-help dscr-rate-err" autocomplete="off" class="dscr-input has-suffix" id="dscr-rate" inputmode="decimal" max="20" min="0" placeholder="Quoted rate" step="0.001" type="number"/>
 <span class="dscr-input-suffix">%</span>
 </div>
 <p class="dscr-helper" id="dscr-rate-help">Use the interest rate from your lender's written quote. This calculator does not supply or predict a rate.</p>
@@ -1342,11 +1342,11 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
     });
     function $currency(n) { return fmtCurrency.format(Math.round(n)); }
 
-    // Monthly P&I with safe handling of 0% rate
     function rateFieldBlank() {
-      return !rateEl || String(rateEl.value || "").trim() === "";
+      return rateEl.value === "" && !rateEl.validity?.badInput;
     }
 
+    // Monthly P&I with safe handling of 0% rate
     function monthlyPI(loan, annualRatePct, years) {
       var n = years * 12;
       if (loan <= 0 || n <= 0) return 0;
@@ -1426,6 +1426,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       });
       if (!ok) return false;
       if (inputs.price === 0) { setError('dscr-price', 'Enter a purchase price greater than zero.'); ok = false; }
+      if (inputs.rateTooPrecise) { setError("dscr-rate", "Use up to 3 decimal places."); ok = false; }
       if (!rateBlank && inputs.rate > 20) { setError('dscr-rate', 'Enter a rate from 0 to 20%.'); ok = false; }
       if (![15,30].includes(inputs.years)) ok = false;
       if (inputs.price < 0) { setError("dscr-price", "Purchase price cannot be negative."); ok = false; }
@@ -1507,7 +1508,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       var inputs = {
         price: price, downRaw: downRaw, downAmount: downAmount, rate: rate,
         years: years, tax: annualTax, ins: annualIns, hoa: hoa, rent: rent, loan: loan,
-        rateBlank: rateBlank
+        rateBlank: rateBlank, rateTooPrecise: (rateEl.value.split(".")[1] || "").length > 3
       };
       var valid = validate(inputs);
 
@@ -1516,12 +1517,12 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 
       if (rateBlank && valid) {
         setAwaitingRateState();
-        return;
+        return false;
       }
 
       if (!valid) {
         setInvalidState();
-        return;
+        return false;
       }
 
       var pi = monthlyPI(loan, rate, years);
@@ -1529,6 +1530,10 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       var insM = annualIns / 12;
       var pitia = pi + taxM + insM + hoa;
       var dscr = pitia > 0 ? rent / pitia : 0;
+      if (!Number.isFinite(pitia) || !Number.isFinite(dscr)) {
+        setInvalidState();
+        return false;
+      }
       var cashflow = rent - pitia;
 
       // Score
@@ -1562,6 +1567,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       insOut.textContent = $currency(insM);
       hoaOut.textContent = $currency(hoa);
       pitiaOut.textContent = $currency(pitia);
+      return pitia > 0;
     }
 
     // ----- Wire up events ----------------------------------------
@@ -1637,36 +1643,24 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
     }
 
     function handoffSituation(userNotes) {
+      var summary = window.StyerAnalysis.summary({ kind: 'dscr', at: Date.now(), inputs: calculatorInputs() }, 'handoff');
       var lines = [
         'DSCR calculator illustration. Not a quote, loan offer, approval, or commitment to lend.',
-        'Source page: /dscr-calculator.html'
+        'Source page: /dscr-calculator.html',
+        summary
       ];
-      try {
-        if (window.StyerAnalysis) {
-          lines.push(window.StyerAnalysis.summary({ kind: 'dscr', at: Date.now(), inputs: calculatorInputs() }, 'handoff'));
-        } else {
-          lines.push('Calculator snapshot was not available.');
-        }
-      } catch (err) {
-        lines.push('Calculator snapshot was not available.');
-      }
       if (userNotes) lines.push('Visitor notes: ' + userNotes);
       return lines.join('\n').slice(0, 4000);
     }
 
-    function syncSituation(userNotes) {
-      var field = leadForm && leadForm.querySelector('[name="situation"]');
-      if (field) field.value = handoffSituation(userNotes);
-    }
-
-    function leadPayload(inquiryId, name, email, userNotes) {
+    function leadPayload(inquiryId, name, email, userNotes, situation) {
       var payload = {
         inquiry_id: inquiryId,
         'form-name': 'dscr-calculator',
         name: name,
         email: email,
         notes: userNotes,
-        situation: handoffSituation(userNotes),
+        situation: situation,
         lead_source: 'DSCR Calculator',
         tag: 'dscr-calculator',
         intent: 'dscr_calculator',
@@ -1692,8 +1686,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       }).catch(function () { return false; });
     }
 
-    function showLeadError() {
-      leadStatus.textContent = LEAD_ERROR;
+    function showLeadError(message) {
+      leadStatus.textContent = message || LEAD_ERROR;
       leadStatus.classList.add('err');
       leadStatus.setAttribute('role', 'alert');
     }
@@ -1720,13 +1714,32 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           return;
         }
 
+        if (!compute()) {
+          var missingRate = rateFieldBlank();
+          showLeadError(missingRate
+            ? "Enter the interest rate from your lender's written quote before sending this calculation."
+            : 'Check the calculator inputs and make sure there is a monthly payment before sending.');
+          var invalidField = missingRate ? rateEl : root.querySelector('.dscr-grid [aria-invalid="true"]');
+          invalidField?.focus();
+          return;
+        }
+
+        var situation;
+        try {
+          situation = handoffSituation(userNotes);
+        } catch (error) {
+          showLeadError('The calculation could not be prepared. Check the inputs and try again.');
+          return;
+        }
+
         var inquiryId = window.StyerInquiryId
           ? window.StyerInquiryId(leadForm)
           : (fieldValue('inquiry_id') || (window.crypto && crypto.randomUUID ? crypto.randomUUID() : ''));
         var inquiryField = leadForm.querySelector('[name="inquiry_id"]');
         if (inquiryField && inquiryId) inquiryField.value = inquiryId;
-        syncSituation(userNotes);
-        var payload = leadPayload(inquiryId, name, email, userNotes);
+        var situationField = leadForm.querySelector('[name="situation"]');
+        if (situationField) situationField.value = situation;
+        var payload = leadPayload(inquiryId, name, email, userNotes, situation);
         var encoded = new URLSearchParams();
         Object.keys(payload).forEach(function (key) {
           encoded.set(key, payload[key] == null ? '' : String(payload[key]));
@@ -1764,7 +1777,6 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
             var field = leadForm.querySelector('[name="' + key + '"]');
             if (field) field.value = preserved[key];
           });
-          syncSituation('');
           if (window.StyerTrackGenerateLead) {
             try {
               window.StyerTrackGenerateLead({

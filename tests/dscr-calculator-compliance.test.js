@@ -121,17 +121,20 @@ function loadCalculator(search = '') {
 
 test('the worked example does not assume a 6.25% rate', () => {
   assert.doesNotMatch(blog, /6\.25/);
-  assert.match(blog, /Numbers below are illustrative\. They assume a 740 credit score, 25% down, a 30-year fixed term, and a San Antonio single-family rental\. Your interest rate and payment come from your lender's written quote, not from this example\./);
+  assert.match(blog, /Consider a hypothetical single-family rental in San Antonio\./);
+  assert.match(blog, /Use your lender’s written quote for the actual interest rate and payment\./);
+  assert.match(blog, /Illustrative total PITIA:<\/strong> \$2,150 per month/);
+  assert.doesNotMatch(blog, /qualifies cleanly|still approvable|most lenders will still fund/);
   assert.match(blog, /Principal and interest: about \$1,500 per month \(illustrative only; your lender's written quote sets the actual figure\)\./);
 });
 
 test('the DSCR rate field has no prefilled or scripted default', () => {
   const input = page.match(/<input[^>]*id="dscr-rate"[^>]*>/)[0];
   assert.equal(input.includes('value='), false);
-  assert.match(input, /placeholder="Rate from your lender's quote"/);
+  assert.match(input, /placeholder="Quoted rate"/);
   assert.match(page, /id="dscr-rate-help">Use the interest rate from your lender's written quote\. This calculator does not supply or predict a rate\./);
   const script = calculatorScript();
-  assert.doesNotMatch(script, /localStorage|sessionStorage|rateEl\.value\s*=|value\s*=\s*['"]7\.5['"]|\|\|\s*7\.5|get\(['"]rate['"]\)/);
+  assert.doesNotMatch(script, /localStorage|sessionStorage|rateEl\.value\s*=(?!=)|value\s*=\s*['"]7\.5['"]|\|\|\s*7\.5|get\(['"]rate['"]\)/);
   assert.doesNotMatch(journey, /params\.get\(['"]rate['"]\)|localStorage/);
   assert.deepEqual([...journey.matchAll(/params\.get\('([^']+)'\)/g)].map((match) => match[1]), ['restore']);
 });
@@ -174,6 +177,7 @@ test('the sticky bar repeats the empty-rate prompt and a typed rate still calcul
   const inputs = element('DIV');
   const result = element('DIV');
   const main = {
+    addEventListener() {},
     querySelector(selector) {
       if (selector === '.dscr-grid > .dscr-card') return inputs;
       if (selector === '.dscr-score-card') return result;

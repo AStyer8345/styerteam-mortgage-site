@@ -179,6 +179,7 @@
       outline-offset: 2px;
       border-color: var(--bsc-gold);
     }
+    .bsc-calculator-module .bsc-input[aria-invalid="true"] { border-color: var(--bsc-red); }
     .bsc-calculator-module .bsc-input[readonly] { background: #F4F4F1; color: #1c2836; }
     .bsc-calculator-module .bsc-input-prefix,
     .bsc-calculator-module .bsc-input-suffix {
@@ -300,7 +301,8 @@
       font: 700 0.95rem/1.2 inherit;
       cursor: pointer;
     }
-    .bsc-calculator-module .bsc-text-btn:hover { background: #f4f7fb; }
+    .bsc-calculator-module .bsc-text-btn:disabled { cursor: default; opacity: 0.65; }
+    .bsc-calculator-module .bsc-text-btn:not(:disabled):hover { background: #f4f7fb; }
     .bsc-calculator-module .bsc-text-btn:focus-visible { outline: 3px solid #8a5a12; outline-offset: 2px; }
     .bsc-calculator-module .bsc-disclaimer {
       margin-top: 1.5rem;
@@ -586,8 +588,8 @@
 <section aria-labelledby="bsc-calc-heading" class="bsc-calculator-module" id="bsc-calculator">
 <div class="bsc-inner">
 <h2 class="bsc-section-title" id="bsc-calc-heading">Bank statement calculator</h2>
-<p class="bsc-section-sub">The figures below are examples. Replace them with the deposits you would ask a lender to review. The interest rate is a number you enter for the payment math. It is not a quoted or advertised rate.</p>
-<div class="bsc-grid">
+<p class="bsc-section-sub">Replace the example deposits and expenses with the figures you want a lender to review. To estimate a loan amount or payment, use the interest rate from your lender’s written quote.</p>
+<div class="bsc-grid" data-calculator-validation>
 <div class="bsc-card">
 <h3 class="bsc-card-title">Deposit inputs</h3>
 <div class="bsc-field">
@@ -596,7 +598,7 @@
 <button aria-pressed="true" class="is-active" id="bsc-period-12" type="button">12 months</button>
 <button aria-pressed="false" id="bsc-period-24" type="button">24 months</button>
 </div>
-<p class="bsc-helper" id="bsc-period-help">Programs often review 12 or 24 months. This toggle records which history you mean. Income uses the monthly average you enter.</p>
+<p class="bsc-helper" id="bsc-period-help">Choose the period you used to calculate your monthly average. If you switch periods, enter the average for the new period.</p>
 </div>
 <div class="bsc-field">
 <span class="bsc-label" id="bsc-account-label">Account type</span>
@@ -618,7 +620,7 @@
 <div class="bsc-field">
 <label class="bsc-label" for="bsc-ownership">Business ownership</label>
 <div class="bsc-input-wrap">
-<input aria-describedby="bsc-ownership-help bsc-ownership-err" class="bsc-input has-suffix" id="bsc-ownership" inputmode="decimal" max="100" min="1" step="1" type="number" value="100"/>
+<input aria-describedby="bsc-ownership-help bsc-ownership-err" class="bsc-input has-suffix" id="bsc-ownership" inputmode="decimal" max="100" min="1" step="0.1" type="number" value="100"/>
 <span class="bsc-input-suffix">%</span>
 </div>
 <p class="bsc-helper" id="bsc-ownership-help">Your ownership share. Use 100% when you own the whole business.</p>
@@ -637,10 +639,10 @@
 <div class="bsc-field">
 <label class="bsc-label" for="bsc-rate">Planning interest rate</label>
 <div class="bsc-input-wrap">
-<input aria-describedby="bsc-rate-help bsc-rate-err" class="bsc-input has-suffix" id="bsc-rate" inputmode="decimal" max="20" min="0" step="0.125" type="number" value="7.5"/>
+<input aria-describedby="bsc-rate-help bsc-rate-err" class="bsc-input has-suffix" id="bsc-rate" autocomplete="off" inputmode="decimal" max="20" min="0" step="0.001" type="number"/>
 <span class="bsc-input-suffix">%</span>
 </div>
-<p class="bsc-helper" id="bsc-rate-help">You enter this rate. It is a planning assumption so the payment math has a number. Change it. It is not a quoted rate and it is not an advertised rate.</p>
+<p class="bsc-helper" id="bsc-rate-help">Use the interest rate from your lender’s written quote. Leave this blank to estimate income only.</p>
 <div aria-live="polite" class="bsc-error" id="bsc-rate-err"></div>
 </div>
 <div class="bsc-field">
@@ -684,8 +686,8 @@
 <span class="bsc-input-prefix">$</span>
 <input aria-describedby="bsc-loan-help bsc-loan-err" autocomplete="off" class="bsc-input has-prefix" id="bsc-loan" inputmode="decimal" type="text" value=""/>
 </div>
-<p class="bsc-helper" id="bsc-loan-help">Leave this blank to estimate principal and interest on the maximum loan above. Or enter a loan amount of your own.</p>
-<button class="bsc-text-btn" id="bsc-use-max" type="button">Use the estimated maximum</button>
+<p class="bsc-helper" id="bsc-loan-help">Leave this blank to calculate principal and interest using the estimated maximum loan, or enter your own loan amount.</p>
+<button class="bsc-text-btn" id="bsc-use-max" type="button" disabled>Use the estimated maximum</button>
 <div aria-live="polite" class="bsc-error" id="bsc-loan-err"></div>
 </div>
 </div>
@@ -712,10 +714,8 @@
 <ul class="bsc-lines">
 <li><span id="bsc-payment-basis">Payment loan amount</span><span class="val" id="bsc-payment-loan">—</span></li>
 <li><span id="bsc-pi-label">Principal and interest at your planning rate</span><span class="val" id="bsc-pi">—</span></li>
-<li><span id="bsc-pi-low-label">Planning range, lower rate</span><span class="val" id="bsc-pi-low">—</span></li>
-<li><span id="bsc-pi-high-label">Planning range, higher rate</span><span class="val" id="bsc-pi-high">—</span></li>
 </ul>
-<p class="bsc-range" id="bsc-range-note">The range is 0.50 percentage points around the rate you entered. It is planning math only, not a set of quoted rates.</p>
+<p class="bsc-range" id="bsc-range-note">Educational estimate based on your inputs. Principal and interest exclude taxes, insurance, and HOA dues.</p>
 </div>
 </div>
 </div>
@@ -724,7 +724,7 @@
 </div>
 <div class="bsc-lead" id="bsc-lead">
 <h3>Send these numbers</h3>
-<p class="bsc-lead-intro">I will receive the figures on this page with your note. No obligation.</p>
+<p class="bsc-lead-intro">Send your available estimates and a note to Adam for review. No obligation.</p>
 <form action="/bank-statement-calculator.html" id="bsc-lead-form" method="POST" name="bank-statement-calculator" novalidate="">
 <input name="form-name" type="hidden" value="bank-statement-calculator"/>
 <input name="inquiry_id" type="hidden" value=""/>
@@ -867,15 +867,16 @@
   (function () {
     "use strict";
 
-    var APPLICATION_URL = "https://gorascal.my1003app.com/513013/register";
     var LEAD_INTAKE_URL = "/.netlify/functions/lead-intake";
     var LEAD_ERROR = "Something went wrong. Please try again or call Adam at (512) 956-6010.";
-    var RATE_BAND = 0.5;
+    var MAX_MONTHLY_DOLLARS = 10000000;
+    var MAX_LOAN_DOLLARS = MAX_MONTHLY_DOLLARS * 360;
+    var RATE_PROMPT = "Enter the rate from your lender’s written quote to see the loan and payment estimates.";
 
     function num(el) {
       if (!el) return NaN;
       var raw = String(el.value).replace(/[$,]/g, "").trim();
-      if (!raw || !/^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(raw)) return NaN;
+      if (!/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(raw)) return NaN;
       var v = Number(raw);
       return Number.isFinite(v) ? v : NaN;
     }
@@ -904,39 +905,24 @@
       return payment * -Math.expm1(-n * Math.log1p(r)) / r;
     }
 
-    function scenarioFromInputs(inputs) {
+    function scenarioFromInputs(inputs, valid) {
       var expense = inputs.account === "personal" ? 0 : inputs.expense;
       var ownership = inputs.account === "personal" ? 100 : inputs.ownership;
-      var income = inputs.deposits * (1 - expense / 100) * (ownership / 100);
-      var allowance = income * (inputs.dti / 100);
-      var afterDebts = allowance - inputs.debts;
-      var piBudget = afterDebts - inputs.housing;
-      var maxLoan = piBudget > 0 ? loanFromPayment(piBudget, inputs.rate, inputs.years) : 0;
-      var paymentLoan = inputs.loanAmount == null ? maxLoan : inputs.loanAmount;
-      var lowRate = Math.max(0, Math.round((inputs.rate - RATE_BAND) * 1000) / 1000);
-      var highRate = Math.min(20, Math.round((inputs.rate + RATE_BAND) * 1000) / 1000);
+      var income = valid.income ? inputs.deposits * (1 - expense / 100) * (ownership / 100) : null;
+      var allowance = valid.budget && income !== null ? income * (inputs.dti / 100) : null;
+      var piBudget = allowance === null ? null : Math.max(0, allowance - inputs.debts - inputs.housing);
+      var maxLoan = valid.terms && piBudget !== null ? loanFromPayment(piBudget, inputs.rate, inputs.years) : null;
+      var paymentLoan = valid.terms && valid.loan ? (inputs.loanAmount ?? maxLoan) : null;
       return {
-        account: inputs.account,
-        months: inputs.months,
-        deposits: inputs.deposits,
+        ...inputs,
         expense: expense,
         ownership: ownership,
         income: income,
         allowance: allowance,
-        debts: inputs.debts,
-        housing: inputs.housing,
-        dti: inputs.dti,
-        rate: inputs.rate,
-        years: inputs.years,
-        piBudget: piBudget > 0 ? piBudget : 0,
+        piBudget: piBudget,
         maxLoan: maxLoan,
-        loanAmount: inputs.loanAmount,
         paymentLoan: paymentLoan,
-        pi: monthlyPI(paymentLoan, inputs.rate, inputs.years),
-        lowRate: lowRate,
-        highRate: highRate,
-        lowPi: monthlyPI(paymentLoan, lowRate, inputs.years),
-        highPi: monthlyPI(paymentLoan, highRate, inputs.years)
+        pi: paymentLoan === null ? null : monthlyPI(paymentLoan, inputs.rate, inputs.years)
       };
     }
 
@@ -988,70 +974,48 @@
 
     function setError(id, msg) {
       var el = $(id + "-err");
-      if (el) el.textContent = msg || "";
+      if (el && el.textContent !== msg) el.textContent = msg;
       var input = $(id);
       if (input) input.setAttribute("aria-invalid", String(!!msg));
     }
 
-    function validate(inputs) {
-      var ok = true;
-      ["bsc-expense", "bsc-ownership", "bsc-deposits", "bsc-rate", "bsc-debts", "bsc-dti", "bsc-housing", "bsc-loan"].forEach(function (id) {
+    function validateMoney(id, value, max, label, optional) {
+      var error = "";
+      if (value === null && optional) {
         setError(id, "");
-      });
-      if (!Number.isFinite(inputs.deposits)) { setError("bsc-deposits", "Enter a complete number. Use 0 if there are no eligible deposits."); ok = false; }
-      if (!Number.isFinite(inputs.rate)) { setError("bsc-rate", "Enter the planning rate as a complete number. Use 0 if you want a zero-rate illustration."); ok = false; }
-      if (!Number.isFinite(inputs.debts)) { setError("bsc-debts", "Enter a complete number. Use 0 if there are no monthly debts."); ok = false; }
-      if (!Number.isFinite(inputs.dti)) { setError("bsc-dti", "Enter a target debt ratio from 0 to 65%."); ok = false; }
-      if (!Number.isFinite(inputs.housing)) { setError("bsc-housing", "Enter a complete number. Use 0 if you want to leave taxes and insurance out."); ok = false; }
-      if (inputs.account === "business") {
-        if (!Number.isFinite(inputs.expense)) { setError("bsc-expense", "Enter an expense ratio from 0 to 100%."); ok = false; }
-        if (!Number.isFinite(inputs.ownership)) { setError("bsc-ownership", "Enter an ownership share from 1 to 100%."); ok = false; }
+        return true;
       }
-      if (inputs.loanAmount !== null && !Number.isFinite(inputs.loanAmount)) {
-        setError("bsc-loan", "Enter a loan amount, or leave the box blank to use the estimated maximum.");
-        ok = false;
-      }
-      if (!ok) return false;
-      if (inputs.deposits < 0) { setError("bsc-deposits", "Deposits cannot be negative."); ok = false; }
-      if (inputs.rate < 0 || inputs.rate > 20) { setError("bsc-rate", "Enter a planning rate from 0 to 20%."); ok = false; }
-      if (inputs.debts < 0) { setError("bsc-debts", "Debts cannot be negative."); ok = false; }
-      if (inputs.housing < 0) { setError("bsc-housing", "Taxes and insurance cannot be negative."); ok = false; }
-      if (inputs.dti < 0 || inputs.dti > 65) { setError("bsc-dti", "Enter a target debt ratio from 0 to 65%."); ok = false; }
-      if (inputs.account === "business") {
-        if (inputs.expense < 0 || inputs.expense > 100) { setError("bsc-expense", "Enter an expense ratio from 0 to 100%."); ok = false; }
-        if (inputs.ownership < 1 || inputs.ownership > 100) { setError("bsc-ownership", "Enter an ownership share from 1 to 100%."); ok = false; }
-      }
-      if (inputs.loanAmount !== null && inputs.loanAmount < 0) { setError("bsc-loan", "Loan amount cannot be negative. Leave it blank to use the estimated maximum."); ok = false; }
-      if (![15, 30].includes(inputs.years)) ok = false;
-      if (inputs.months !== 12 && inputs.months !== 24) ok = false;
-      return ok;
+      if (!Number.isFinite(value)) error = "Enter a complete dollar amount.";
+      else if (value < 0) error = label + " cannot be negative.";
+      else if (value > max) error = label + " must be " + money(max) + " or less.";
+      setError(id, error);
+      return !error;
     }
 
-    function show(id, text) {
-      var el = $(id);
-      if (el) el.textContent = text;
-    }
-
-    function setInvalidState() {
-      latestSnapshot = null;
-      ["bsc-income", "bsc-allowance", "bsc-debts-out", "bsc-housing-out", "bsc-pi-budget", "bsc-max-loan", "bsc-payment-loan", "bsc-pi", "bsc-pi-low", "bsc-pi-high"].forEach(function (id) {
-        show(id, "—");
-      });
-      show("bsc-formula", "Deposits × (1 − expense ratio) × ownership %. Fix the highlighted input to see the estimate.");
-      show("bsc-summary", "Fix the highlighted input. The estimate updates when the numbers are complete.");
-      show("bsc-pi-label", "Principal and interest at your planning rate");
-      show("bsc-pi-low-label", "Planning range, lower rate");
-      show("bsc-pi-high-label", "Planning range, higher rate");
+    function validatePercent(field, value, min, max, label, precision, optional) {
+      var error = "";
+      if (value === null && optional) {
+        setError(field.id, "");
+        return false;
+      }
+      if (!Number.isFinite(value) || value < min || value > max) {
+        error = "Enter " + label + " from " + min + " to " + max + "%.";
+      } else if ((field.value.split(".")[1] || "").length > precision) {
+        error = "Use up to " + precision + (precision === 1 ? " decimal place." : " decimal places.");
+      }
+      setError(field.id, error);
+      return !error;
     }
 
     function readInputs() {
+      var blankRate = rateEl.value === "" && !rateEl.validity?.badInput;
       return {
         account: accountMode,
         months: periodMonths,
         deposits: num(depositsEl),
         expense: num(expenseEl),
         ownership: num(ownershipEl),
-        rate: num(rateEl),
+        rate: blankRate ? null : num(rateEl),
         debts: num(debtsEl),
         dti: num(dtiEl),
         housing: num(housingEl),
@@ -1060,35 +1024,64 @@
       };
     }
 
+    function validate(inputs) {
+      var deposits = validateMoney("bsc-deposits", inputs.deposits, MAX_MONTHLY_DOLLARS, "Deposits");
+      var expense = validatePercent(expenseEl, inputs.expense, 0, 100, "an expense ratio", 1);
+      var ownership = validatePercent(ownershipEl, inputs.ownership, 1, 100, "an ownership share", 1);
+      var rate = validatePercent(rateEl, inputs.rate, 0, 20, "a planning rate", 3, true);
+      var debts = validateMoney("bsc-debts", inputs.debts, MAX_MONTHLY_DOLLARS, "Debts");
+      var dti = validatePercent(dtiEl, inputs.dti, 0, 65, "a target debt ratio", 1);
+      var housing = validateMoney("bsc-housing", inputs.housing, MAX_MONTHLY_DOLLARS, "Taxes and insurance");
+      var loan = validateMoney("bsc-loan", inputs.loanAmount, MAX_LOAN_DOLLARS, "Loan amount", true);
+      return {
+        income: deposits && (inputs.account === "personal" || (expense && ownership)),
+        budget: debts && dti && housing,
+        terms: rate && [15, 30].includes(inputs.years),
+        loan: loan
+      };
+    }
+
+    function show(id, text) {
+      var el = $(id);
+      if (el && el.textContent !== text) el.textContent = text;
+    }
+
     function compute() {
       var inputs = readInputs();
       var valid = validate(inputs);
-      if (!valid) {
-        setInvalidState();
-        return;
-      }
-      var snap = scenarioFromInputs(inputs);
+      var snap = scenarioFromInputs(inputs, valid);
       latestSnapshot = snap;
+      useMaxBtn.disabled = snap.maxLoan === null;
       show("bsc-period-note", snap.months + "-month average");
       show("bsc-income", money(snap.income));
-      show("bsc-formula", money(snap.deposits) + " × (1 − " + pctLabel(snap.expense) + ") × " + pctLabel(snap.ownership) + " = " + money(snap.income));
+      show("bsc-formula", snap.income === null
+        ? "Enter eligible deposits and the applicable expense and ownership percentages to see the income estimate."
+        : money(snap.deposits) + " × (1 − " + pctLabel(snap.expense) + ") × " + pctLabel(snap.ownership) + " = " + money(snap.income));
       show("bsc-allowance", money(snap.allowance));
-      show("bsc-debts-out", money(snap.debts));
-      show("bsc-housing-out", money(snap.housing));
+      show("bsc-debts-out", valid.budget ? money(snap.debts) : "—");
+      show("bsc-housing-out", valid.budget ? money(snap.housing) : "—");
       show("bsc-pi-budget", money(snap.piBudget));
       show("bsc-max-loan", money(snap.maxLoan));
       show("bsc-payment-loan", money(snap.paymentLoan));
       show("bsc-pi", money(snap.pi));
-      show("bsc-pi-low", money(snap.lowPi));
-      show("bsc-pi-high", money(snap.highPi));
-      show("bsc-pi-label", "Principal and interest at " + rateLabel(snap.rate));
-      show("bsc-pi-low-label", "Planning range at " + rateLabel(snap.lowRate));
-      show("bsc-pi-high-label", "Planning range at " + rateLabel(snap.highRate));
-      var basis = snap.loanAmount == null ? "The payment uses the estimated maximum because the loan amount box is blank." : "The payment uses the loan amount you entered.";
-      var room = snap.piBudget > 0
-        ? "About " + money(snap.piBudget) + " a month is left for principal and interest after debts and housing costs."
-        : "Existing debts and housing costs use the full planning allowance, so the estimated maximum loan is $0.";
-      show("bsc-summary", "Estimated qualifying income " + money(snap.income) + ". Estimated maximum loan " + money(snap.maxLoan) + ". " + room + " " + basis + " Rough principal and interest " + money(snap.pi) + " at the " + rateLabel(snap.rate) + " planning rate you entered.");
+      show("bsc-pi-label", snap.pi === null ? "Principal and interest at your planning rate" : "Principal and interest at " + rateLabel(snap.rate));
+
+      var summary = [];
+      if (snap.income !== null) summary.push("Estimated qualifying income " + money(snap.income) + ".");
+      if (snap.rate === null) summary.push(RATE_PROMPT);
+      if (!valid.income || !valid.budget || !valid.loan || (snap.rate !== null && !valid.terms)) {
+        summary.push("Check the highlighted inputs.");
+      }
+      if (snap.maxLoan !== null) {
+        summary.push(snap.piBudget > 0
+          ? "Estimated maximum loan " + money(snap.maxLoan) + ". About " + money(snap.piBudget) + " a month is left for principal and interest."
+          : "No room remains for principal and interest in this scenario. Estimated maximum loan: $0.");
+      }
+      if (snap.pi !== null) {
+        var basis = snap.loanAmount === null ? "the estimated maximum loan" : "the loan amount you entered";
+        summary.push("Rough monthly principal and interest on " + basis + ": " + money(snap.pi) + " at " + rateLabel(snap.rate) + ".");
+      }
+      show("bsc-summary", summary.join(" "));
     }
 
     function setPeriod(months) {
@@ -1122,8 +1115,8 @@
         expenseHelp.textContent = "Personal accounts use a 0% expense factor here, so eligible deposits count at 100%.";
         ownershipHelp.textContent = "Ownership is not applied to a personal account in this model.";
       } else {
-        expenseEl.value = savedExpense || "50";
-        ownershipEl.value = savedOwnership || "100";
+        expenseEl.value = savedExpense;
+        ownershipEl.value = savedOwnership;
         expenseHelp.textContent = "Share of deposits treated as expenses. 50% is a common starting point for a business account.";
         ownershipHelp.textContent = "Your ownership share. Use 100% when you own the whole business.";
       }
@@ -1140,7 +1133,7 @@
     businessBtn.addEventListener("click", function () { setAccount("business"); });
     personalBtn.addEventListener("click", function () { setAccount("personal"); });
     useMaxBtn.addEventListener("click", function () {
-      if (!latestSnapshot) return;
+      if (!latestSnapshot || latestSnapshot.maxLoan === null) return;
       loanEl.value = String(Math.round(latestSnapshot.maxLoan));
       if (window.styerMoney) window.styerMoney.fmtEl(loanEl);
       compute();
@@ -1171,9 +1164,7 @@
         "Source page: /bank-statement-calculator.html"
       ];
       var snap = latestSnapshot;
-      if (!snap) {
-        lines.push("Calculator inputs were incomplete, so a full estimate was not available.");
-      } else {
+      if (snap && snap.income !== null) {
         lines.push("Statement period: " + snap.months + " months");
         lines.push("Account type: " + (snap.account === "personal" ? "Personal" : "Business"));
         lines.push("Average monthly eligible deposits: " + money(snap.deposits));
@@ -1181,17 +1172,24 @@
         lines.push("Ownership: " + pctLabel(snap.ownership));
         lines.push("Qualifying monthly income: " + money(snap.income));
         lines.push("Formula: deposits × (1 − expense ratio) × ownership % = " + money(snap.income));
+      } else {
+        lines.push("Qualifying income estimate was not available.");
+      }
+      if (snap && snap.maxLoan !== null) {
         lines.push("Existing monthly debts: " + money(snap.debts));
         lines.push("Target DTI: " + pctLabel(snap.dti));
         lines.push("Estimated monthly taxes and insurance: " + money(snap.housing));
+        lines.push("Estimated maximum loan: " + money(snap.maxLoan));
+      } else {
+        lines.push("Maximum loan estimate was not available.");
+      }
+      if (snap && snap.pi !== null) {
         lines.push("Planning interest rate (entered by the visitor, not a quote): " + rateLabel(snap.rate));
         lines.push("Term: " + snap.years + " years");
-        lines.push("Estimated maximum loan: " + money(snap.maxLoan));
-        lines.push("Loan amount used for the payment: " + money(snap.paymentLoan) + (snap.loanAmount == null ? " (estimated maximum)" : " (entered by the visitor)"));
+        lines.push("Loan amount used for the payment: " + money(snap.paymentLoan) + (snap.loanAmount === null ? " (estimated maximum)" : " (entered by the visitor)"));
         lines.push("Rough monthly principal and interest: " + money(snap.pi));
-        lines.push("Planning principal and interest at " + rateLabel(snap.lowRate) + ": " + money(snap.lowPi));
-        lines.push("Planning principal and interest at " + rateLabel(snap.highRate) + ": " + money(snap.highPi));
-        lines.push("The planning range is math around the entered rate. It is not a quoted rate.");
+      } else {
+        lines.push("Payment estimate was not available.");
       }
       if (userNotes) lines.push("Visitor notes: " + userNotes);
       return lines.join("\n").slice(0, 4000);
@@ -1337,10 +1335,6 @@
       });
     }
 
-    if (APPLICATION_URL) {
-      /* The visible loan-application link is in the educational copy. */
-    }
-
     compute();
   })();
 </script>
@@ -1359,7 +1353,9 @@ window.styerMoney = (function () {
     var dot = c.indexOf(".");
     var intp = dot === -1 ? c : c.slice(0, dot);
     var frac = dot === -1 ? "" : "." + c.slice(dot + 1);
-    var out = (intp ? Number(intp).toLocaleString("en-US") : "0") + frac;
+    if (intp.length > 10) return;
+    var digits = intp.replace(/^0+(?=\d)/, "") || "0";
+    var out = digits.replace(/\B(?=(\d{3})+(?!\d))/g, ",") + frac;
     if (out === s) return;
     var fromEnd = s.length - (el.selectionStart == null ? s.length : el.selectionStart);
     el.value = out;
