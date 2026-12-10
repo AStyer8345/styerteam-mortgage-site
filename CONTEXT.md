@@ -8,6 +8,7 @@ Current state only. Replace, don't append. Verified Nov 13, 2026.
 * This file replaces the old CONTEXT.md. If another file disagrees with it, this file wins.
 * Do not push to production, merge into the production branch, or submit live test leads without Adam's approval.
 * Bank statement calculator (`/bank-statement-calculator.html`) is in review. Not live until that PR is approved.
+* DSCR calculator no longer prefills an interest rate. That compliance change is in review and is not merged.
 
 ## What the site is
 

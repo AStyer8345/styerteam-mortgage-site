@@ -228,6 +228,7 @@ test('a confirmed DSCR submission sends the rate and payment rows, the disclaime
     captured: true,
     inquiry_id: 'stored-inquiry-123',
   }));
+  document.getElementById('dscr-rate').value = '7.5';
   const form = await submit(document, {
     name: 'Ada Borrower',
     email: 'ada@example.com',

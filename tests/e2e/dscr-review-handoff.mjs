@@ -42,6 +42,7 @@ async function handoff(page, width) {
   await page.goto(`${origin}/dscr-calculator.html`, { waitUntil: 'domcontentloaded' });
   await page.fill('#dscr-price', '640000');
   await page.fill('#dscr-down', '25');
+  await page.fill('#dscr-rate', '7.5');
   await page.fill('#dscr-rent', '4321');
   await page.fill('#dscr-tax', '8100');
   await page.locator('[data-calculator-actions] [data-review-calculator]').click();
@@ -199,6 +200,7 @@ console.log('refi', refiState);
 await refi.locator('#contact-form').screenshot({ path: `${outDir}/after-refi-desktop.png` });
 
 await page.goto(`${origin}/dscr-calculator.html`, { waitUntil: 'domcontentloaded' });
+await page.fill('#dscr-rate', '7.5');
 await page.fill('#dscr-rent', '4321');
 await page.locator('[data-calculator-actions] [data-review-calculator]').click();
 await page.locator('.journey-summary').waitFor();

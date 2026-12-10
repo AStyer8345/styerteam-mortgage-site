@@ -296,10 +296,14 @@
     }
     .dscr-calculator-module .dscr-band-tag {
       display: inline-flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 0.4rem;
       padding: 0.35rem 0.7rem;
-      border-radius: 999px;
+      border-radius: 12px;
+      max-width: 100%;
+      white-space: normal;
+      line-height: 1.35;
       font-size: 0.78rem;
       font-weight: 600;
       background: rgba(255,255,255,0.12);
@@ -626,6 +630,35 @@
       font-size: 0.95rem;
       border-radius: 4px;
     }
+    .dscr-faq {
+      background: #fff;
+      padding: 1rem 1.5rem 3.5rem;
+    }
+    .dscr-faq .container { max-width: 760px; }
+    .dscr-faq h2 {
+      font-family: var(--font-display, var(--font-display,'Source Serif 4',Georgia,serif));
+      color: var(--color-navy, #0A1F3F);
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      margin-bottom: 0.5rem;
+    }
+    .dscr-faq h3 {
+      color: var(--color-navy, #0A1F3F);
+      font-size: 1.15rem;
+      margin: 1.5rem 0 0.45rem;
+    }
+    .dscr-faq p {
+      color: var(--color-text, #1F2937);
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0;
+    }
+    #dscr-calc-main .calc-mobile-summary-empty { grid-template-columns: minmax(0, 1fr); }
+    #dscr-calc-main .calc-mobile-summary-empty strong {
+      white-space: normal;
+      font-size: 15px;
+      line-height: 1.35;
+      font-variant-numeric: normal;
+    }
   </style>
 <link href="/experience.css" rel="stylesheet"/>
 <link href="/advisory-design.css?v=20261117" rel="stylesheet"/>
@@ -699,7 +732,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
         "https://www.linkedin.com/in/thestyerteam",
         "https://www.zillow.com/lender-profile/adamstyer/",
         "https://www.youtube.com/channel/UCj7QNDf7kxLu1Kv67uf_avw",
-        "https://www.youtube.com/@thestyerteamtx"
+        "https://www.youtube.com/@thestyerteamtx",
+        "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/513013"
       ]
     },
     {
@@ -752,6 +786,39 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       "publisher": {
         "@id": "https://styerteam.com/#organization"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://styerteam.com/dscr-calculator.html#faq",
+      "about": {
+        "@id": "https://styerteam.com/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does a DSCR calculator work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A DSCR calculator divides the property's eligible monthly rent by its full monthly payment: principal, interest, taxes, insurance, and any HOA dues. A result of 1.25 means the rent is 1.25 times the payment. Lenders set their own minimums, so treat the result as a screening estimate only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which interest rate should I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the interest rate from your lender's written quote. This calculator does not supply or predict a rate, and results change as the rate, taxes, insurance, or HOA dues change. Enter your own figures, then ask for a current quote before you write an offer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this calculator a loan approval?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator is an educational estimate, not a loan approval, a rate quote, or a commitment to lend. Underwriting reviews the property, verified rent, your credit, down payment, and reserves. Lending is offered on Texas properties only, through The Styer Team, Powered by Go Rascal Inc."
+          }
+        }
+      ]
     }
   ]
 }
@@ -916,9 +983,10 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="dscr-field">
 <label class="dscr-label" for="dscr-rate">Interest rate</label>
 <div class="dscr-input-wrap">
-<input aria-describedby="dscr-rate-err" class="dscr-input has-suffix" id="dscr-rate" inputmode="decimal" max="20" min="0" step="0.125" type="number" value="7.5"/>
+<input aria-describedby="dscr-rate-help dscr-rate-err" autocomplete="off" class="dscr-input has-suffix" id="dscr-rate" inputmode="decimal" max="20" min="0" placeholder="Rate from your lender's quote" step="0.125" type="number"/>
 <span class="dscr-input-suffix">%</span>
 </div>
+<p class="dscr-helper" id="dscr-rate-help">Use the interest rate from your lender's written quote. This calculator does not supply or predict a rate.</p>
 <div aria-live="polite" class="dscr-error" id="dscr-rate-err"></div>
 </div>
 <div class="dscr-field">
@@ -968,12 +1036,12 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <h3 class="dscr-card-title">Estimated DSCR</h3>
 <div class="dscr-score-label">Rent ÷ PITIA</div>
 <div class="dscr-score-display">
-<span class="dscr-score-number" id="dscr-score">—</span>
-<span class="dscr-score-x">x</span>
+<span class="dscr-score-number" data-empty-label="Enter your rate to see the ratio" id="dscr-score">—</span>
+<span class="dscr-score-x" hidden="">x</span>
 </div>
 <span class="dscr-band-tag" id="dscr-band-tag">
 <span class="dscr-band-dot"></span>
-<span id="dscr-band-label">Enter your numbers</span>
+<span id="dscr-band-label">Enter your rate to see the ratio</span>
 </span>
 <div aria-hidden="true" class="dscr-meter">
 <div class="dscr-meter-track">
@@ -993,8 +1061,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 </div>
 </div>
 <div aria-live="polite" class="dscr-status tone-blue" id="dscr-status" role="status">
-<strong id="dscr-status-title">Awaiting your numbers</strong>
-<span id="dscr-status-msg">Results update as you type.</span>
+<strong id="dscr-status-title">Enter your rate to see the ratio</strong>
+<span id="dscr-status-msg">Use the interest rate from your lender's written quote.</span>
 </div>
 <div class="dscr-card" style="margin-top:1.25rem;">
 <h3 class="dscr-card-title">PITIA Breakdown</h3>
@@ -1092,6 +1160,17 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="edu-callout">
 <strong>Bottom line:</strong> The calculator gives you a directional read. If the deal looks close, send it to Adam — sub-1.0 files often have a path that a simple ratio doesn't reveal.
         </div>
+</div>
+</section>
+<section aria-labelledby="dscr-faq-heading" class="dscr-faq" id="faq">
+<div class="container">
+<h2 id="dscr-faq-heading">DSCR calculator FAQ</h2>
+<h3>How does a DSCR calculator work?</h3>
+<p>A DSCR calculator divides the property's eligible monthly rent by its full monthly payment: principal, interest, taxes, insurance, and any HOA dues. A result of 1.25 means the rent is 1.25 times the payment. Lenders set their own minimums, so treat the result as a screening estimate only.</p>
+<h3>Which interest rate should I enter?</h3>
+<p>Use the interest rate from your lender's written quote. This calculator does not supply or predict a rate, and results change as the rate, taxes, insurance, or HOA dues change. Enter your own figures, then ask for a current quote before you write an offer.</p>
+<h3>Is this calculator a loan approval?</h3>
+<p>No. This calculator is an educational estimate, not a loan approval, a rate quote, or a commitment to lend. Underwriting reviews the property, verified rent, your credit, down payment, and reserves. Lending is offered on Texas properties only, through The Styer Team, Powered by Go Rascal Inc.</p>
 </div>
 </section>
 <!-- Final CTA (uses existing site CTA style) -->
@@ -1210,6 +1289,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
   (function () {
     "use strict";
 
+    var AWAITING_RATE = "Enter your rate to see the ratio";
+
     // ----- CONFIG (edit these to tune behavior) ------------------
     // Set APPLICATION_URL to enable the tertiary "Start Full Loan Application" link.
     // Site's current application URL pattern:
@@ -1262,6 +1343,10 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
     function $currency(n) { return fmtCurrency.format(Math.round(n)); }
 
     // Monthly P&I with safe handling of 0% rate
+    function rateFieldBlank() {
+      return !rateEl || String(rateEl.value || "").trim() === "";
+    }
+
     function monthlyPI(loan, annualRatePct, years) {
       var n = years * 12;
       if (loan <= 0 || n <= 0) return 0;
@@ -1333,16 +1418,18 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       setError("dscr-price", ""); setError("dscr-down", ""); setError("dscr-rate", "");
       setError("dscr-tax", ""); setError("dscr-ins", ""); setError("dscr-hoa", ""); setError("dscr-rent", "");
 
+      var rateBlank = !!inputs.rateBlank;
       var fields = {price:'dscr-price', downRaw:'dscr-down', rate:'dscr-rate', tax:'dscr-tax', ins:'dscr-ins', hoa:'dscr-hoa', rent:'dscr-rent'};
       Object.keys(fields).forEach(function(key) {
+        if (key === 'rate' && rateBlank) return;
         if (!Number.isFinite(inputs[key])) { setError(fields[key], 'Enter a complete number. Use 0 when a cost does not apply.'); ok = false; }
       });
       if (!ok) return false;
       if (inputs.price === 0) { setError('dscr-price', 'Enter a purchase price greater than zero.'); ok = false; }
-      if (inputs.rate > 20) { setError('dscr-rate', 'Enter a rate from 0 to 20%.'); ok = false; }
+      if (!rateBlank && inputs.rate > 20) { setError('dscr-rate', 'Enter a rate from 0 to 20%.'); ok = false; }
       if (![15,30].includes(inputs.years)) ok = false;
       if (inputs.price < 0) { setError("dscr-price", "Purchase price cannot be negative."); ok = false; }
-      if (inputs.rate < 0)  { setError("dscr-rate",  "Interest rate cannot be negative."); ok = false; }
+      if (!rateBlank && inputs.rate < 0)  { setError("dscr-rate",  "Interest rate cannot be negative."); ok = false; }
       if (inputs.tax < 0)   { setError("dscr-tax",   "Taxes cannot be negative."); ok = false; }
       if (inputs.ins < 0)   { setError("dscr-ins",   "Insurance cannot be negative."); ok = false; }
       if (inputs.hoa < 0)   { setError("dscr-hoa",   "HOA cannot be negative."); ok = false; }
@@ -1357,8 +1444,33 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
       return ok;
     }
 
+    function setScoreX(hidden) {
+      var scoreX = root.querySelector(".dscr-score-x");
+      if (scoreX) scoreX.hidden = hidden;
+    }
+    function setAwaitingRateState() {
+      scoreEl.textContent = "—";
+      scoreEl.setAttribute("data-empty-label", AWAITING_RATE);
+      setScoreX(true);
+      bandLabelEl.textContent = AWAITING_RATE;
+      if (bandTagDot) bandTagDot.style.background = "#9CA3AF";
+      statusEl.classList.remove("tone-green", "tone-blue", "tone-amber", "tone-red");
+      statusTitleEl.textContent = AWAITING_RATE;
+      statusMsgEl.textContent = "Use the interest rate from your lender's written quote.";
+      meterMarker.style.left = "0%";
+      cashflowEl.textContent = "—";
+      cashflowEl.classList.remove("positive", "negative");
+      piOut.textContent = "—";
+      taxOut.textContent = "—";
+      insOut.textContent = "—";
+      hoaOut.textContent = "—";
+      pitiaOut.textContent = "—";
+    }
+
     function setInvalidState() {
       scoreEl.textContent = "—";
+      scoreEl.removeAttribute("data-empty-label");
+      setScoreX(true);
       bandLabelEl.textContent = "Check inputs";
       if (bandTagDot) bandTagDot.style.background = "#9CA3AF";
       statusEl.classList.remove("tone-green", "tone-blue", "tone-amber", "tone-red");
@@ -1391,14 +1503,21 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
         : downRaw;
       var loan = Math.max(price - downAmount, 0);
 
+      var rateBlank = rateFieldBlank();
       var inputs = {
         price: price, downRaw: downRaw, downAmount: downAmount, rate: rate,
-        years: years, tax: annualTax, ins: annualIns, hoa: hoa, rent: rent, loan: loan
+        years: years, tax: annualTax, ins: annualIns, hoa: hoa, rent: rent, loan: loan,
+        rateBlank: rateBlank
       };
       var valid = validate(inputs);
 
       // Live "loan amount" helper text
       loanAmtEl.textContent = valid ? $currency(loan) : "—";
+
+      if (rateBlank && valid) {
+        setAwaitingRateState();
+        return;
+      }
 
       if (!valid) {
         setInvalidState();
@@ -1414,6 +1533,8 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 
       // Score
       scoreEl.textContent = pitia > 0 ? dscr.toFixed(2) : "—";
+      scoreEl.removeAttribute("data-empty-label");
+      setScoreX(!(pitia > 0));
 
       // Band
       var band = bandFor(dscr);

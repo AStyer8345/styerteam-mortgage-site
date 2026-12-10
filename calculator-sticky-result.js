@@ -40,7 +40,10 @@
         var text = value.textContent.trim();
         var hasNumber = /\d/.test(text);
         var extra = cfg.detail ? (main.querySelector(cfg.detail) || {}).textContent || '' : '';
-        amount.textContent = hasNumber ? text + (cfg.suffix || '') + (extra ? ' ' + extra.trim() : '') : '—';
+        var emptyLabel = value.getAttribute('data-empty-label');
+        var showEmpty = !hasNumber && emptyLabel;
+        summary.classList.toggle('calc-mobile-summary-empty', !!showEmpty);
+        amount.textContent = showEmpty ? emptyLabel : (hasNumber ? text + (cfg.suffix || '') + (extra ? ' ' + extra.trim() : '') : '—');
       }
       refresh();
       new MutationObserver(refresh).observe(result, { childList: true, subtree: true, characterData: true });

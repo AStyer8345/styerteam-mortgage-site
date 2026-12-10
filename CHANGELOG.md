@@ -1,3 +1,10 @@
+## 2026-12-10 — DSCR Week 1 rate and compliance fixes (review only, not merged)
+
+- The DSCR vs conventional worked example no longer assumes a 6.25% rate. Principal and interest is an illustrative $1,500, and the reader is told to use the lender's written quote.
+- `/dscr-calculator.html` no longer prefills 7.5%. The rate box stays empty until the visitor enters the rate from a written quote. The result and the mobile summary say "Enter your rate to see the ratio" until then. A `?rate=` link does not fill the field. A blank rate is not saved as 0%.
+- The calculator page has a visible three-question FAQ and matching FAQPage JSON-LD at `https://styerteam.com/dscr-calculator.html#faq`.
+- Adam's Person `sameAs` now includes the NMLS Consumer Access record for individual 513013. The identity is shared, so the URL is in `config/business-entities.json` and every page that embeds that Person block. The ten public DSCR pages are included. Hub copy on `/dscr-loans-texas.html` and the March 31 Austin DSCR post were not otherwise edited.
+
 ## 2026-12-10 — Bank statement loan calculator (review only, not live)
 
 - New page `/bank-statement-calculator.html`. It estimates qualifying income as eligible deposits × (1 − expense ratio) × ownership, then a planning maximum loan and a rough principal-and-interest payment from a rate the visitor types.
