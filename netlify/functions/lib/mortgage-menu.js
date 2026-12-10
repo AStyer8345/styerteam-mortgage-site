@@ -14,7 +14,7 @@ const columns = [
       ['/asset-depletion-mortgage-texas.html', 'Asset Utilization'],
       ['/loans/jumbo.html', 'Jumbo Loans'],
       ['/loans/investment.html', 'Investment Property Loans'],
-      ['/dscr-loan-austin-tx.html', 'DSCR Investor Loans'],
+      ['/dscr-loans-texas.html', 'DSCR Investor Loans'],
       ['/dscr-cash-out-refinance-texas.html', 'Rental Cash-Out Refinance'],
     ]],
     ['Building', [

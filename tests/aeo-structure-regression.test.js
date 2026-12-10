@@ -40,7 +40,7 @@ test('llms.txt exposes canonical answer-engine paths', () => {
   assert.match(llms, /mortgage-for-business-owners-austin\.html/);
   assert.match(llms, /non-qm-loans\.html/);
   assert.match(llms, /bank-statement-loans\.html/);
-  assert.match(llms, /dscr-loan-austin-tx\.html/);
+  assert.match(llms, /dscr-loans-texas\.html/);
   assert.match(llms, /https:\/\/styerteam\.com\/resources\/first-time-buyer-guide\)/);
   assert.doesNotMatch(llms, /resources\/first-time-buyer-guide\//);
   assert.doesNotMatch(llms, /ftb-dpa-guide/);

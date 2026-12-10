@@ -201,13 +201,23 @@
       "statusCode": 301
     },
     {
+      "source": "/dscr-loan-austin-tx.html",
+      "destination": "https://styerteam.com/dscr-loans-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dscr-loan-austin-tx",
+      "destination": "https://styerteam.com/dscr-loans-texas.html",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/2026-03-31-dscr-loans-austin-tx-2026.html",
-      "destination": "https://styerteam.com/dscr-loan-austin-tx.html",
+      "destination": "https://styerteam.com/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
       "source": "/blog/2026-03-31-dscr-loans-austin-tx-2026",
-      "destination": "https://styerteam.com/dscr-loan-austin-tx.html",
+      "destination": "https://styerteam.com/dscr-loans-texas.html",
       "statusCode": 301
     },
     {
@@ -515,11 +525,6 @@
     {
       "source": "/one-time-close-construction-loans-texas-hill-country.html",
       "destination": "/one-time-close-construction-loan-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/dscr-loan-austin-tx",
-      "destination": "/dscr-loan-austin-tx.html",
       "statusCode": 301
     },
     {
