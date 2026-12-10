@@ -279,7 +279,7 @@
   .dscr-landing .dscr-content-list { padding-inline-start: 1.2rem; margin-block: .6rem 0; }
   .dscr-landing .dscr-content-list li + li { margin-top: .5rem; }
   .dscr-landing .dscr-followup { margin-top: 1.25rem; }
-  .dscr-landing .dscr-table-scroll { margin-block: 1rem; overflow-x: auto; border: 1px solid var(--se-line); border-radius: .8rem; background: #fff; }
+  .dscr-landing .dscr-table-scroll { min-width: 0; margin-block: 1rem; overflow-x: auto; overscroll-behavior-inline: contain; border: 1px solid var(--se-line); border-radius: .8rem; background: #fff; }
   .dscr-landing .dscr-table-scroll:focus-visible { outline: 2px solid var(--se-navy); outline-offset: 3px; }
   .dscr-landing .dscr-table { width: 100%; margin: 0; border-collapse: collapse; color: var(--se-text); }
   .dscr-landing .dscr-table caption { padding: .8rem 1rem; text-align: left; color: var(--se-navy); font-weight: 700; }
@@ -485,7 +485,7 @@
     <span class="loan-program-anchor" id="dscr-options"></span>
     <h2 class="se-title" id="dscr-guidelines-heading">How much cash and credit do you need?</h2>
     <p class="se-intro">Use these as starting points for a Texas rental. The terms depend on the lender, your credit, the property, the loan size and the rent-to-payment ratio.</p>
-    <div class="dscr-table-scroll">
+    <div class="dscr-table-scroll borrower-comparison">
       <table class="dscr-table">
         <caption>Texas DSCR loan requirements at a glance</caption>
         <thead><tr><th scope="col">What to check</th><th scope="col">What to expect</th></tr></thead>
@@ -637,7 +637,7 @@
     <h2 class="se-title" id="math-heading">Will the rent cover the payment?</h2>
     <p class="se-intro">DSCR stands for debt service coverage ratio. Divide the monthly rent the lender can count by the full monthly payment. That usually means principal, interest, taxes, insurance and association dues (PITIA). Some interest-only programs use the interest-only payment.</p>
     <div class="dscr-rent-example" id="example">
-      <div class="dscr-table-scroll" id="payment-breakdown">
+      <div class="dscr-table-scroll borrower-comparison" id="payment-breakdown">
         <table class="dscr-table dscr-table--payment">
           <caption>Illustrative monthly payment</caption>
           <tbody>
@@ -664,7 +664,7 @@
     <h2 class="se-title" id="compare-heading">DSCR or conventional for the same rental?</h2>
     <p class="se-intro">Say a rental brings in $2,800 a month and the full payment is $2,400. Here’s what each lender might do with those numbers.</p>
     <p class="dscr-table-hint">Scroll the table to compare both loans.</p>
-    <div class="dscr-table-scroll" role="region" aria-labelledby="loan-comparison-caption" tabindex="0">
+    <div class="dscr-table-scroll borrower-comparison" role="region" aria-labelledby="loan-comparison-caption" tabindex="0">
       <table class="dscr-table dscr-table--wide">
         <caption id="loan-comparison-caption">How each loan treats the same rental</caption>
         <thead><tr><th scope="col">What to compare</th><th scope="col">Conventional</th><th scope="col">DSCR</th></tr></thead>
@@ -683,7 +683,7 @@
   <div class="se-shell">
     <h2 class="se-title" id="rental-scenarios-heading">What counts as rent for your deal?</h2>
     <p class="dscr-table-hint">Scroll the table to see all three scenarios.</p>
-    <div class="dscr-table-scroll" role="region" aria-labelledby="rental-comparison-caption" tabindex="0">
+    <div class="dscr-table-scroll borrower-comparison" role="region" aria-labelledby="rental-comparison-caption" tabindex="0">
       <table class="dscr-table dscr-table--wide">
         <caption id="rental-comparison-caption">Compare three rental loan scenarios</caption>
         <thead><tr><th scope="col">What to compare</th><th scope="col">Long-term rental</th><th scope="col">Short-term rental</th><th scope="col">Cash-out refinance</th></tr></thead>
