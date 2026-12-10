@@ -92,7 +92,16 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
         "postalCode": "78731",
         "addressCountry": "US"
       },
-      "areaServed": [{"@type": "City", "name": "Austin"}, {"@type": "State", "name": "Texas"}],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Austin"
+        },
+        {
+          "@type": "State",
+          "name": "Texas"
+        }
+      ],
       "telephone": "+15129566010",
       "email": "adamstyer@gorascal.com",
       "logo": {
@@ -196,7 +205,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "Do I need both my personal and business tax returns to qualify with K-1 income?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you own 25% or more of the business entity, yes. Lenders require two years of personal returns (Form 1040) and two years of corporate returns (Form 1120S for S-Corps or Form 1065 for Partnerships), including all K-1 schedules."
+            "text": "If you own 25% or more of the business, yes. You'll need two years of personal returns (1040) and two years of business returns (1120S for an S-corp, 1065 for a partnership), with all K-1s. Under 25% ownership, your personal returns and K-1s are usually enough."
           }
         },
         {
@@ -204,7 +213,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "What happens if my business has income on Box 1 of the K-1 but did not distribute cash?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the business did not distribute cash, the underwriter must verify that the business has adequate liquidity and working capital to support distributions. If the business is capital-constrained, underwriters may decline to count the undistributed K-1 income."
+            "text": "Then I need to show the business has the cash to support it. That means a liquidity check on the business return or balance sheet, or a distribution history. If the business can't support the distribution, that undistributed income may not count, so we review this before you apply."
           }
         },
         {
@@ -212,7 +221,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "Can depreciation from the corporate return be added back to my income?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! Non-cash deductions on the corporate return—including Form 1120S/1065 depreciation, depletion, amortization, and one-time extraordinary losses—can be added back proportionate to your ownership percentage."
+            "text": "Yes. Depreciation, depletion, amortization and one-time losses on the business return get added back based on your ownership share. That often raises your qualifying income well above your K-1 bottom line."
           }
         },
         {
@@ -220,7 +229,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "Can I use business bank funds to pay my down payment and closing costs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, provided the business funds are in an account where you are an authorized signer. Underwriters require an accountant letter or a liquidity analysis confirming that withdrawing funds will not adversely affect daily business operations."
+            "text": "Yes, if you're on the business account. Usually a CPA letter or a simple liquidity review confirms that taking the money out won't hurt the business. Tell me early so I can set it up right."
           }
         },
         {
@@ -228,7 +237,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "What if my K-1 income declined in the most recent tax year?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If K-1 earnings declined, underwriters will typically use the lower, most recent year's earnings rather than a two-year average. If the decline is severe, an explanation and year-to-date P&L may be required to prove stability."
+            "text": "Then the lower, most recent year is used instead of a two-year average. If the drop was big, you'll also need a short explanation and a year-to-date P&L showing the business is stable. If your recent months are strong, a bank statement loan can sometimes use today's income instead."
           }
         },
         {
@@ -236,7 +245,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           "name": "Can I use K-1 income to buy an investment property?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — K-1 income qualifies for conventional jumbo, second home, and investment property loans the same way W-2 income does. For pure investment plays, a DSCR loan may be cleaner because it qualifies on the rental property's cash flow and skips personal income. We'll model both. See the investor loan guide for the comparison."
+            "text": "Yes. K-1 income qualifies for conventional, jumbo, second home and investment property loans, the same way W-2 income does. For a rental, a DSCR loan that qualifies on the property's rent can be simpler. I'll run both. See the investor loan guide for the comparison."
           }
         }
       ]
@@ -599,39 +608,27 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="u-faq-wrap">
 <details class="u-faq-item" open="">
 <summary>Do I need both my personal and business tax returns to qualify with K-1 income?</summary>
-<div class="u-faq-answer">
-<p>If you own 25% or more of the business entity, yes. Lenders require two years of personal returns (Form 1040) and two years of corporate returns (Form 1120S for S-Corps or Form 1065 for Partnerships), including all K-1 schedules.</p>
-</div>
+<div class="u-faq-answer"><p>If you own 25% or more of the business, yes. You'll need two years of personal returns (1040) and two years of business returns (1120S for an S-corp, 1065 for a partnership), with all K-1s. Under 25% ownership, your personal returns and K-1s are usually enough.</p></div>
 </details>
 <details class="u-faq-item">
 <summary>What happens if my business has income on Box 1 of the K-1 but did not distribute cash?</summary>
-<div class="u-faq-answer">
-<p>If the business did not distribute cash, the underwriter must verify that the business has adequate liquidity and working capital to support distributions. If the business is capital-constrained, underwriters may decline to count the undistributed K-1 income.</p>
-</div>
+<div class="u-faq-answer"><p>Then I need to show the business has the cash to support it. That means a liquidity check on the business return or balance sheet, or a distribution history. If the business can't support the distribution, that undistributed income may not count, so we review this before you apply.</p></div>
 </details>
 <details class="u-faq-item">
 <summary>Can depreciation from the corporate return be added back to my income?</summary>
-<div class="u-faq-answer">
-<p>Yes! Non-cash deductions on the corporate return—including Form 1120S/1065 depreciation, depletion, amortization, and one-time extraordinary losses—can be added back proportionate to your ownership percentage.</p>
-</div>
+<div class="u-faq-answer"><p>Yes. Depreciation, depletion, amortization and one-time losses on the business return get added back based on your ownership share. That often raises your qualifying income well above your K-1 bottom line.</p></div>
 </details>
 <details class="u-faq-item">
 <summary>Can I use business bank funds to pay my down payment and closing costs?</summary>
-<div class="u-faq-answer">
-<p>Yes, provided the business funds are in an account where you are an authorized signer. Underwriters require an accountant letter or a liquidity analysis confirming that withdrawing funds will not adversely affect daily business operations.</p>
-</div>
+<div class="u-faq-answer"><p>Yes, if you're on the business account. Usually a CPA letter or a simple liquidity review confirms that taking the money out won't hurt the business. Tell me early so I can set it up right.</p></div>
 </details>
 <details class="u-faq-item">
 <summary>What if my K-1 income declined in the most recent tax year?</summary>
-<div class="u-faq-answer">
-<p>If K-1 earnings declined, underwriters will typically use the lower, most recent year's earnings rather than a two-year average. If the decline is severe, an explanation and year-to-date P&amp;L may be required to prove stability.</p>
-</div>
+<div class="u-faq-answer"><p>Then the lower, most recent year is used instead of a two-year average. If the drop was big, you'll also need a short explanation and a year-to-date P&amp;L showing the business is stable. If your recent months are strong, a bank statement loan can sometimes use today's income instead.</p></div>
 </details>
 <details class="u-faq-item">
 <summary>Can I use K-1 income to buy an investment property?</summary>
-<div class="u-faq-answer">
-<p>Yes — K-1 income qualifies for conventional jumbo, second home, and investment property loans the same way W-2 income does. For pure investment plays, a DSCR loan may be cleaner because it qualifies on the rental property's cash flow and skips personal income. We'll model both. See the <a href="/investor-loans.html">investor loan guide</a> for the comparison.</p>
-</div>
+<div class="u-faq-answer"><p>Yes. K-1 income qualifies for conventional, jumbo, second home and investment property loans, the same way W-2 income does. For a rental, a DSCR loan that qualifies on the property's rent can be simpler. I'll run both. See the <a href="/investor-loans.html">investor loan guide</a> for the comparison.</p></div>
 </details>
 </div>
 </div>
