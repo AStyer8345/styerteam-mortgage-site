@@ -3709,3 +3709,11 @@ Fix for the GSC desktop-vs-mobile ranking gap (desktop avg 9.25 vs mobile 36.47)
 - About: replaced the Adirondack-chairs photo with the aerial of the main house and pool, plus a three-up strip (trail, garden path, pool and windmill). Caption unchanged.
 - Investor loans: ground-level house/barn shot swapped for the aerial of the whole compound.
 - Photos copied from the adobe-creek-ranch repo (site/images). Old chair and compound files left in place, unused.
+
+## 2026-12-10 — Every FAQ rewritten + permanent copy rules (live)
+- Audited all 906 FAQs on 155 pages. Rewrote 355: direct answer first, no "some lenders" / "varies by lender" / "wholesale" / "independent broker", no stacked hedges, natural language for AEO and SEO. Removed unapproved down-payment percentages from non-QM answers.
+- Fixed contradictions: soft vs hard pull on pre-qual, "correspondent lender" (Go Rascal Inc. is a broker), "COE in minutes," "never overpay," "almost always" approval claim, and the stale "2027 limit coming" note (2027 limit is $855,400).
+- Visible FAQ and FAQPage JSON-LD in sync. Kept all in-answer links, accordion wrapper classes and bold lead sentences. Pre-approval lists left as lists.
+- Added `COPY-RULES.md` (mandatory for every AI and writer), `AGENTS.md`, and `scripts/audit-copy-rules.mjs` (`npm run audit:copy`, which runs in the build; `audit:copy:body` reports body copy). CLAUDE.md now points to COPY-RULES.md first.
+- Updated the DSCR calculator compliance test fixture to the new FAQ text.
+- Live: dpl_4vFMuS1c6hFx7vuCXV8opZFA9XFE (commit ecce092); /api/version verified.

@@ -1,9 +1,10 @@
 # styerteam.com — Context
 
-Current state only. Replace, don't append. Updated December 10, 2026.
+Current state only. Replace, don't append. Updated December 10, 2026 (evening).
 
 ## Read this first
 
+* **Read `COPY-RULES.md` before writing any copy.** No "some lenders," "varies by lender," "wholesale" or "independent broker." Answer-first natural language for AEO and SEO. `npm run audit:copy` runs inside the build and fails on a banned phrase in any FAQ answer.
 * Do NOT read or use GOALS.md, or anything in `_archive/`. Outdated.
 * Do not push to production, merge into the production branch, or submit live test leads without Adam's approval.
 * This checkout's open work is the Week 1 DSCR hub refresh on branch `cursor/dscr-week1-hub-refresh-74bc`. It is a pull request against `main`. Do not merge it.
@@ -24,6 +25,13 @@ Mortgage website for Adam Styer, Senior Loan Officer, NMLS #513013, licensed in 
 * `/dscr-loans-texas.html` is the Texas DSCR hub. Guideline ranges Adam confirmed: 660–680 credit floor for 1–4 units (620+ at lower LTV); 20–25% down / 75–80% purchase LTV; cash-out up to 75% LTV; ratios below 1.00 including no-ratio; prepayment options of 0, 1, 2, 3, 4, or 5 years (step-down or flat 5%). Reserves, property types beyond 1–4 units, and loan amounts vary by lender and loan size.
 * `/dscr-loan-austin-tx.html` keeps Adam's Austin StoryBrand copy. Guideline numbers match the hub. Location notes stay to property taxes and local short-term rental permits, with a link to the statewide page. `/dscr-cash-out-refinance-texas.html` owns the cash-out query. The June 5 post is the BRRRR strategy spoke.
 * `/blog/2026-03-31-dscr-loans-austin-tx-2026.html` is retired in `scripts/retired-pages.json` and 301s to `https://styerteam.com/dscr-loan-austin-tx.html`. Do not link to it.
+
+## FAQ rewrite (December 10, 2026, live)
+
+* All 906 FAQ answers on 155 pages audited. 355 rewritten answer-first, with lender-variance language and hedging removed; the rest were already clean. Visible text and FAQPage JSON-LD match. Every internal link, wrapper class and bold lead sentence was kept. Question wording (headings) unchanged.
+* Live: production dpl_4vFMuS1c6hFx7vuCXV8opZFA9XFE, commit ecce092. Previous production: dpl_9BieQ7mBaSUvn2gn1n4BXXx9YXjx (8786607).
+* Next: page body copy still has about 416 banned-phrase matches across 111 pages (`npm run audit:copy:body`). The 2027 conforming limit is $855,400, and 32 pages still cite $832,750 as current. Down-payment percentages and payment examples (Reg Z trigger terms) need Go Rascal compliance review.
+* 28 tests were already failing before this work. None were added by it.
 
 ## Stack and release
 
