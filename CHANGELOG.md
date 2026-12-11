@@ -1,3 +1,11 @@
+## 2026-12-10 — Homepage copy and credit-pull cleanup
+
+- Homepage: lender-shopping lines replaced with upfront-review copy, "Austin mortgage broker" kicker is now "Austin home loans", FAQ questions rewritten in natural language with a new "Do you only do non-QM loans?" question, "may" hedge on DSCR card removed.
+- Removed "no credit pull" / "soft credit check" / "won't affect your score" selling from the homepage and 52 other pages. "Does getting pre-qualified hurt my credit score?" FAQs now say Adam pulls credit (hard inquiry) and explain the mortgage-inquiry window. Process copy on the pre-approval page no longer says credit is pulled only after contract. Educational copy about inquiries and credit reports is unchanged.
+- COPY-RULES.md bans credit-pull selling; `audit:copy` now fails the build on those phrases.
+- About page, Organization JSON-LD and llms.txt note styerteam.com was formerly styermortgage.com.
+- Vercel firewall: new "Allow AI answer engines" bypass rule (GET/HEAD, AI fetcher user agents) so ChatGPT, Perplexity, Claude and others get pages instead of the bot challenge.
+
 ## 2026-12-10 — Week 1 DSCR hub refresh and spoke consolidation
 
 - `/dscr-loans-texas.html` is the Texas DSCR hub: new title, direct answer, entity block, December 10 requirement table, rent-to-payment example, document checklist, and a six-question FAQ with matching FAQPage JSON-LD. No interest rate is quoted. Dripping Springs and Fredericksburg short-term-rental checks stay.

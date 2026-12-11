@@ -19,11 +19,17 @@ const BANNED = [
   /\bnever overpay\b/i,
   /\bguaranteed (approval|rates?|closing)\b/i,
   /\b(lowest|best) rate (guaranteed|in (austin|texas))\b/i,
+  // Adam runs credit on every file. No-credit-pull / soft-pull selling is banned (COPY-RULES §3).
+  /\bno\s+(hard\s+)?credit\s+(pull|check|inquiry|impact)\b/i,
+  /\bsoft\s+(credit\s+)?(pull|check)\b/i,
+  /\bzero\s+hard\s+credit\b/i,
+  /\b(won't|will not|no)\s+(effect on|affect|hurt|touch|hit to)\s+your\s+(credit|score)\b/i,
 ];
 
 // Verbatim client reviews and proper names that legitimately contain a banned word.
 // Never "fix" a testimonial: quotes stay word for word.
 const BODY_ALLOW = [
+  'No credit pull, no document review', // describes generic pre-qualification in the how-long blog post, not Adam's process
   'Costco Wholesale',
   'shopped around with four other lenders',
   'when other lenders declined',
