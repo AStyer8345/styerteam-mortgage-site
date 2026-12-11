@@ -14,7 +14,8 @@ const HOST = siteHost();
 const ORIGIN = siteOrigin();
 // Use the established key accepted by IndexNow. Choosing the first key file
 // can select a different, unverified key when multiple public key files exist.
-const KEY = 'acd320ce4aaac882bfb455892bdcf208';
+// Bing ties each key to one host: 31a455… is styerteam.com, acd320… is the old styermortgage.com key (keep its file for the old domain).
+const KEY = '31a45519eb8335e7c25e45e696e834c6';
 const keyFile = `${KEY}.txt`;
 if (!fs.existsSync(keyFile) || fs.readFileSync(keyFile, 'utf8').trim() !== KEY) {
   console.log('IndexNow: established key file missing or mismatched, skipping.');
