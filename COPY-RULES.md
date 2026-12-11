@@ -38,6 +38,8 @@ Every sentence has to tell the reader something they can use. Delete or replace 
 
 Keep a caveat only when it's legally required or it changes the reader's decision. Then say it once, plainly.
 
+**No credit-pull selling.** Don't write "no credit pull," "soft pull," "soft credit check," "won't affect your score" or any variation. Adam runs credit on every file. It isn't a selling point, so don't mention it at all.
+
 ## 4. Natural language that ranks (AEO + SEO)
 
 The goal is to be **quoted by AI answer engines** (ChatGPT, Perplexity, Google AI Overviews) and to rank in search, while sounding like a person.
