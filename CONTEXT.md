@@ -30,7 +30,9 @@ Mortgage website for Adam Styer, Senior Loan Officer, NMLS #513013, licensed in 
 
 * All 906 FAQ answers on 155 pages audited. 355 rewritten answer-first, with lender-variance language and hedging removed; the rest were already clean. Visible text and FAQPage JSON-LD match. Every internal link, wrapper class and bold lead sentence was kept. Question wording (headings) unchanged.
 * Live: production dpl_4vFMuS1c6hFx7vuCXV8opZFA9XFE, commit ecce092. Previous production: dpl_9BieQ7mBaSUvn2gn1n4BXXx9YXjx (8786607).
-* Next: page body copy still has about 416 banned-phrase matches across 111 pages (`npm run audit:copy:body`). The 2027 conforming limit is $855,400, and 32 pages still cite $832,750 as current. Down-payment percentages and payment examples (Reg Z trigger terms) need Go Rascal compliance review.
+* Body copy (Dec 10, evening, live): 353 text blocks on 107 pages rewritten to remove "some lenders," "varies by lender," "wholesale," "independent broker" and "correspondent lender." The only matches left are verbatim client testimonials and "Costco Wholesale." `npm run audit:copy:body` now reports 9.
+* Conforming limit updated to 2027 FHFA values: $855,400 one-unit; $1,095,250 / $1,323,900 / $1,645,350 for 2–4 units; high-cost ceiling $1,283,100. Bee Cave math recomputed. The Travis County FHA limit ($571,550) was left as is because sources conflict on 2027; confirm with HUD's lookup.
+* Needs Adam: verify that the Lakeway testimonial ("David & Christine") is a real review. Down-payment % and payment examples on FHA, conventional, suburb and blog pages need Go Rascal compliance review.
 * 28 tests were already failing before this work. None were added by it.
 
 ## Stack and release

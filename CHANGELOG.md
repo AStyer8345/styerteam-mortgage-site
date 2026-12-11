@@ -3717,3 +3717,9 @@ Fix for the GSC desktop-vs-mobile ranking gap (desktop avg 9.25 vs mobile 36.47)
 - Added `COPY-RULES.md` (mandatory for every AI and writer), `AGENTS.md`, and `scripts/audit-copy-rules.mjs` (`npm run audit:copy`, which runs in the build; `audit:copy:body` reports body copy). CLAUDE.md now points to COPY-RULES.md first.
 - Updated the DSCR calculator compliance test fixture to the new FAQ text.
 - Live: dpl_4vFMuS1c6hFx7vuCXV8opZFA9XFE (commit ecce092); /api/version verified.
+
+## 2026-12-10 (evening) — Body copy rewrite + 2027 loan limits (live)
+- Rewrote 353 body-copy text blocks, meta descriptions and titles across 107 pages: no "some/many lenders," "varies by lender," "wholesale," "independent broker" or "correspondent lender"; broker-superiority and absolute claims softened ("beats a bank on rate and closing speed," "always wins on impartiality," "never overpay"). HTML structure, classes, links and testimonials untouched; matching JSON-LD descriptions updated with their meta text.
+- About page stat "Many / Lenders accessed" is now "1,000+ / Loans closed."
+- Conforming loan limit updated to 2027 FHFA values on 31+ pages ($855,400; 2–4 units $1,095,250 / $1,323,900 / $1,645,350; ceiling $1,283,100). FHFA link updated to the 2027 release. Bee Cave per-square-foot and down-payment math recomputed; the incorrect Falconhead example is fixed.
+- Build passes; no new test failures (28 pre-existing).
