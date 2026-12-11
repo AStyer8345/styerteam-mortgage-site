@@ -2,7 +2,7 @@
 
 **Every AI and every person writing copy for this site must read this file first.** That includes Claude, Claude Code, Codex, ChatGPT and Grok. It covers page copy, FAQs, blog posts, scenarios, meta descriptions, schema and assistant knowledge. If anything you're about to write breaks a rule here, the rule wins. If a request seems to require breaking a rule, stop and ask Adam.
 
-`npm run audit:copy` enforces the FAQ rules automatically and runs inside `npm run build`. A banned phrase in any FAQ answer fails the build.
+`npm run audit:copy` enforces these rules automatically and runs inside `npm run build`. A banned phrase in any FAQ answer **or anywhere in page copy** fails the build. Verbatim client reviews are allowlisted in `scripts/audit-copy-rules.mjs`; never edit a testimonial to pass the check.
 
 ---
 

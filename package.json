@@ -16,7 +16,6 @@
     "validate:knowledge": "node scripts/validate-ai-knowledge.mjs",
     "audit:schema": "node scripts/audit-structured-data.mjs",
     "audit:copy": "node scripts/audit-copy-rules.mjs",
-    "audit:copy:body": "node scripts/audit-copy-rules.mjs --report-body",
     "audit:navigation": "node scripts/sync-navigation.mjs --check",
     "audit:design": "node scripts/sync-advisory-design.mjs --check",
     "indexnow": "node scripts/indexnow-submit.mjs"

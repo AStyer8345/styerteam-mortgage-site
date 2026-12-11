@@ -1,7 +1,6 @@
 // Enforces COPY-RULES.md on every FAQ answer (FAQPage JSON-LD).
 // Fails the build if an answer uses banned lender-variance or guarantee language.
-// Usage: node scripts/audit-copy-rules.mjs [--report-body]
-//   --report-body  also lists (without failing) banned phrases in visible page copy.
+// Usage: node scripts/audit-copy-rules.mjs  (checks FAQ answers and visible page copy; fails the build on any hit)
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -18,8 +17,19 @@ const BANNED = [
   /\blenders?\s+(may|might|vary|differ)\b/i,
   /\bdepending on the lender\b/i,
   /\bnever overpay\b/i,
-  /\bguaranteed? (approval|rate|closing)\b/i,
+  /\bguaranteed (approval|rates?|closing)\b/i,
   /\b(lowest|best) rate (guaranteed|in (austin|texas))\b/i,
+];
+
+// Verbatim client reviews and proper names that legitimately contain a banned word.
+// Never "fix" a testimonial: quotes stay word for word.
+const BODY_ALLOW = [
+  'Costco Wholesale',
+  'shopped around with four other lenders',
+  'when other lenders declined',
+  'when other lenders couldn',
+  'no other lender we',
+  'access to many capital partners meant we got a rate',
 ];
 
 // Questions whose answer must mention a banned term to define it.
@@ -62,19 +72,22 @@ for (const file of files(root)) {
   for (const m of html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
     try { walk(JSON.parse(m[1]), file); } catch { /* malformed JSON-LD is audit:schema's job */ }
   }
-  if (process.argv.includes('--report-body')) {
+  // Page copy: every visible sentence is checked too. Allowed only inside BODY_ALLOW contexts.
+  if (!/scenarios\/_TEMPLATE\.html$/.test(file)) {
     const text = strip(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' '));
-    let n = 0; for (const re of BANNED) n += (text.match(new RegExp(re.source, 'gi')) || []).length;
-    if (n) bodyHits.push([path.relative(root, file), n]);
+    for (const re of BANNED) {
+      for (const m of text.matchAll(new RegExp(re.source, 'gi'))) {
+        const ctx = text.slice(Math.max(0, m.index - 120), m.index + m[0].length + 120);
+        if (BODY_ALLOW.some(a => ctx.includes(a))) continue;
+        bodyHits.push([path.relative(root, file), m[0], ctx.trim()]);
+      }
+    }
   }
 }
 
-if (bodyHits.length) {
-  console.log(`Body-copy matches (not failing): ${bodyHits.reduce((s, [, n]) => s + n, 0)} across ${bodyHits.length} pages`);
-  bodyHits.sort((a, b) => b[1] - a[1]).slice(0, 25).forEach(([f, n]) => console.log(`  ${String(n).padStart(3)}  ${f}`));
-}
+for (const [f, word, ctx] of bodyHits) failures.push(`${f}\n    page copy: "${word}" in: …${ctx}…`);
 if (failures.length) {
-  console.error(`COPY-RULES violation in ${failures.length} FAQ answer(s). See COPY-RULES.md section 2.\n` + failures.map(f => '  ' + f).join('\n'));
+  console.error(`COPY-RULES violation in ${failures.length} place(s) (FAQ answers or page copy). See COPY-RULES.md section 2.\n` + failures.map(f => '  ' + f).join('\n'));
   process.exit(1);
 }
-console.log(`audit:copy passed: ${answers} FAQ answers checked against COPY-RULES.md`);
+console.log(`audit:copy passed: ${answers} FAQ answers and all page copy checked against COPY-RULES.md`);
