@@ -2,6 +2,8 @@
 
 > Texas mortgage guidance from Adam Styer, Individual NMLS #513013, leading The Styer Team, Powered by Go Rascal Inc. (Go Rascal Inc., company NMLS #2072896).
 
+styerteam.com is the current home of this site. It was formerly published at styermortgage.com, and every styermortgage.com URL permanently redirects to the same path on styerteam.com.
+
 ## Core Paths
 
 - [Home](https://styerteam.com/)
