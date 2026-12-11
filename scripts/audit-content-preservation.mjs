@@ -39,24 +39,32 @@ function files(dir) {
 
 const decode = s => s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;|&lsquo;/g, "'")
   .replace(/&quot;|&ldquo;|&rdquo;/g, '"').replace(/&mdash;|&ndash;/g, '-').replace(/&[a-z0-9#]+;/gi, ' ');
+const norm = s => s.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
 const text = s => decode(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
 function snapshot(html) {
+  // Comments, scripts and templates are invisible to visitors, so they never count as content.
   const body = (html.match(/<body[\s\S]*<\/body>/i) || [html])[0]
+    .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<(script|style|noscript|svg|template)[\s\S]*?<\/\1>/gi, ' ');
+  const visible = norm(text(body));
   const words = text(body).split(' ').filter(Boolean).length;
   const headings = [...body.matchAll(/<h([1-3])[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => `h${m[1]}: ${text(m[2])}`).filter(h => h.length > 4);
   const faqs = [];
   const walk = v => {
     if (!v || typeof v !== 'object') return;
     if (Array.isArray(v)) return v.forEach(walk);
-    if (v['@type'] === 'Question' && v.name) faqs.push(text(v.name));
+    // Only FAQs a visitor can actually read count: the question must be in the JSON-LD AND on the page.
+    if (v['@type'] === 'Question' && v.name && visible.includes(norm(text(v.name)))) faqs.push(text(v.name));
     Object.values(v).forEach(walk);
   };
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     try { walk(JSON.parse(m[1])); } catch { /* audit:schema owns malformed JSON-LD */ }
   }
-  const links = [...body.matchAll(/<a\b[^>]*href=["']([^"'#?]+)/gi)].map(m => m[1].trim())
+  // Same-page anchors (href="#section") count too: section menus and in-page CTAs.
+  const links = [...body.matchAll(/<a\b[^>]*href=["']([^"'?]+)/gi)]
+    .map(m => { const [p, frag] = m[1].trim().split('#'); return p || (frag ? '#' + frag : ''); })
+    .filter(Boolean)
     .filter(h => !/^(mailto:|tel:|javascript:|sms:)/i.test(h))
     .filter(h => !/^https?:\/\//i.test(h) || /^https?:\/\/(www\.)?styerteam\.com/i.test(h))
     .map(h => h.replace(/^https?:\/\/(www\.)?styerteam\.com/i, '') || '/');

@@ -33,6 +33,8 @@
    "Can 1099 income and wages be combined?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -103,6 +105,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -220,6 +223,17 @@
    "How is Adam different from a bank or big lender?"
   ],
   "links": [
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#guide-section-7",
+   "#guide-section-8",
+   "#guide-section-9",
+   "#main",
+   "#testimonials",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -278,7 +292,7 @@
   ]
  },
  "asset-depletion-calculator.html": {
-  "words": 1522,
+  "words": 1500,
   "headings": [
    "h1: Turn Assets Into a Mortgage Planning Number",
    "h2: Asset Utilization Income Calculator",
@@ -300,6 +314,8 @@
   ],
   "faqs": [],
   "links": [
+   "#adc-calculator",
+   "#adc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -403,6 +419,8 @@
    "Is an asset utilization loan the same as a traditional Jumbo loan?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -487,6 +505,16 @@
   ],
   "faqs": [],
   "links": [
+   "#area-checklists",
+   "#builder-offers",
+   "#guide-all-service-areas",
+   "#liberty-hill",
+   "#local-areas",
+   "#main",
+   "#marble-falls",
+   "#monthly-cost",
+   "#quick-options",
+   "#taylor",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -569,6 +597,15 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-areas-to-compare",
+   "#guide-home-prices",
+   "#guide-inventory-and-competition",
+   "#guide-july-2026-austin-metro-snapshot",
+   "#guide-mortgage-rates-and-affordability",
+   "#guide-practical-advice-for-2026-buyers",
+   "#guide-related-articles",
+   "#guide-section-8",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -673,6 +710,17 @@
    "Can a mortgage broker get me a lower rate than my bank?"
   ],
   "links": [
+   "#guide-section-1",
+   "#guide-section-10",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#guide-section-7",
+   "#guide-section-8",
+   "#guide-section-9",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -760,6 +808,8 @@
   ],
   "faqs": [],
   "links": [
+   "#bsc-calculator",
+   "#bsc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -859,6 +909,8 @@
    "What happens if a bank statement is missing?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -943,6 +995,13 @@
    "How is Tesla's Gigafactory impacting the Bastrop market?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-bastrop-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-bastrop-tx-buyers",
+   "#guide-what-loan-options-are-available-for-bastrop-tx-home-buyers",
+   "#guide-why-should-bastrop-tx-buyers-work-with-an-independent-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -1033,6 +1092,13 @@
    "How much is title insurance on a $1 million Bee Cave home?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-bee-cave-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-bee-cave-tx-buyers",
+   "#guide-what-loan-options-are-available-for-bee-cave-tx-home-buyers",
+   "#guide-why-should-bee-cave-tx-buyers-work-with-an-independent-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -1187,6 +1253,19 @@
   ],
   "faqs": [],
   "links": [
+   "#featured-articles",
+   "#full-archive",
+   "#topic-adam-s-perspective",
+   "#topic-assets-and-jumbo",
+   "#topic-browsing",
+   "#topic-buy-before-you-sell",
+   "#topic-buying-a-home",
+   "#topic-comparing-offers",
+   "#topic-investment-property",
+   "#topic-market-updates",
+   "#topic-refinancing-and-equity",
+   "#topic-self-employed",
+   "#topic-va-and-military-buyers",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -1338,6 +1417,11 @@
    "Is there a perfect moment to lock a mortgage rate?"
   ],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#b4-section-3",
+   "#guide-frequently-asked-questions",
+   "#main",
    "../blog.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -1416,6 +1500,13 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-section-6",
+   "#guide-the-car-is-fine-by-the-way",
+   "#guide-the-difference-between-carrying-and-handling",
+   "#guide-what-i-was-actually-stressed-about",
+   "#guide-what-surrender-actually-looks-like",
+   "#guide-why-this-matters-if-you-re-feeling-financial-pressure",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -1487,6 +1578,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../blog.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -1567,6 +1660,12 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-faq-austin-mortgage-rates-march-2026",
+   "#guide-section-5",
+   "#guide-should-you-lock-now-or-wait",
+   "#guide-what-s-driving-rates-right-now",
+   "#guide-what-this-means-for-austin-buyers-specifically",
+   "#main",
    "../blog.html",
    "../calculators.html",
    "/",
@@ -1661,6 +1760,17 @@
    "What are the closing costs on a cash-out refinance in Texas?"
   ],
   "links": [
+   "#b4-section-12",
+   "#guide-faq-cash-out-refinance-in-austin-tx",
+   "#guide-how-a-cash-out-refinance-works",
+   "#guide-section-8",
+   "#guide-texas-equity-comparison-guide-section-5",
+   "#guide-texas-has-its-own-rules",
+   "#guide-the-process-what-to-expect",
+   "#guide-what-it-costs-right-now",
+   "#guide-when-a-cash-out-refi-makes-sense",
+   "#guide-when-i-tell-clients-to-wait",
+   "#main",
    "../blog.html",
    "../calculators.html",
    "/",
@@ -1756,6 +1866,14 @@
    "Are Texas down payment assistance programs free money?"
   ],
   "links": [
+   "#guide-faq-2026-texas-down-payment-assistance-programs",
+   "#guide-how-the-math-works-on-a-real-austin-purchase",
+   "#guide-local-programs-in-austin",
+   "#guide-section-7",
+   "#guide-the-two-main-texas-dpa-programs",
+   "#guide-what-to-do-right-now",
+   "#guide-who-qualifies-in-2026",
+   "#main",
    "../blog.html",
    "../first-time-home-buyer.html",
    "../resources/detailed-guides/austin-down-payment-assistance.html",
@@ -1859,6 +1977,19 @@
    "What are the FHA loan limits in Austin TX?"
   ],
   "links": [
+   "#b4-section-11",
+   "#guide-how-to-decide-the-3-question-test",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-side-by-side-comparison",
+   "#guide-the-hybrid-path-fha-to-conventional-refi",
+   "#guide-the-mortgage-insurance-problem-with-fha",
+   "#guide-what-austin-buyers-specifically-should-know",
+   "#guide-what-makes-these-loans-different",
+   "#guide-when-conventional-wins",
+   "#guide-when-fha-wins",
+   "#main",
+   "#preserved-loans-conventional-21-guide-section-4",
    "../blog.html",
    "../first-time-home-buyer.html",
    "../loans/fha.html",
@@ -1957,6 +2088,16 @@
    "Can I get pre-qualified before I find a house?"
   ],
   "links": [
+   "#guide-does-a-pre-approval-hurt-your-credit-score",
+   "#guide-faq-mortgage-pre-approval-timeline",
+   "#guide-how-long-is-pre-approval-valid",
+   "#guide-how-to-get-started-today",
+   "#guide-pre-qualification-vs-pre-approval-know-the-difference",
+   "#guide-section-9",
+   "#guide-the-short-answer-same-day-if-you-re-ready",
+   "#guide-what-you-need-to-have-ready",
+   "#guide-why-get-pre-approved-before-you-start-looking",
+   "#main",
    "../blog.html",
    "../first-time-home-buyer.html",
    "../mortgage-pre-approval-austin.html",
@@ -2056,6 +2197,17 @@
    "What is a Certificate of Eligibility (COE) and how do I get one?"
   ],
   "links": [
+   "#guide-discharge-status",
+   "#guide-faq-va-loan-eligibility-in-texas",
+   "#guide-how-to-get-started",
+   "#guide-section-9",
+   "#guide-the-certificate-of-eligibility-coe",
+   "#guide-using-your-va-loan-benefit-in-austin-tx",
+   "#guide-va-entitlement-what-it-means-for-your-loan",
+   "#guide-what-the-va-loan-benefit-gets-you",
+   "#guide-who-qualifies-service-requirements",
+   "#main",
+   "#preserved-loans-va-23-guide-section-3",
    "../blog.html",
    "../loans/va.html",
    "/",
@@ -2155,6 +2307,17 @@
    "Can I combine multiple first-time buyer programs in Texas?"
   ],
   "links": [
+   "#guide-city-of-austin-dpa-american-dream-program",
+   "#guide-how-to-stack-these-programs",
+   "#guide-mortgage-credit-certificate-mcc-the-tax-credit-most-buyers-skip",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-tdhca-my-first-texas-home",
+   "#guide-the-first-time-buyer-definition-it-s-not-what-you-think",
+   "#guide-the-two-state-agencies-running-these-programs",
+   "#guide-tsahc-home-sweet-texas-homes-for-texas-heroes",
+   "#guide-what-to-do-next",
+   "#main",
    "../blog/2026-03-27-down-payment-assistance-texas-2026.html",
    "../contact.html",
    "../first-time-home-buyer.html",
@@ -2239,6 +2402,10 @@
    "How should buyers decide on timing when rates move day to day?"
   ],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#guide-frequently-asked-questions",
+   "#main",
    "../blog.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -2334,6 +2501,16 @@
    "How do DSCR rates compare to conventional investment loans right now?"
   ],
   "links": [
+   "#guide-current-dscr-requirements-in-texas-2026",
+   "#guide-dscr-in-austin-s-2026-rental-market",
+   "#guide-dscr-vs-conventional-investment-loan-side-by-side",
+   "#guide-faq-how-dscr-loans-work-in-austin-tx",
+   "#guide-how-to-get-started",
+   "#guide-section-9",
+   "#guide-the-prepayment-penalty-don-t-skip-this-part",
+   "#guide-what-dscr-means-and-how-it-s-calculated",
+   "#guide-who-dscr-loans-are-built-for",
+   "#main",
    "../blog.html",
    "../dscr-loans-texas.html",
    "../investor-loans.html",
@@ -2435,6 +2612,15 @@
    "What red flags should I watch for when choosing a mortgage lender?"
   ],
   "links": [
+   "#guide-broker-vs-bank-the-honest-comparison",
+   "#guide-faq-choosing-a-mortgage-lender-in-austin-tx",
+   "#guide-five-questions-to-ask-every-lender",
+   "#guide-section-8",
+   "#guide-step-1-understand-the-type-of-lender-you-re-talking-to",
+   "#guide-the-rate-isn-t-everything-but-it-matters",
+   "#guide-the-right-move",
+   "#guide-what-to-watch-for-red-flags",
+   "#main",
    "../blog.html",
    "../mortgage-broker-vs-bank.html",
    "../products.html",
@@ -2521,6 +2707,15 @@
    "Should I get pre-qualified before I start looking?"
   ],
   "links": [
+   "#guide-austin-metro-february-2026",
+   "#guide-bottom-line",
+   "#guide-city-of-austin-the-details",
+   "#guide-frequently-asked-questions",
+   "#guide-section-7",
+   "#guide-the-real-numbers-what-s-happening-in-austin-right-now",
+   "#guide-what-this-means-if-you-re-buying",
+   "#guide-what-to-watch-this-spring",
+   "#main",
    "../blog.html",
    "../calculators.html",
    "../contact.html",
@@ -2613,6 +2808,16 @@
    "What should I do before applying for a self-employed mortgage?"
   ],
   "links": [
+   "#guide-conventional-vs-bank-statement-side-by-side",
+   "#guide-frequently-asked-questions",
+   "#guide-how-i-work-with-self-employed-buyers",
+   "#guide-how-should-i-prepare-before-applying-for-a-mortgage",
+   "#guide-section-8",
+   "#guide-what-are-my-loan-options-as-a-self-employed-borrower",
+   "#guide-what-do-lenders-look-at-for-self-employed-borrowers",
+   "#guide-what-documents-do-i-need-for-a-self-employed-mortgage",
+   "#guide-why-do-tax-write-offs-hurt-my-mortgage-qualification",
+   "#main",
    "../blog.html",
    "../contact.html",
    "../self-employed-mortgage-austin.html",
@@ -2704,6 +2909,20 @@
    "What should I check before making an offer on a condo?"
   ],
   "links": [
+   "#b4-section-11",
+   "#b4-section-12",
+   "#guide-are-condo-mortgage-rates-higher-in-austin-tx",
+   "#guide-can-you-use-fha-to-buy-a-condo-in-austin-tx",
+   "#guide-frequently-asked-questions",
+   "#guide-how-much-do-i-need-to-put-down-on-a-condo-in-austin-tx",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-what-about-va-loans-for-condos-in-austin",
+   "#guide-what-does-warrantable-actually-mean",
+   "#guide-what-is-a-condo-questionnaire-and-why-does-it-matter",
+   "#guide-what-is-a-non-warrantable-condo",
+   "#guide-what-should-you-check-before-making-an-offer-on-an-austin-condo",
+   "#main",
    "../blog.html",
    "../calculators.html",
    "../contact.html",
@@ -2791,6 +3010,15 @@
    "What was the national 30-year mortgage-rate benchmark at the end of April 2026?"
   ],
   "links": [
+   "#guide-april-2026-austin-metro-housing-data",
+   "#guide-austin-housing-market-faq-april-2026",
+   "#guide-city-and-county-context",
+   "#guide-compare-your-austin-buying-options",
+   "#guide-mortgage-rate-context-for-april-2026",
+   "#guide-section-8",
+   "#guide-what-buyers-could-evaluate-in-that-market",
+   "#guide-what-changed-from-april-2025",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -2888,6 +3116,17 @@
    "How long does it take to gather mortgage documents?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-what-are-the-5-things-that-slow-down-a-mortgage-closing",
+   "#guide-what-documents-do-dscr-and-investment-property-borrowers-need",
+   "#guide-what-documents-do-fha-loan-borrowers-need",
+   "#guide-what-documents-do-self-employed-borrowers-need-for-a-mortgage",
+   "#guide-what-documents-do-va-loan-borrowers-need",
+   "#guide-what-documents-do-w-2-employees-need-for-a-mortgage",
+   "#guide-what-s-the-fastest-way-to-get-pre-approved-for-a-mortgage-in-austin-tx",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -2984,6 +3223,17 @@
    "Can FHA be used for investment properties in Texas?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-how-does-fha-mortgage-insurance-work-in-2026",
+   "#guide-how-much-down-payment-does-an-fha-loan-require",
+   "#guide-section-8",
+   "#guide-section-9",
+   "#guide-what-are-the-fha-loan-limits-for-texas-in-2026",
+   "#guide-what-credit-score-do-you-need-for-an-fha-loan-in-texas",
+   "#guide-what-does-an-fha-appraisal-actually-look-for",
+   "#guide-who-actually-makes-sense-for-fha",
+   "#main",
+   "#preserved-loans-fha-22-guide-section-3",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3074,6 +3324,16 @@
    "Can I refinance if my home value dropped since I bought it?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-how-do-i-know-if-i-ll-stay-long-enough-for-the-refi-to-pay-off",
+   "#guide-section-8",
+   "#guide-section-9",
+   "#guide-what-is-the-break-even-point-on-a-refinance",
+   "#guide-what-rate-drop-do-i-need-to-make-a-refinance-worth-it",
+   "#guide-what-s-the-refinance-process-in-austin-actually-like",
+   "#guide-when-does-a-cash-out-refinance-make-sense",
+   "#guide-when-should-i-wait-instead-of-refinancing-now",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3160,6 +3420,16 @@
    "How should I decide whether to buy now or wait?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-homeowners-are-sitting-on-massive-equity",
+   "#guide-section-8",
+   "#guide-the-lock-in-effect-why-nobody-s-selling",
+   "#guide-there-is-a-group-that-is-actually-in-pain",
+   "#guide-this-is-not-2008-stop-comparing-them",
+   "#guide-what-the-experts-are-actually-calling-this",
+   "#guide-what-this-actually-means-if-you-re-thinking-about-buying",
+   "#guide-yes-the-market-is-slow-that-part-s-real",
+   "#main",
    "../blog.html",
    "../contact.html",
    "/",
@@ -3249,6 +3519,17 @@
    "What documents do I need for a physician mortgage?"
   ],
   "links": [
+   "#guide-conventional-vs-physician-loan-side-by-side",
+   "#guide-frequently-asked-questions",
+   "#guide-how-i-work-with-doctors",
+   "#guide-problem-one-the-job-hasn-t-started-yet",
+   "#guide-problem-two-the-student-debt",
+   "#guide-section-9",
+   "#guide-what-is-a-physician-mortgage-loan",
+   "#guide-what-you-ll-need",
+   "#guide-when-a-physician-loan-is-the-wrong-call",
+   "#guide-who-actually-qualifies",
+   "#main",
    "../1099-only-mortgage-texas.html",
    "../blog.html",
    "../contact.html",
@@ -3351,6 +3632,18 @@
    "What's the down payment on a DSCR Airbnb loan?"
   ],
   "links": [
+   "#guide-financing-a-texas-airbnb",
+   "#guide-frequently-asked-questions",
+   "#guide-how-dscr-str-fits-into-the-broader-investor-stack",
+   "#guide-how-lenders-actually-calculate-str-income",
+   "#guide-texas-str-ordinances-what-has-to-be-true-before-you-close",
+   "#guide-the-core-problem-long-term-rent-vs-str-revenue",
+   "#guide-what-i-need-to-quote-a-real-str-deal",
+   "#guide-what-the-down-payment-and-reserves-look-like",
+   "#main",
+   "#preserved-dscr-loans-dripping-springs-18-guide-section-3",
+   "#preserved-dscr-loans-dripping-springs-19-guide-section-6",
+   "#preserved-dscr-loans-fredericksburg-tx-20-guide-section-5",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3444,6 +3737,16 @@
    "Are reserves and prepayment terms included?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-ltv-caps-and-where-the-best-rates-live",
+   "#guide-seasoning-the-step-that-kills-most-brrrr-deals",
+   "#guide-section-8",
+   "#guide-what-a-dscr-cash-out-refinance-actually-does",
+   "#guide-what-i-need-to-run-real-numbers-on-your-deal",
+   "#guide-why-dscr-beats-conventional-for-most-brrrr-investors",
+   "#guide-why-texas-a6-doesn-t-apply-to-a-rental-cash-out",
+   "#main",
+   "#preserved-dscr-cash-out-refinance-texas-17-guide-section-3",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3533,6 +3836,16 @@
    "Is buying before selling a good idea in the Austin market?"
   ],
   "links": [
+   "#guide-bridge-financing-tapping-equity-before-the-sale",
+   "#guide-contingency-strategy-making-a-stronger-offer",
+   "#guide-frequently-asked-questions",
+   "#guide-how-i-help-you-pick",
+   "#guide-is-buying-before-selling-right-for-you",
+   "#guide-section-8",
+   "#guide-the-pending-sale-rule-how-to-get-your-old-payment-out-of-the-math",
+   "#guide-why-buying-before-selling-feels-impossible",
+   "#main",
+   "#preserved-buy-before-you-sell-austin-11-solutions-title",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3633,6 +3946,22 @@
    "When should a Texas investor choose conventional over DSCR?"
   ],
   "links": [
+   "#b4-section-10",
+   "#b4-section-11",
+   "#b4-section-9",
+   "#guide-frequently-asked-questions",
+   "#guide-how-much-do-i-have-to-put-down",
+   "#guide-section-9",
+   "#guide-so-which-one-do-you-pick",
+   "#guide-speed-and-the-tax-return-problem",
+   "#guide-the-property-count-ceiling-nobody-warns-you-about",
+   "#guide-what-about-titling-in-an-llc",
+   "#guide-what-does-each-loan-actually-qualify-on",
+   "#guide-which-one-is-cheaper",
+   "#main",
+   "#preserved-dscr-loan-austin-tx-16-guide-section-3",
+   "#preserved-dscr-loans-texas-15-guide-section-5",
+   "#preserved-loans-investment-25-guide-section-3",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3723,6 +4052,15 @@
    "What is the mortgage rate forecast for the rest of 2026?"
   ],
   "links": [
+   "#guide-final-thoughts",
+   "#guide-frequently-asked-questions",
+   "#guide-my-current-outlook",
+   "#guide-stop-timing-the-market-run-the-numbers",
+   "#guide-the-good-news-the-iran-peace-agreement",
+   "#guide-what-buyers-should-do",
+   "#guide-what-this-means-for-mortgage-rates",
+   "#guide-why-rates-moved-higher-again",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3816,6 +4154,20 @@
    "Do DSCR loans check my personal income or DTI?"
   ],
   "links": [
+   "#b4-section-11",
+   "#b4-section-12",
+   "#b4-section-13",
+   "#guide-cash-reserves",
+   "#guide-credit-score-requirements",
+   "#guide-down-payment-and-ltv",
+   "#guide-llc-titling-a-real-dscr-advantage",
+   "#guide-property-type-and-occupancy",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-the-dscr-ratio-the-number-the-whole-loan-rests-on",
+   "#guide-what-is-a-dscr-loan-and-why-the-rules-are-different",
+   "#guide-what-you-do-not-need",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3907,6 +4259,17 @@
    "When does a sub-1.0 DSCR deal actually make sense?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-how-i-structure-these-in-texas",
+   "#guide-low-dscr-vs-no-ratio-vs-no-dscr-the-tiers",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-the-conventional-baseline-these-loans-replace",
+   "#guide-what-dscr-under-1-0-actually-means",
+   "#guide-what-you-give-up",
+   "#guide-when-a-sub-1-0-deal-actually-pencils",
+   "#guide-why-these-loans-can-exist-at-all",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -3997,6 +4360,16 @@
    "Is a bank statement loan better than a conventional loan?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-is-this-legal-or-is-it-a-no-doc-loan",
+   "#guide-section-9",
+   "#guide-self-employed-and-tired-of-hearing-no",
+   "#guide-the-honest-tradeoffs",
+   "#guide-what-a-bank-statement-loan-actually-is",
+   "#guide-what-you-ll-actually-need-to-qualify",
+   "#guide-when-a-bank-statement-loan-is-the-right-call",
+   "#guide-why-your-tax-returns-work-against-you",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4102,6 +4475,24 @@
    "What if my tax returns don't show enough income to qualify?"
   ],
   "links": [
+   "#b4-section-15",
+   "#b4-section-16",
+   "#guide-1099-calculation-guide-section-4",
+   "#guide-1099-documentation-comparison-guide-section-5",
+   "#guide-declining-income-the-rule-nobody-reads-until-it-bites",
+   "#guide-frequently-asked-questions",
+   "#guide-k-1s-and-corporations-same-idea-more-layers",
+   "#guide-p-and-l-rules-guide-section-3",
+   "#guide-start-with-the-right-number-net-not-gross",
+   "#guide-the-add-backs-what-you-get-credit-for",
+   "#guide-the-two-year-average-and-the-one-exception-worth-knowing",
+   "#guide-want-the-underwriter-s-math-on-your-returns",
+   "#guide-when-the-math-comes-up-short-two-real-options",
+   "#main",
+   "#preserved-bank-statement-loans-1-guide-section-3",
+   "#preserved-bank-statement-loans-2-guide-section-5",
+   "#preserved-k1-income-mortgage-austin-3-guide-section-2",
+   "#preserved-mortgage-for-business-owners-austin-4-guide-section-2",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4189,6 +4580,16 @@
    "Can an expired ITIN hold up a closing?"
   ],
   "links": [
+   "#guide-first-what-an-itin-actually-is",
+   "#guide-frequently-asked-questions",
+   "#guide-if-your-income-is-also-complicated",
+   "#guide-section-9",
+   "#guide-so-what-actually-gates-the-file",
+   "#guide-the-expiration-trap",
+   "#guide-the-thing-most-itin-articles-get-wrong",
+   "#guide-what-to-have-ready",
+   "#guide-when-a-portfolio-itin-program-is-the-right-answer",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4273,6 +4674,14 @@
    "Who is a good fit for an asset depletion loan?"
   ],
   "links": [
+   "#guide-asset-income-calculation-guide-section-4",
+   "#guide-frequently-asked-questions",
+   "#guide-have-assets-but-no-paycheck-right-now",
+   "#guide-how-this-file-came-together",
+   "#guide-the-borrower",
+   "#guide-what-an-asset-depletion-loan-actually-does",
+   "#guide-who-else-this-helps",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4363,6 +4772,14 @@
    "Should I wait for mortgage rates to fall?"
   ],
   "links": [
+   "#guide-austin-home-prices-what-does-the-latest-mls-report-show",
+   "#guide-austin-housing-market-faq-august-2026",
+   "#guide-is-austin-a-buyer-s-market-or-a-seller-s-market",
+   "#guide-section-7",
+   "#guide-what-are-mortgage-rates-in-austin-right-now",
+   "#guide-what-does-the-august-market-mean-for-austin-buyers",
+   "#guide-what-does-the-august-market-mean-for-austin-sellers",
+   "#main",
    "../blog.html",
    "../contact.html",
    "/",
@@ -4452,6 +4869,17 @@
    "How much do I need in reserves for a jumbo loan?"
   ],
   "links": [
+   "#guide-austin-texas-underwriting-nuance",
+   "#guide-frequently-asked-questions",
+   "#guide-most-austin-buyers-never-touch-this-line",
+   "#guide-reserves-the-requirement-nobody-warns-you-about",
+   "#guide-section-9",
+   "#guide-the-floor-that-doesn-t-move-ability-to-repay",
+   "#guide-the-line-in-austin-is-832-750-and-there-s-nothing-in-between",
+   "#guide-what-to-do-before-you-shop",
+   "#guide-where-self-employed-files-actually-stall",
+   "#guide-why-jumbo-underwriting-feels-different",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4534,6 +4962,12 @@
    "Do rental properties make it harder to qualify?"
   ],
   "links": [
+   "#guide-assets-but-no-traditional-paycheck",
+   "#guide-frequently-asked-questions",
+   "#guide-looking-at-the-complete-financial-picture",
+   "#guide-the-property-tax-issue",
+   "#guide-using-assets-as-qualifying-income",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4618,6 +5052,15 @@
    "Do DSCR loans qualify off my personal income?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-income-that-doesn-t-fit-a-box",
+   "#guide-so-what-is-non-qm-then",
+   "#guide-the-dscr-example-because-it-s-the-clearest-illustration",
+   "#guide-the-non-qm-paths-that-actually-exist",
+   "#guide-the-real-talk-non-qm-isn-t-a-consolation-prize",
+   "#guide-what-qualified-mortgage-actually-means",
+   "#guide-why-your-bank-said-no-even-though-you-re-fine",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4723,6 +5166,27 @@
    "Is seller financing safer or easier than a mortgage?"
   ],
   "links": [
+   "#b4-section-11",
+   "#b4-section-12",
+   "#b4-section-13",
+   "#b4-section-14",
+   "#b4-section-15",
+   "#b4-section-16",
+   "#b4-section-17",
+   "#b4-section-18",
+   "#b4-section-19",
+   "#b4-section-20",
+   "#guide-can-you-buy-from-your-landlord-without-a-real-estate-agent",
+   "#guide-can-your-rent-or-security-deposit-become-the-down-payment",
+   "#guide-do-you-still-need-an-inspection-when-you-already-live-there",
+   "#guide-how-do-earnest-money-and-the-option-period-work",
+   "#guide-how-do-you-negotiate-a-price-with-your-landlord",
+   "#guide-how-should-you-decide-on-the-purchase-price",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-start-with-the-financing-before-you-agree-on-the-contract",
+   "#guide-what-seller-disclosures-apply",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4801,6 +5265,9 @@
    "What should I ask before a cash-out refinance?"
   ],
   "links": [
+   "#b4-section-1",
+   "#guide-frequently-asked-questions",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -4890,6 +5357,17 @@
    "Can homeowners access equity without refinancing their first mortgage?"
   ],
   "links": [
+   "#guide-how-does-the-10-year-treasury-affect-mortgage-rates",
+   "#guide-how-should-realtors-talk-to-buyers-about-rates",
+   "#guide-section-10",
+   "#guide-still-standing-and-better",
+   "#guide-what-is-happening-with-mortgage-rates",
+   "#guide-what-would-make-mortgage-rates-fall",
+   "#guide-where-is-the-business-if-rates-stay-high",
+   "#guide-why-are-mortgage-rates-rising",
+   "#guide-will-high-mortgage-rates-make-home-prices-fall",
+   "#main",
+   "#mortgage-rate-faq",
    "../blog.html",
    "../contact.html",
    "/",
@@ -4988,6 +5466,18 @@
    "Can I refinance a DSCR loan held in an LLC into a conventional loan?"
   ],
   "links": [
+   "#guide-does-a-non-qm-loan-have-a-prepayment-penalty",
+   "#guide-does-texas-law-change-anything",
+   "#guide-frequently-asked-questions",
+   "#guide-how-long-do-i-have-to-wait-to-refinance",
+   "#guide-section-10",
+   "#guide-should-you-refinance-out-at-all",
+   "#guide-want-to-know-if-your-current-loan-has-a-way-out",
+   "#guide-what-has-to-change-to-refinance-into-a-conventional-loan",
+   "#guide-what-if-the-property-is-in-an-llc",
+   "#guide-what-should-you-ask-before-you-close-a-non-qm-loan",
+   "#guide-why-do-people-use-non-qm-loans-in-the-first-place",
+   "#main",
    "../blog.html",
    "../contact.html",
    "/",
@@ -5068,10 +5558,14 @@
   "faqs": [
    "Did mortgage rates drop after the 2026 midterm elections?",
    "What was the median home price in Austin in September 2026?",
-   "Can Austin-area buyers negotiate seller credits right now?",
-   "Should I refinance after this week's rate drop?"
+   "Can Austin-area buyers negotiate seller credits right now?"
   ],
   "links": [
+   "#austin",
+   "#faq",
+   "#main",
+   "#offer",
+   "#rates",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5157,6 +5651,16 @@
    "Can I refinance into a conventional loan later?"
   ],
   "links": [
+   "#guide-frequently-asked-questions",
+   "#guide-next-step",
+   "#guide-section-10",
+   "#guide-should-you-stop-writing-things-off-so-you-can-qualify",
+   "#guide-what-are-the-other-ways-to-show-income",
+   "#guide-what-should-you-gather-before-you-talk-to-a-lender",
+   "#guide-when-is-a-conventional-loan-still-the-better-fit",
+   "#guide-who-helps-self-employed-borrowers-with-low-taxable-income-in-austin",
+   "#guide-why-do-write-offs-lower-the-income-a-lender-can-count",
+   "#main",
    "../blog.html",
    "../contact.html",
    "/",
@@ -5241,6 +5745,7 @@
    "Can I pay extra principal to get rid of PMI sooner?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5323,6 +5828,15 @@
    "Should I choose the mortgage with the lowest APR?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-do-points-and-credits-affect-apr",
+   "#guide-section-8",
+   "#guide-what-is-the-difference-between-apr-and-interest-rate",
+   "#guide-what-s-a-better-way-to-compare-mortgage-cost",
+   "#guide-when-should-i-use-apr-to-compare",
+   "#guide-why-is-apr-sometimes-misleading",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5408,6 +5922,16 @@
    "How do I get a lender to lower their fees?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-do-you-actually-negotiate-mortgage-fees",
+   "#guide-primary-sources",
+   "#guide-section-8",
+   "#guide-what-if-your-lender-won-t-negotiate",
+   "#guide-which-fees-are-fixed",
+   "#guide-which-mortgage-fees-can-you-negotiate",
+   "#guide-why-does-a-mortgage-broker-already-have-lower-fees",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5489,6 +6013,7 @@
    "Should I buy now if I plan to refinance later?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5575,6 +6100,16 @@
    "Will switching lenders delay my closing?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-does-a-mortgage-broker-make-switching-easier",
+   "#guide-is-it-legal-to-switch-lenders-after-going-under-contract",
+   "#guide-section-9",
+   "#guide-what-do-i-need-to-switch",
+   "#guide-what-s-the-timeline-for-switching-lenders-in-texas",
+   "#guide-when-does-it-make-sense-to-switch",
+   "#guide-will-switching-delay-my-closing",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -5662,6 +6197,16 @@
    "Can a mortgage broker replace getting multiple quotes?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-does-shopping-for-rates-hurt-my-credit-score",
+   "#guide-frequently-asked-questions",
+   "#guide-section-9",
+   "#guide-the-fastest-way-to-know-if-your-rate-is-good",
+   "#guide-what-does-the-research-say",
+   "#guide-what-s-the-difference-between-shopping-rate-and-shopping-lenders",
+   "#guide-why-do-most-buyers-only-get-one-quote",
+   "#guide-why-one-quote-from-a-broker-may-beat-five-from-banks",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -5749,6 +6294,16 @@
    "How do I know which mortgage offer is actually cheaper?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-do-i-calculate-which-loan-is-actually-cheaper",
+   "#guide-section-9",
+   "#guide-should-i-compare-rate-or-apr",
+   "#guide-what-about-points-and-lender-credits",
+   "#guide-what-fees-should-i-actually-compare",
+   "#guide-what-is-a-loan-estimate-and-where-do-i-find-the-key-numbers",
+   "#guide-when-does-the-lower-rate-actually-cost-more",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -5836,6 +6391,16 @@
    "How do I compare Loan Estimates from different lenders?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-page-1-the-summary-rate-payment-and-cash-to-close",
+   "#guide-page-2-the-fee-breakdown-where-lenders-make-their-money",
+   "#guide-page-3-the-comparison-tools-5-year-cost-and-apr",
+   "#guide-section-9",
+   "#guide-what-is-a-loan-estimate",
+   "#guide-what-should-you-do-after-you-read-your-loan-estimate",
+   "#guide-where-do-lenders-hide-extra-costs",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -5923,6 +6488,16 @@
    "Should I pay points to get a lower mortgage rate?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-fees-change-the-math",
+   "#guide-how-lenders-use-this-to-their-advantage",
+   "#guide-section-9",
+   "#guide-the-breakeven-calculation-you-should-always-run",
+   "#guide-the-right-question-to-ask",
+   "#guide-what-about-points",
+   "#guide-why-do-buyers-fixate-on-the-rate",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6009,6 +6584,16 @@
    "What's a correspondent lender, and why does it matter?"
   ],
   "links": [
+   "#guide-compare-your-rate",
+   "#guide-frequently-asked-questions",
+   "#guide-how-do-you-decide-between-an-online-local-or-correspondent-lender",
+   "#guide-section-9",
+   "#guide-the-third-option-a-correspondent-lender-what-i-actually-am",
+   "#guide-what-are-the-advantages-of-a-local-lender",
+   "#guide-what-are-the-advantages-of-an-online-mortgage-lender",
+   "#guide-what-most-buyers-don-t-know-about-online-rates",
+   "#guide-why-austin-buyers-specifically-need-local-knowledge",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -6094,10 +6679,10 @@
    "Can I get a mortgage after being denied by another lender?",
    "Can I qualify for a mortgage without using my tax returns?",
    "Will a mortgage denial hurt my credit score?",
-   "Can I get a mortgage if I'm self-employed and write off most of my income?",
    "How soon can I apply for a mortgage after being denied?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6178,6 +6763,7 @@
    "What if I own part of the company issuing my W-2?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6263,6 +6849,16 @@
    "How late in the process can I switch mortgage lenders?"
   ],
   "links": [
+   "#guide-can-you-switch-lenders-without-delaying-closing",
+   "#guide-compare-your-rate",
+   "#guide-does-a-new-application-take-a-long-time",
+   "#guide-frequently-asked-questions",
+   "#guide-how-does-a-broker-speed-up-the-process",
+   "#guide-section-9",
+   "#guide-what-about-the-3-day-closing-disclosure-rule",
+   "#guide-what-s-the-1-thing-that-causes-delays",
+   "#guide-when-is-it-too-late-to-switch",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -6351,6 +6947,17 @@
    "How do discount points affect my mortgage cost?"
   ],
   "links": [
+   "#guide-are-origination-charges-the-biggest-variable-in-loan-cost",
+   "#guide-closing-timeline-and-communication",
+   "#guide-discount-points-vs-lender-credits",
+   "#guide-escrow-reserves-and-prepaid-items",
+   "#guide-frequently-asked-questions",
+   "#guide-how-to-actually-compare-two-loan-estimates",
+   "#guide-rate-lock-period-and-extension-fees",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-why-the-interest-rate-alone-is-misleading",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6427,6 +7034,9 @@
   ],
   "faqs": [],
   "links": [
+   "#local-planning-guide",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6529,6 +7139,8 @@
    "Can self-employed borrowers use a Buy Before You Sell strategy?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6604,6 +7216,7 @@
   ],
   "faqs": [],
   "links": [
+   "#calc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6679,6 +7292,7 @@
   ],
   "faqs": [],
   "links": [
+   "#calc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6756,6 +7370,7 @@
   ],
   "faqs": [],
   "links": [
+   "#calc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6844,6 +7459,7 @@
    "What's the difference between the affordability and payment calculators?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -6928,6 +7544,8 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7019,12 +7637,13 @@
   ],
   "faqs": [
    "What information do I need to submit for a scenario review?",
-   "What happens in the scenario review?",
    "What if my builder is not yet finalized?",
    "Can lot payoff be rolled into the construction loan?",
    "How long does it take to get feedback on my scenario?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7091,6 +7710,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/licensing.html"
   ]
@@ -7108,6 +7728,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7191,6 +7812,16 @@
    "Do you also help first-time buyers and conventional borrowers in Dallas?"
   ],
   "links": [
+   "#faq",
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#income",
+   "#local-planning",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7267,6 +7898,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7325,9 +7957,28 @@
   ]
  },
  "dscr-calculator.html": {
-  "words": 204,
+  "words": 1274,
   "headings": [
-   "h1: Run the DSCR Math Before You Write the Offer"
+   "h1: Run the DSCR Math Before You Write the Offer",
+   "h2: DSCR Calculator",
+   "h3: Property & Loan Inputs",
+   "h3: Estimated DSCR",
+   "h3: PITIA Breakdown",
+   "h3: Want Adam to review the real scenario?",
+   "h2: What the DSCR number actually tells you",
+   "h3: Is DSCR below 1.0 bad?",
+   "h3: What numbers actually move the result",
+   "h2: DSCR calculator FAQ",
+   "h3: How does a DSCR calculator work?",
+   "h3: Which interest rate should I enter?",
+   "h3: Is this calculator a loan approval?",
+   "h2: Ready for Adam to review the real scenario?",
+   "h2: Explore the details",
+   "h2: Loans",
+   "h2: Guides",
+   "h2: About & Contact",
+   "h2: Legal",
+   "h2: Areas I serve"
   ],
   "faqs": [
    "How does a DSCR calculator work?",
@@ -7335,6 +7986,8 @@
    "Is this calculator a loan approval?"
   ],
   "links": [
+   "#dscr-calc-main",
+   "#dscr-calculator",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7344,38 +7997,52 @@
    "/bank-statement-calculator.html",
    "/bank-statement-loans.html",
    "/blog.html",
+   "/buda-mortgage-lender.html",
    "/buy-before-you-sell-austin.html",
    "/calculator-payment.html",
    "/calculators.html",
+   "/cedar-park-mortgage-lender.html",
    "/contact.html",
+   "/dripping-springs-mortgage-lender.html",
    "/dscr-calculator.html",
    "/dscr-cash-out-refinance-texas.html",
    "/dscr-loans-texas.html",
    "/first-time-home-buyer.html",
+   "/georgetown-mortgage-lender.html",
+   "/guides.html",
    "/home-equity-loans-texas.html",
+   "/investor-loans.html",
+   "/kyle-mortgage-lender.html",
+   "/licensing.html",
    "/loans/conventional.html",
    "/loans/fha.html",
    "/loans/investment.html",
    "/loans/jumbo.html",
    "/loans/refinance.html",
    "/loans/va.html",
+   "/manor-mortgage-lender.html",
    "/mortgage-case-studies-for-advisors-cpas.html",
    "/mortgage-glossary.html",
    "/mortgage-resources-for-cpas-texas.html",
    "/mortgage-strategies-financial-advisors-texas.html",
+   "/new-braunfels-mortgage-lender.html",
    "/non-qm-loans.html",
    "/one-time-close-construction-loan-texas.html",
    "/p-and-l-mortgage-texas.html",
+   "/privacy.html",
    "/products.html",
    "/realtors.html",
    "/referral-partners-self-employed-clients.html",
    "/resources",
    "/resources/detailed-guides/fixed-vs-adjustable.html",
+   "/resources/detailed-guides/how-to-buy-a-house-in-austin-tx.html",
    "/resources/first-time-buyer-guide",
    "/reverse-mortgage-texas.html",
    "/scenarios.html",
    "/self-employed-mortgage-austin.html",
+   "/terms.html",
    "/testimonials.html",
+   "/texas-complaint-notice.html",
    "/wrap-mortgage-calculator.html"
   ]
  },
@@ -7420,6 +8087,10 @@
    "Are cash-out refinance proceeds from a rental property taxable?"
   ],
   "links": [
+   "#calculator",
+   "#cashout-estimate",
+   "#main-content",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7529,6 +8200,17 @@
    "Can I use a DSCR loan for a cash-out refinance on an existing rental?"
   ],
   "links": [
+   "#example",
+   "#faqs",
+   "#hill-country-dscr",
+   "#how-it-works",
+   "#main-content",
+   "#next-step",
+   "#options",
+   "#quick-start",
+   "#technical-guidelines",
+   "#what-is-dscr",
+   "#who-this-is-for",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7627,6 +8309,9 @@
    "What are the minimum reserves required for a Dripping Springs DSCR loan?"
   ],
   "links": [
+   "#intake-form",
+   "#main-content",
+   "#options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7729,6 +8414,9 @@
    "Can I take title in an LLC for a Fredericksburg investment property?"
   ],
   "links": [
+   "#intake-form",
+   "#main-content",
+   "#options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7852,6 +8540,14 @@
    "What if I want to sell or refinance in a year or two?"
   ],
   "links": [
+   "#central-texas",
+   "#dscr-math",
+   "#dscr-vs-conventional",
+   "#faq",
+   "#main-content",
+   "#next-step",
+   "#options",
+   "#rental-scenarios",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -7950,6 +8646,13 @@
    "Are there new construction options in Elgin TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-elgin-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-elgin-tx-buyers",
+   "#guide-what-loan-options-are-available-for-elgin-tx-home-buyers",
+   "#guide-why-are-austin-area-buyers-moving-to-elgin-tx",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8055,6 +8758,8 @@
    "Should I wait for interest rates to drop before buying my first home?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8152,6 +8857,13 @@
    "Can I build on raw land in Florence TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-florence-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-florence-tx-buyers",
+   "#guide-what-loan-options-are-available-for-florence-tx-home-buyers",
+   "#guide-why-are-homebuyers-choosing-florence-tx-as-their-next-home",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8239,6 +8951,8 @@
   ],
   "faqs": [],
   "links": [
+   "#form-ftb-dpa-guide",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8313,6 +9027,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8393,6 +9108,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8508,6 +9224,9 @@
    "What is the minimum asset balance to qualify?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8603,6 +9322,8 @@
    "Can a Texas home equity loan be closed immediately?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8683,6 +9404,16 @@
   ],
   "faqs": [],
   "links": [
+   "#calculator",
+   "#guide-austin-specific-costs-to-factor-in",
+   "#guide-content",
+   "#guide-how-lenders-calculate-your-maximum",
+   "#guide-related-articles",
+   "#guide-the-comfortable-payment-rule",
+   "#guide-the-difference-between-qualifying-and-affording",
+   "#guide-tips-to-maximize-your-buying-power",
+   "#main-content",
+   "#self-employed-affordability",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8776,6 +9507,15 @@
    "What happens during mortgage preapproval?"
   ],
   "links": [
+   "#guide-compare-hutto-home-loan-options",
+   "#guide-how-do-hutto-property-taxes-and-closing-costs-affect-the-loan",
+   "#guide-how-does-mortgage-preapproval-work-for-a-hutto-home",
+   "#guide-how-should-you-compare-a-builder-affiliated-lender",
+   "#guide-hutto-mortgage-faq",
+   "#guide-section-7",
+   "#guide-what-home-loans-are-available-in-hutto",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8881,6 +9621,8 @@
    "How do I get pre-approved if I'm self-employed?"
   ],
   "links": [
+   "#contact-form",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -8985,6 +9727,8 @@
    "Do you finance properties outside of Austin?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9081,6 +9825,13 @@
    "What first-time buyer programs are available in Jarrell TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-jarrell-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-jarrell-tx-buyers",
+   "#guide-what-loan-options-are-available-for-jarrell-tx-home-buyers",
+   "#guide-why-are-homebuyers-moving-to-jarrell-tx",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9179,6 +9930,9 @@
    "Can I use K-1 income to buy an investment property?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9258,6 +10012,9 @@
   ],
   "faqs": [],
   "links": [
+   "#local-planning-guide",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9343,6 +10100,13 @@
    "Can I get a construction loan for a custom home in Lakeway?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-lakeway-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-lakeway-tx-buyers",
+   "#guide-what-loan-options-are-available-for-lakeway-tx-home-buyers",
+   "#guide-why-should-lakeway-tx-buyers-work-with-an-independent-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9452,6 +10216,15 @@
    "How fast can I get pre-qualified for a Leander TX mortgage?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-process-work-in-leander-tx",
+   "#guide-leander-tx-mortgage-faq",
+   "#guide-section-7",
+   "#guide-what-loan-programs-are-available-for-leander-tx-homebuyers",
+   "#guide-what-should-leander-tx-homebuyers-know-before-buying",
+   "#guide-why-should-leander-tx-homebuyers-use-an-independent-mortgage-broker",
+   "#guide-why-work-with-a-local-leander-tx-mortgage-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9541,6 +10314,13 @@
    "Can I get an acreage loan in Liberty Hill TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-liberty-hill-tx",
+   "#guide-liberty-hill-mortgage-faq",
+   "#guide-section-5",
+   "#guide-what-loan-options-are-available-for-liberty-hill-tx-homebuyers",
+   "#guide-why-should-liberty-hill-buyers-use-an-independent-mortgage-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9615,6 +10395,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9690,6 +10471,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9799,6 +10581,8 @@
    "What happens if construction takes longer than expected?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -9907,6 +10691,8 @@
    "How fast can a Conventional loan close in Austin?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10008,6 +10794,8 @@
    "Should I get an FHA loan or a 3% down Conventional loan?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10112,6 +10900,9 @@
    "Can I finance a short-term rental (Airbnb or VRBO) in Austin or the Hill Country?"
   ],
   "links": [
+   "#main",
+   "#next-step",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10217,6 +11008,8 @@
    "Do Jumbo loans in Austin require two appraisals?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10320,6 +11113,8 @@
    "Is a “no-closing-cost” refinance actually free?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10410,6 +11205,8 @@
    "Does a low household income automatically qualify the borrower?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10512,6 +11309,8 @@
    "Can I use a VA loan to buy a duplex or fourplex in Austin?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10585,6 +11384,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10678,6 +11478,13 @@
    "What are the options for building a custom home in the Marble Falls Hill Country?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-marble-falls-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-marble-falls-tx-buyers",
+   "#guide-what-loan-options-are-available-for-marble-falls-tx-home-buyers",
+   "#guide-why-are-homebuyers-moving-to-marble-falls-tx",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10763,6 +11570,17 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-can-a-mortgage-broker-close-faster-than-a-bank",
+   "#guide-do-mortgage-brokers-get-lower-rates-than-banks",
+   "#guide-do-mortgage-brokers-have-more-loan-options-than-banks",
+   "#guide-how-does-service-and-communication-compare-between-a-broker-and-a-bank",
+   "#guide-section-10",
+   "#guide-section-9",
+   "#guide-what-is-a-bank-or-direct-lender",
+   "#guide-what-is-a-mortgage-broker",
+   "#guide-when-a-bank-might-be-the-right-choice",
+   "#guide-when-a-broker-is-the-better-fit",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10839,6 +11657,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -10941,6 +11760,9 @@
    "Do I need to pay myself a bigger salary from my S-corp to qualify?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11060,6 +11882,22 @@
   ],
   "faqs": [],
   "links": [
+   "#closing-disclosure",
+   "#cltv",
+   "#conventional",
+   "#du",
+   "#fha",
+   "#guide-costs-fees",
+   "#guide-loan-types",
+   "#guide-process-documents",
+   "#guide-qualification-terms",
+   "#guide-questions-talk-to-adam",
+   "#jumbo",
+   "#loan-estimate",
+   "#lp",
+   "#main",
+   "#mip",
+   "#pmi",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11145,6 +11983,7 @@
    "What happens after I get pre-qualified?"
   ],
   "links": [
+   "#main-content",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11238,6 +12077,14 @@
    "Can you help with a property outside Texas?"
   ],
   "links": [
+   "#client-scenario",
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11333,6 +12180,15 @@
    "Can you help with a property outside Texas?"
   ],
   "links": [
+   "#client-scenario",
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#main",
+   "#retirement-income",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11449,6 +12305,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11551,6 +12408,8 @@
    "How do I know which Non-QM loan program is right for me?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11645,6 +12504,8 @@
    "What happens if the builder needs a deposit before the first draw?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11747,6 +12608,8 @@
    "Does my P&L need to include year-to-date results?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11853,6 +12716,16 @@
    "What is the most affordable Pflugerville neighborhood in the Hendrickson High School zone?"
   ],
   "links": [
+   "#fha-example",
+   "#guide-how-to-get-a-mortgage-in-pflugerville-tx",
+   "#guide-pflugerville-tx-mortgage-faq",
+   "#guide-section-7",
+   "#guide-what-loan-programs-are-available-for-pflugerville-tx-homebuyers",
+   "#guide-what-should-pflugerville-tx-homebuyers-know-before-buying",
+   "#guide-why-should-pflugerville-tx-buyers-use-an-independent-mortgage-broker",
+   "#guide-why-work-with-a-local-pflugerville-tx-mortgage-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -11937,6 +12810,15 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-how-we-use-your-personal-information",
+   "#guide-non-public-personal-identification-information",
+   "#guide-non-sharing-clause",
+   "#guide-personal-identification-information",
+   "#guide-safeguarding-personal-information",
+   "#guide-third-party-websites",
+   "#guide-types-of-cookies",
+   "#guide-use-of-cookies",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -12026,13 +12908,15 @@
   "faqs": [
    "Do I need to know which mortgage program I want before reaching out?",
    "Can a self-employed business owner qualify for a conventional loan?",
-   "How does working with an independent mortgage broker differ from a retail bank?",
    "What is a scenario review?",
    "Can a business owner use a conventional mortgage?",
    "How should I compare two mortgage options?",
    "Where should I start if I want to refinance or use equity?"
   ],
   "links": [
+   "#borrower-situations",
+   "#main",
+   "#program-directory",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -12127,6 +13011,7 @@
    "Is a seller concession the same as a buydown?"
   ],
   "links": [
+   "#calc-main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -12198,6 +13083,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../texas-complaint-notice.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -12275,6 +13162,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12353,6 +13242,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12431,6 +13322,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12509,6 +13402,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12587,6 +13482,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12665,6 +13562,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12743,6 +13642,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12821,6 +13722,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../contact.html",
    "../texas-complaint-notice.html",
    "/",
@@ -12899,6 +13802,8 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#main",
    "../calculators.html",
    "../contact.html",
    "../texas-complaint-notice.html",
@@ -12978,6 +13883,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13059,6 +13965,13 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-ai-certifications-are-becoming-standard",
+   "#guide-ai-tools-for-realtors-automation-that-actually-works",
+   "#guide-how-this-ties-together-for-deal-flow",
+   "#guide-let-s-partner-up",
+   "#guide-rates-below-6-what-s-actually-happening",
+   "#guide-where-rate-cuts-go-from-here",
+   "#main",
    "../calculators.html",
    "../realtor-resources.html",
    "/",
@@ -13141,6 +14054,9 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#main",
    "../contact.html",
    "../realtor-resources.html",
    "../realtors.html",
@@ -13220,6 +14136,9 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#main",
    "../asset-depletion-mortgage-texas.html",
    "../bank-statement-loans.html",
    "../contact.html",
@@ -13308,6 +14227,9 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#main",
    "../asset-depletion-mortgage-texas.html",
    "../bank-statement-loans.html",
    "../blog/2026-06-14-buy-before-you-sell-austin-tx.html",
@@ -13412,6 +14334,8 @@
    "Do you shop my client's loan or just use one investor?"
   ],
   "links": [
+   "#main",
+   "#partner-form",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13503,6 +14427,8 @@
    "How are out-of-state scenarios handled?"
   ],
   "links": [
+   "#client-scenario",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13575,6 +14501,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13653,6 +14580,10 @@
    "What does a buy-now versus wait comparison show?"
   ],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#guide-frequently-asked-questions",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13731,6 +14662,10 @@
    "What should I figure out before deciding to wait?"
   ],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#guide-frequently-asked-questions",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13853,6 +14788,9 @@
    "What if I'm a 1099 contractor working for multiple Austin tech companies?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -13963,6 +14901,9 @@
    "How do conventional asset-based options compare?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14061,6 +15002,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14179,6 +15121,9 @@
    "Records that can help explain the file"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14278,6 +15223,9 @@
    "What will this cost?"
   ],
   "links": [
+   "#how-it-works",
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14379,6 +15327,7 @@
    "How can I reduce closing costs when buying a home in Texas?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14459,6 +15408,8 @@
   ],
   "faqs": [],
   "links": [
+   "#construction-screen",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14550,6 +15501,10 @@
    "Are reserves and prepayment terms included?"
   ],
   "links": [
+   "#calculator",
+   "#cashout-estimate",
+   "#main",
+   "#review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14660,6 +15615,9 @@
    "Can I get a DSCR loan on a property I'm house hacking?"
   ],
   "links": [
+   "#dscr-cash-out",
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14765,6 +15723,8 @@
    "What about septic and well water on raw acreage?"
   ],
   "links": [
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -14878,6 +15838,8 @@
    "Is the furniture and personal property included in the DSCR loan amount?"
   ],
   "links": [
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15005,6 +15967,8 @@
    "Do I need to come to Texas to close my DSCR loan?"
   ],
   "links": [
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15118,6 +16082,7 @@
    "Does getting pre-qualified hurt my credit score?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15232,6 +16197,8 @@
    "Does a Fixed-Rate Mortgage mean my total monthly payment never changes?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15344,6 +16311,9 @@
    "What's the minimum asset balance to qualify?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15447,6 +16417,9 @@
    "Can I get a home equity loan without income, using my assets?"
   ],
   "links": [
+   "#compare-equity-options",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15535,6 +16508,8 @@
   ],
   "faqs": [],
   "links": [
+   "#calculator",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15637,6 +16612,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15723,6 +16699,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15836,6 +16813,8 @@
    "How many investment properties can I have financed at once?"
   ],
   "links": [
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -15953,6 +16932,9 @@
    "Can I use K-1 income to buy an investment property?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16049,6 +17031,7 @@
    "How long does it take to build a custom home in Austin?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16150,6 +17133,7 @@
    "How long does it take to close a conventional loan in Austin?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16246,6 +17230,7 @@
    "Do I have to be a first-time buyer to get an FHA loan?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16343,6 +17328,7 @@
    "Can I finance a short-term rental or Airbnb in Austin?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16448,6 +17434,8 @@
    "How soon can I refinance—and does taking cash out change the rules?"
   ],
   "links": [
+   "#main",
+   "#refinance-timing",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16544,6 +17532,7 @@
    "What is the VA IRRRL (VA Streamline Refinance)?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16662,6 +17651,9 @@
    "Do I have to give up my tax write-offs to buy a house?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16781,6 +17773,16 @@
    "What happens after I get pre-qualified?"
   ],
   "links": [
+   "#austin-market",
+   "#credit",
+   "#documents",
+   "#faq",
+   "#main",
+   "#mistakes",
+   "#preapproval-vs-prequal",
+   "#process",
+   "#self-employed",
+   "#timeline",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -16883,6 +17885,10 @@
    "What happens after I send my scenario, and what could delay closing?"
   ],
   "links": [
+   "#main",
+   "#mortgage-paths",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17008,6 +18014,8 @@
    "What documents do I need to start an OTC application?"
   ],
   "links": [
+   "#main",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17137,6 +18145,9 @@
    "What about partnerships and multi-member LLCs?"
   ],
   "links": [
+   "#main",
+   "#quick-options",
+   "#scenario-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17238,6 +18249,8 @@
    "Where should I start if I want to refinance or use equity?"
   ],
   "links": [
+   "#find-your-path",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17338,6 +18351,8 @@
    "What alternatives should be compared?"
   ],
   "links": [
+   "#main",
+   "#reverse-review",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17419,6 +18434,13 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17478,7 +18500,7 @@
   ]
  },
  "resources/index.html": {
-  "words": 2062,
+  "words": 2035,
   "headings": [
    "h1: Free Mortgage Resources & Tools",
    "h2: Find a useful next step",
@@ -17509,6 +18531,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17670,6 +18693,8 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-content",
+   "#main-content",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17766,6 +18791,13 @@
    "Should asset depletion be considered first?"
   ],
   "links": [
+   "#advisor-reverse-scenario",
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17868,6 +18900,8 @@
    "Can I use a reverse mortgage to buy a new home in Austin?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -17956,6 +18990,17 @@
    "How close is Round Rock to Fort Cavazos and does VA financing work here?"
   ],
   "links": [
+   "#guide-how-does-new-construction-financing-work-in-round-rock",
+   "#guide-property-tax-closing-costs-what-will-a-round-rock-purchase-actually-cost",
+   "#guide-round-rock-buyer-questions-answered",
+   "#guide-section-9",
+   "#guide-seven-round-rock-neighborhoods-price-ranges-loan-profiles-and-hoa-reality",
+   "#guide-teravista-vs-forest-creek-which-neighborhood-shapes-your-loan",
+   "#guide-what-does-round-rock-s-2026-market-snapshot-tell-buyers",
+   "#guide-who-are-round-rock-s-major-employers-and-how-does-that-shape-your-file",
+   "#guide-who-wins-when-builder-lenders-compete-against-independent-brokers",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18043,6 +19088,16 @@
    "Can I use short-term-rental income for a San Antonio DSCR loan?"
   ],
   "links": [
+   "#faq",
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#guide-section-6",
+   "#income",
+   "#local-planning",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18128,6 +19183,13 @@
    "Does Adam Styer serve San Marcos TX specifically?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-san-marcos-tx",
+   "#guide-loan-options-for-san-marcos-buyers",
+   "#guide-san-marcos-tx-mortgage-faq",
+   "#guide-section-5",
+   "#guide-why-should-san-marcos-buyers-use-an-independent-mortgage-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18211,6 +19273,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18304,6 +19367,7 @@
    "Do I need to sell investments before the first review?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18400,6 +19464,7 @@
    "Will a later home-sale payoff lower the required payment?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18486,6 +19551,7 @@
    "Why compare total debt payments with the mortgage payment?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18569,6 +19635,15 @@
    "What does the documentation look like for an asset-depletion loan?"
   ],
   "links": [
+   "#guide-have-a-similar-file",
+   "#guide-questions-borrowers-ask-about-this-type-of-file",
+   "#guide-related",
+   "#guide-scenario-at-a-glance",
+   "#guide-the-obstacle",
+   "#guide-the-outcome",
+   "#guide-the-situation",
+   "#guide-the-strategy",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18654,6 +19729,7 @@
    "What is the first step for a similar refinance?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18739,6 +19815,7 @@
    "What should I compare besides the rate?"
   ],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18845,6 +19922,8 @@
    "Should I amend my tax returns or take fewer write-offs before buying a house?"
   ],
   "links": [
+   "#main",
+   "#next-step",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -18940,6 +20019,13 @@
    "What first-time buyer programs are available in Smithville TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-smithville-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-smithville-tx-buyers",
+   "#guide-what-loan-options-are-available-for-smithville-tx-buyers",
+   "#guide-why-is-smithville-tx-one-of-the-best-places-to-buy-a-home-near-austin",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19036,6 +20122,13 @@
    "How does Spicewood compare to Lakeway for homebuyers?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-in-spicewood-tx",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-spicewood-tx-buyers",
+   "#guide-what-loan-options-are-available-for-spicewood-tx-buyers",
+   "#guide-why-do-spicewood-tx-buyers-need-a-mortgage-broker-who-knows-lakefront-lending",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19120,6 +20213,13 @@
    "Is new construction available in Taylor TX?"
   ],
   "links": [
+   "#guide-how-does-the-mortgage-pre-approval-process-work-for-taylor-tx-buyers",
+   "#guide-section-5",
+   "#guide-what-are-common-mortgage-questions-for-taylor-tx-buyers",
+   "#guide-what-loan-options-are-available-for-taylor-tx-buyers",
+   "#guide-why-should-taylor-buyers-use-an-independent-mortgage-broker",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19205,6 +20305,15 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-1-acceptance-of-terms",
+   "#guide-2-no-mortgage-approval-or-legal-advice",
+   "#guide-3-eligibility-and-lawful-use",
+   "#guide-4-intellectual-property",
+   "#guide-5-online-applications-and-information-you-provide",
+   "#guide-6-third-party-links-and-services",
+   "#guide-7-disclaimers-of-warranties",
+   "#guide-8-limitation-of-liability",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19285,6 +20394,12 @@
    "What do clients say about working with Adam Styer?"
   ],
   "links": [
+   "#guide-section-1",
+   "#guide-section-2",
+   "#guide-section-3",
+   "#guide-section-4",
+   "#guide-section-5",
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19357,6 +20472,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19432,6 +20548,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -19508,6 +20625,13 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-6",
+   "#guide-3-strategies-to-win-in-this-market",
+   "#guide-austin-market-at-a-glance",
+   "#guide-quick-tip-understanding-closing-costs",
+   "#guide-this-week-s-rate-snapshot",
+   "#guide-what-i-m-watching",
+   "#main",
    "../calculators.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19589,6 +20713,12 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-5",
+   "#guide-the-bottom-line",
+   "#guide-the-numbers-don-t-lie",
+   "#guide-what-smart-buyers-are-doing-right-now",
+   "#guide-why-this-window-matters",
+   "#main",
    "../calculators.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19670,6 +20800,13 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-6",
+   "#guide-demand-is-coming-back",
+   "#guide-faster-closes-less-stress",
+   "#guide-off-the-clock",
+   "#guide-spring-inventory-is-moving",
+   "#guide-what-this-means-for-you",
+   "#main",
    "../calculators.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19752,6 +20889,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19833,6 +20971,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19914,6 +21053,7 @@
   ],
   "faqs": [],
   "links": [
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -19996,6 +21136,14 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-7",
+   "#guide-austin-metro-february-2026",
+   "#guide-bottom-line",
+   "#guide-city-of-austin-the-details",
+   "#guide-the-real-numbers-what-s-happening-in-austin-right-now",
+   "#guide-what-this-means-if-you-re-buying",
+   "#guide-what-to-watch-this-spring",
+   "#main",
    "../calculators.html",
    "../contact.html",
    "/",
@@ -20079,6 +21227,13 @@
   ],
   "faqs": [],
   "links": [
+   "#guide-how-rate-changes-actually-impact-your-payment",
+   "#guide-personal-corner",
+   "#guide-should-you-lock-your-rate-or-wait",
+   "#guide-the-austin-mortgage-market-right-now",
+   "#guide-what-happens-if-rates-drop-after-you-lock",
+   "#guide-what-s-actually-happening-with-mortgage-rates",
+   "#main",
    "../calculators.html",
    "../contact.html",
    "../products.html",
@@ -20165,6 +21320,9 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-1",
+   "#b4-section-2",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -20255,6 +21413,14 @@
   ],
   "faqs": [],
   "links": [
+   "#b4-section-7",
+   "#guide-austin-home-prices-what-does-the-latest-mls-report-show",
+   "#guide-austin-housing-market-faq-august-2026",
+   "#guide-is-austin-a-buyer-s-market-or-a-seller-s-market",
+   "#guide-what-are-mortgage-rates-in-austin-right-now",
+   "#guide-what-does-the-august-market-mean-for-austin-buyers",
+   "#guide-what-does-the-august-market-mean-for-austin-sellers",
+   "#main",
    "../contact.html",
    "/",
    "/1099-only-mortgage-texas.html",
@@ -20357,6 +21523,13 @@
    "Is Eanes ISD's budget stable for 2026-27?"
   ],
   "links": [
+   "#guide-frequently-asked-questions-westlake-hills-mortgages",
+   "#guide-how-does-the-mortgage-process-work-in-westlake-hills-tx",
+   "#guide-section-5",
+   "#guide-what-loan-options-are-available-for-westlake-hills-tx-buyers",
+   "#guide-why-do-buyers-choose-westlake-hills-tx-and-why-does-financing-matter-more-here",
+   "#main",
+   "#quick-options",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
@@ -20446,6 +21619,7 @@
    "Should I use a servicer to manage payments?"
   ],
   "links": [
+   "#wrap-calc",
    "/",
    "/1099-only-mortgage-texas.html",
    "/about.html",
