@@ -19,7 +19,7 @@ const BANNED = [
   /\bnever overpay\b/i,
   /\bguaranteed (approval|rates?|closing)\b/i,
   /\b(lowest|best) rate (guaranteed|in (austin|texas))\b/i,
-  // Adam runs credit on every file. No-credit-pull / soft-pull selling is banned (COPY-RULES §3).
+  // Credit pulls are not a selling point. No-credit-pull / soft-pull selling is banned (COPY-RULES §3).
   /\bno\s+(hard\s+)?credit\s+(pull|check|inquiry|impact)\b/i,
   /\bsoft\s+(credit\s+)?(pull|check)\b/i,
   /\bzero\s+hard\s+credit\b/i,
