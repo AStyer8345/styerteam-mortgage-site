@@ -5,6 +5,7 @@ Current state only. Replace, don't append. Updated December 10, 2026 (evening).
 ## Read this first
 
 * **Read `COPY-RULES.md` before writing any copy.** No "some lenders," "varies by lender," "wholesale" or "independent broker." Answer-first natural language for AEO and SEO. `npm run audit:copy` runs inside the build and fails on a banned phrase in any FAQ answer.
+* **Edit pages in place; never rewrite a whole page.** `npm run audit:content` (in the build) blocks any deploy where a page loses >20% of its words, a heading, an FAQ question or an internal link. Removals need Adam's approval, then `npm run baseline:content` and commit `content-baseline.json`.
 * Do NOT read or use GOALS.md, or anything in `_archive/`. Outdated.
 * Do not push to production, merge into the production branch, or submit live test leads without Adam's approval.
 * This checkout's open work is the Week 1 DSCR hub refresh on branch `cursor/dscr-week1-hub-refresh-74bc`. It is a pull request against `main`. Do not merge it.

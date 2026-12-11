@@ -14,6 +14,7 @@ Sister projects in the network:
 ## Read First
 
 0. **`COPY-RULES.md` — mandatory before writing or editing ANY copy, FAQ, blog post, meta or schema text.** No "some lenders" / "varies by lender" / "wholesale", no vague hedging, answer-first natural language for AEO + SEO. `npm run audit:copy` enforces it in the build.
+0b. **Edit in place. Never rewrite a page.** `npm run audit:content` fails the build if a page loses >20% of its words, any H1–H3, FAQ question or internal link. Removals need Adam's approval, then `npm run baseline:content` committed with the change. See AGENTS.md.
 1. `CONTEXT.md` — current site status, blockers, session rules
 2. Global conventions in `/Users/adamstyer/Documents/CLAUDE.md` apply (voice, defaults, trigger phrases)
 

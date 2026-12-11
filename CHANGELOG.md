@@ -1,3 +1,9 @@
+## 2026-12-11 — Overwrite guard
+
+- New `scripts/audit-content-preservation.mjs` (`npm run audit:content`) runs in every build. Fails the deploy if a page loses >20% of its visible words, any H1–H3, any FAQ question or any internal link, or is deleted without a retired-pages redirect. Stops any AI from gutting or regenerating a page.
+- `content-baseline.json` snapshots all 227 public pages. Approved removals: `npm run baseline:content`, committed with the change.
+- AGENTS.md, CLAUDE.md and CONTEXT.md: edit-in-place rule; only Claude Code and Codex commit.
+
 ## 2026-12-10 — Homepage copy and credit-pull cleanup
 
 - Homepage: lender-shopping lines replaced with upfront-review copy, "Austin mortgage broker" kicker is now "Austin home loans", FAQ questions rewritten in natural language with a new "Do you only do non-QM loans?" question, "may" hedge on DSCR card removed.

@@ -11,6 +11,13 @@ Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, C
    - Compliant: no guarantees, no new Reg Z trigger terms, no performance claims, NMLS and Equal Housing on every page.
 2. Read `CLAUDE.md` for the brand, NMLS and contact contract, and `CONTEXT.md` for current status.
 
+## Edit in place. Never rewrite a page.
+
+- Change the specific sentences, sections or elements you were asked to change. Never regenerate, replace or paste over a whole page or file.
+- `npm run audit:content` runs in every build. It blocks the deploy if any page loses more than 20% of its words, or any heading, FAQ question or internal link, or is deleted without a redirect in `scripts/retired-pages.json`.
+- If the check fails, put the content back. Only Adam can approve a removal. After he names it, run `npm run baseline:content` and commit `content-baseline.json` in the same commit.
+- Only Claude Code and Codex commit to this repo. ChatGPT and Grok suggest edits; they never hand back full-file replacements.
+
 ## Don't break the site
 
 - Never delete content, change URLs or headings, remove internal links, or change form fields or the GTM snippet.
@@ -19,4 +26,4 @@ Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, C
 
 ## Before you hand back work
 
-Run `npm run audit:copy` (FAQ rules, which the build enforces) and `npm run build`. Both must pass.
+Run `npm run audit:copy`, `npm run audit:content` and `npm run build`. All three must pass.
