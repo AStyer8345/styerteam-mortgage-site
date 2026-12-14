@@ -805,16 +805,6 @@
 
 # WordPress cruft — catch-all patterns
 [[redirects]]
-  from = "/wp-content/*"
-  to = "/"
-  status = 301
-
-[[redirects]]
-  from = "/wp-admin/*"
-  to = "/"
-  status = 301
-
-[[redirects]]
   from = "/category/*"
   to = "/blog.html"
   status = 301
@@ -837,14 +827,4 @@
 [[redirects]]
   from = "/feed"
   to = "/blog.html"
-  status = 301
-
-[[redirects]]
-  from = "/xmlrpc.php"
-  to = "/"
-  status = 301
-
-[[redirects]]
-  from = "/wp-login.php"
-  to = "/"
   status = 301

@@ -139,8 +139,8 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /austin-mortgage-rates  /austin-mortgage-rates.html  301!
 /closing-costs-texas  /resources/detailed-guides/closing-costs-texas.html  301!
 /closing-costs-texas.html  /resources/detailed-guides/closing-costs-texas.html  301!
-/first-time-buyer-guide  /resources/first-time-buyer-guide/  301!
-/first-time-buyer-guide.html  /resources/first-time-buyer-guide/  301!
+/first-time-buyer-guide  /resources/first-time-buyer-guide  301!
+/first-time-buyer-guide.html  /resources/first-time-buyer-guide  301!
 /ftb-dpa-guide  /ftb-dpa-guide.html  301!
 /get-preapproved  /get-preapproved.html  301!
 /how-much-house-can-i-afford-austin  /how-much-house-can-i-afford-austin.html  301!
@@ -192,34 +192,35 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /mortgage-loan-refinance-options-austin  /products.html  301
 /mortgage-loan-refinance-options-austin/jumbo-home-loans-austin/  /loans/jumbo.html  301
 /mortgage-loan-refinance-options-austin/jumbo-home-loans-austin  /loans/jumbo.html  301
-/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin/  /products.html  301
-/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin  /products.html  301
-/loan-options/refinance/  /products.html  301
-/loan-options/refinance  /products.html  301
-/cash-out-refinance/  /products.html  301
-/cash-out-refinance  /products.html  301
+/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin/  /loans/investment.html  301
+/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin  /loans/investment.html  301
+/loan-options/refinance/  /loans/refinance.html  301
+/loan-options/refinance  /loans/refinance.html  301
+/cash-out-refinance/  /blog/2026-03-24-cash-out-refinance-austin-tx.html  301
+/cash-out-refinance  /blog/2026-03-24-cash-out-refinance-austin-tx.html  301
 /what-is-an-fha-mortgage-insurance-premium/  /loans/fha.html  301
 /what-is-an-fha-mortgage-insurance-premium  /loans/fha.html  301
 /adam-styer/  /about.html  301
 /adam-styer  /about.html  301
 /author/adam/  /about.html  301
-/how-long-does-it-take-to-buy-a-home/  /blog.html  301
-/how-long-does-it-take-to-buy-a-home  /blog.html  301
+/how-long-does-it-take-to-buy-a-home/  /resources/detailed-guides/how-to-buy-a-house-in-austin-tx.html  301
+/how-long-does-it-take-to-buy-a-home  /resources/detailed-guides/how-to-buy-a-house-in-austin-tx.html  301
+/index.html  /  301
 /home  /  301
 
 # Legacy route cleanup from GSC Page Indexing report (2026-08-23)
 # Product and intent routes from the prior site are mapped to the closest current canonical page.
-/reverse-refinance  /products.html  301
+/reverse-refinance  /reverse-mortgage-texas.html  301
 /calendar  /contact.html  301
 /purchase  /contact.html?goal=Purchase  301
-/home-equity  /products.html  301
+/home-equity  /home-equity-loans-texas.html  301
 /legal  /terms.html  301
 /construction  /one-time-close-construction-loan-texas.html  301
 /conventional-refinance  /loans/refinance.html  301
 /dscr-purchase  /dscr-loans-texas.html  301
 /usda-purchase  /loans/usda.html  301
 /terms-and-conditions  /terms.html  301
-/reverse-purchase  /products.html  301
+/reverse-purchase  /reverse-mortgage-texas.html  301
 /thank-you-appointment-confirmation  /thank-you.html  301
 /usda-refinance  /loans/usda.html  301
 /dscr-refinance  /dscr-loans-texas.html  301
@@ -433,3 +434,5 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /resources/detailed-guides/loans-investment.html  /investor-loans.html  301!
 /resources/detailed-guides/loans-refinance.html  /loans/refinance.html  301!
 /resources/detailed-guides/loans-va.html  /loans/va.html  301!
+/blog/mortgage-qualifying-income-multiple-sources-texas  /blog/mortgage-qualifying-income-multiple-sources-texas.html  301!
+/blog/austin-housing-outlook-2027  /blog/austin-housing-outlook-2027.html  301!

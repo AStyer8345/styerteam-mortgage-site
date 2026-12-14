@@ -38,7 +38,7 @@ test('refinance review page loads the same analysis reader', () => {
 test('extensionless investor redirect does not replace the query string', () => {
   const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
   const rule = config.redirects.find((entry) => entry.source === '/investor-loans');
-  assert.equal(rule.destination, '/investor-loans.html');
+  assert.equal(rule.destination, 'https://styerteam.com/investor-loans.html');
   assert.equal(rule.statusCode, 301);
   assert.equal(config.cleanUrls, false);
   assert.doesNotMatch(rule.destination, /\?/);

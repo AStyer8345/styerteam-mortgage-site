@@ -11,7 +11,7 @@ test('committed vercel.json matches the Netlify redirect and header sources', as
 
   const host = matchRequest(published, { host: 'adamstyer.com', path: '/loans/conventional' });
   assert.equal(host.status, 301);
-  assert.equal(host.destination, 'https://styerteam.com/loans/conventional');
+  assert.equal(host.destination, 'https://styerteam.com/loans/conventional.html');
 
   const www = matchRequest(published, { host: 'www.styerteam.com', path: '/contact.html?goal=Purchase' });
   assert.equal(www.status, 301);
@@ -19,24 +19,23 @@ test('committed vercel.json matches the Netlify redirect and header sources', as
 
   const extensionless = matchRequest(published, { host: 'styerteam.com', path: '/loans/conventional' });
   assert.equal(extensionless.status, 301);
-  assert.equal(extensionless.destination, '/loans/conventional.html');
+  assert.equal(extensionless.destination, 'https://styerteam.com/loans/conventional.html');
 
   const calculator = matchRequest(published, { host: 'styerteam.com', path: '/asset-depletion-calculator' });
   assert.equal(calculator.status, 301);
-  assert.equal(calculator.destination, '/asset-depletion-calculator.html');
+  assert.equal(calculator.destination, 'https://styerteam.com/asset-depletion-calculator.html');
 
   const forced = matchRequest(published, { host: 'styerteam.com', path: '/bank-statement-loans-austin-tx.html' });
-  assert.equal(forced.destination, '/bank-statement-loans.html');
+  assert.equal(forced.destination, 'https://styerteam.com/bank-statement-loans.html');
 
   const splat = matchRequest(published, { host: 'styermortgage.com', path: '/wp-content/uploads/a.jpg' });
   assert.equal(splat.destination, 'https://styerteam.com/wp-content/uploads/a.jpg');
 
   const wordpress = matchRequest(published, { host: 'styerteam.com', path: '/wp-content/uploads/a.jpg' });
-  assert.equal(wordpress.status, 301);
-  assert.equal(wordpress.destination, '/');
+  assert.equal(wordpress, null);
 
   const query = matchRequest(published, { host: 'styerteam.com', path: '/get-preapproved.html' });
-  assert.equal(query.destination, '/contact.html?goal=Purchase');
+  assert.equal(query.destination, 'https://styerteam.com/contact.html?goal=Purchase');
 
   const rewrite = matchRequest({ ...published, blocked }, { host: 'styerteam.com', path: '/resources/first-time-buyer-guide' });
   assert.equal(rewrite.kind, 'rewrite');
@@ -66,7 +65,7 @@ test('committed vercel.json matches the Netlify redirect and header sources', as
   assert.equal(security.headers.some((header) => header.key === 'Content-Security-Policy'), false);
   const saved = published.headers.find((block) => block.source === '/saved-analysis.html');
   assert.match(saved.headers.find((header) => header.key === 'Content-Security-Policy').value, /default-src 'none'/);
-  assert.equal(published.redirects.filter((rule) => rule.has).length, 12);
+  assert.equal(published.redirects.filter((rule) => rule.has).length, 10);
   const about = matchRequest(published, { host: 'styermortgage.com', path: '/about' });
   assert.equal(about.status, 301);
   assert.equal(about.destination, 'https://styerteam.com/about.html');
@@ -88,12 +87,12 @@ test('trailing-slash legacy rules and host redirects still resolve', async () =>
     '/mortgage-loan-refinance-options-austin/fha-loans-austin': '/loans/fha.html',
     '/mortgage-loan-refinance-options-austin': '/products.html',
     '/mortgage-loan-refinance-options-austin/jumbo-home-loans-austin': '/loans/jumbo.html',
-    '/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin': '/products.html',
-    '/loan-options/refinance': '/products.html',
-    '/cash-out-refinance': '/products.html',
+    '/mortgage-loan-refinance-options-austin/investment-vacation-home-loans-austin': '/loans/investment.html',
+    '/loan-options/refinance': '/loans/refinance.html',
+    '/cash-out-refinance': '/blog/2026-03-24-cash-out-refinance-austin-tx.html',
     '/what-is-an-fha-mortgage-insurance-premium': '/loans/fha.html',
     '/adam-styer': '/about.html',
-    '/how-long-does-it-take-to-buy-a-home': '/blog.html',
+    '/how-long-does-it-take-to-buy-a-home': '/resources/detailed-guides/how-to-buy-a-house-in-austin-tx.html',
   };
 
   for (const rule of legacy) {
@@ -103,7 +102,7 @@ test('trailing-slash legacy rules and host redirects still resolve', async () =>
     const normalized = rule.source.replace(/\/$/, '');
     const bare = matchRequest(cfg, { host: 'styerteam.com', path: normalized });
     assert.equal(bare && bare.status, 301, normalized);
-    if (bareTargets[normalized]) assert.equal(bare.destination, bareTargets[normalized], normalized);
+    if (bareTargets[normalized]) assert.equal(bare.destination, 'https://styerteam.com' + bareTargets[normalized], normalized);
   }
 
   for (const host of ['styermortgage.com', 'www.styermortgage.com', 'www.styerteam.com']) {
@@ -111,7 +110,7 @@ test('trailing-slash legacy rules and host redirects still resolve', async () =>
     assert.equal(root.destination, 'https://styerteam.com/');
     const nested = matchRequest(cfg, { host, path: '/adam-styer' });
     assert.equal(nested.status, 301);
-    assert.equal(nested.destination, 'https://styerteam.com/adam-styer');
+    assert.equal(nested.destination, 'https://styerteam.com/about.html');
   }
 
   const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
@@ -126,7 +125,7 @@ test('trailing-slash legacy rules and host redirects still resolve', async () =>
     const extless = loc.slice(0, -'.html'.length);
     const hit = matchRequest(cfg, { host: 'styerteam.com', path: extless });
     assert.equal(hit && hit.status, 301, extless);
-    const destination = hit.destination.split('?')[0];
+    const destination = new URL(hit.destination).pathname;
     assert.equal(fs.existsSync(destination.replace(/^\//, '')), true, `${extless} -> ${destination}`);
   }
 });
@@ -170,4 +169,40 @@ test('Austin DSCR and retired article links lead directly to the Texas DSCR page
   const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
   assert.match(sitemap, /<loc>https:\/\/styerteam\.com\/dscr-loans-texas\.html<\/loc>/);
   assert.doesNotMatch(sitemap, /\/dscr-loan-austin-tx\.html/);
+});
+
+test('legacy aliases resolve in one permanent hop with campaign, goal and fragment intact', async () => {
+  const { buildConfig, matchRequest } = await import('../scripts/vercel-config.mjs');
+  const config = buildConfig();
+  const origin = 'https://styerteam.com';
+  const paths = new Set();
+  for (const rule of config.redirects.filter(rule => !rule.has)) {
+    assert.ok(!paths.has(rule.source), rule.source);
+    paths.add(rule.source);
+    const path = rule.source.replace(':path*', 'sample');
+    for (const host of ['styermortgage.com', 'www.styermortgage.com']) {
+      const hit = matchRequest(config, { host, path: path + '?utm_source=legacy' });
+      assert.equal(hit.status, 301, path);
+      const url = new URL(hit.destination);
+      assert.equal(url.searchParams.get('utm_source'), 'legacy');
+      url.searchParams.delete('utm_source');
+      assert.equal(url.href, rule.destination, path);
+      if (url.origin !== origin) {
+        assert.equal(url.hostname, 'gorascal.my1003app.com');
+        continue;
+      }
+      assert.notEqual(matchRequest(config, { path: url.pathname })?.kind, 'redirect', path);
+      if (url.pathname === '/') assert.ok(['/home', '/index.html', '/hero-test', '/hero-test.html'].includes(path));
+    }
+  }
+  const aliases = {
+    '/rate-check-georgetown': '/contact.html?goal=Refinance&loan=second-look',
+    '/reverse-refinance': '/reverse-mortgage-texas.html',
+    '/home-equity': '/home-equity-loans-texas.html',
+    '/bank-statement-loans-austin-tx.html': '/bank-statement-loans.html',
+    '/first-time-buyer-guide': '/resources/first-time-buyer-guide',
+  };
+  for (const [path, target] of Object.entries(aliases)) {
+    assert.equal(matchRequest(config, { host: 'styermortgage.com', path }).destination, origin + target);
+  }
 });
