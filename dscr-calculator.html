@@ -1665,6 +1665,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
     function leadPayload(inquiryId, name, email, userNotes, situation) {
       var payload = {
         inquiry_id: inquiryId,
+        form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''),
         'form-name': 'dscr-calculator',
         name: name,
         email: email,

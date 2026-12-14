@@ -17,7 +17,7 @@ function styerInquiryId(form) {
 }
 window.StyerInquiryId = styerInquiryId;
 document.addEventListener('submit', event => { if (event.target.tagName === 'FORM') styerInquiryId(event.target); }, true);
-document.addEventListener('formdata', event => { event.formData.set('inquiry_id', styerInquiryId(event.target)); const parent = event.target.querySelector('[name="parent_inquiry_id"]'); if (parent) event.formData.set('parent_inquiry_id', parent.value); }, true);
+document.addEventListener('formdata', event => { event.formData.set('inquiry_id', styerInquiryId(event.target)); event.formData.set('form_elapsed_ms', String((typeof performance !== 'undefined' ? Math.round(performance.now()) : ''))); const parent = event.target.querySelector('[name="parent_inquiry_id"]'); if (parent) event.formData.set('parent_inquiry_id', parent.value); }, true);
 document.addEventListener('reset', event => { const field = event.target.querySelector('input[name="inquiry_id"]'); if (field) field.value = ''; }, true);
 
 /* ==========================================================================
@@ -785,6 +785,7 @@ async function submitForm(form) {
       body: JSON.stringify({
         email, fname, lname, phone,
         inquiry_id: formData.get('inquiry_id'),
+        form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''),
         tag: 'quick-contact-lead',
         loan_goal: loanGoal,
         lead_source: 'Quick Contact',
@@ -964,6 +965,7 @@ function initHeroQuickForm() {
         body: JSON.stringify({
           email, fname, lname, phone,
         inquiry_id: formData.get('inquiry_id'),
+          form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''),
           tag: 'quick-quote-lead',
           loan_goal: loanGoal,
           lead_source: 'Quick Quote',
@@ -1235,6 +1237,7 @@ function initPrequalForm() {
     const params = new URLSearchParams(window.location.search);
     const payload = {
       inquiry_id: window.StyerInquiryId(form),
+      form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''),
       'form-name': form.getAttribute('name') || 'prequal',
       fname:        get('first_name'),
       lname:        get('last_name'),

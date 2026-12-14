@@ -15,6 +15,7 @@
 //   LOANOS_AGENT_SECRET      (set in Netlify → Site config → Env vars)
 
 const crypto = require("crypto");
+const { checkSpam, logBlocked } = require("./lib/spam-check");
 
 // List ID read exclusively from env — no hard-coded fallback
 const LIST_ID  = process.env.MAILCHIMP_BORROWER_LIST_ID || "";
@@ -82,6 +83,13 @@ exports.handler = async (event) => {
 
   if (!email || !tag) {
     return respond(400, { error: "Missing required fields: email, tag" });
+  }
+
+  // Junk-name screen (no timing check: this endpoint has no site form caller).
+  const spam = checkSpam(body, { allowMissingTiming: true });
+  if (spam.blocked) {
+    logBlocked(spam.reason, body, "subscribe-lead");
+    return respond(200, { success: true });
   }
 
   const authHeader = buildAuthHeader(apiKey);
