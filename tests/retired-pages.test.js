@@ -13,7 +13,7 @@ test('every retired page returns exactly one 301 to a live page', async () => {
   for (const [page, destination] of Object.entries(retired)) {
     for (const source of [page, page.replace(/\.html$/, '')]) {
       const hop = matchRequest(config, { path: source });
-      assert.deepEqual(hop && [hop.status, hop.destination], [301, destination], source);
+      assert.deepEqual(hop && [hop.status, hop.destination], [301, new URL(destination, 'https://styerteam.com').href], source);
     }
     const targetUrl = new URL(destination, 'https://styerteam.com');
     const target = targetUrl.pathname;
@@ -22,7 +22,7 @@ test('every retired page returns exactly one 301 to a live page', async () => {
       for (const host of ['styermortgage.com', 'www.styermortgage.com', 'www.styerteam.com']) {
         for (const source of [page, page.replace(/\.html$/, '')]) {
           const hop = matchRequest(config, { host, path: source });
-          assert.deepEqual(hop && [hop.status, hop.destination], [301, destination], host + source);
+          assert.deepEqual(hop && [hop.status, hop.destination], [301, new URL(destination, 'https://styerteam.com').href], host + source);
         }
       }
     }

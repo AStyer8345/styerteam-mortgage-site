@@ -66,15 +66,6 @@ function pathDestination(to) {
 
 function hostRules() {
   const rules = [];
-  // styermortgage.com/about otherwise hops to styerteam.com/about and then /about.html.
-  for (const host of ['styermortgage.com', 'www.styermortgage.com']) {
-    rules.push({
-      source: '/about',
-      has: [{ type: 'host', value: host }],
-      destination: 'https://styerteam.com/about.html',
-      statusCode: 301,
-    });
-  }
   for (const host of HOSTS) {
     for (const source of ['/', '/:path*']) {
       const destination = source === '/' ? 'https://styerteam.com/' : 'https://styerteam.com/:path*';
@@ -94,7 +85,7 @@ export function buildConfig({ redirectsText, tomlText } = {}) {
   const toml = tomlText ?? fs.readFileSync(path.join(root, 'netlify.toml'), 'utf8');
   const raw = [...parseRedirectsFile(redirectsFile), ...parseTomlRedirects(toml)];
   const blocked = [];
-  const redirects = hostRules();
+  const redirects = [];
   const rewrites = [{ source: '/.netlify/functions/:name', destination: '/api/:name' }];
   const seen = new Set();
 
@@ -138,14 +129,32 @@ export function buildConfig({ redirectsText, tomlText } = {}) {
     if (retiredSources.has(rule.source)) redirects.splice(index, 1);
     else if (retiredSources.has(rule.destination)) rule.destination = retiredSources.get(rule.destination);
   }
-  const canonicalRetirements = [];
   for (const [source, destination] of retiredSources) {
-    const rule = { source, destination, statusCode: 301 };
-    // Absolute targets also apply on legacy hosts, ahead of their catch-all redirects.
-    if (destination.startsWith('https://styerteam.com/')) canonicalRetirements.push(rule);
-    else redirects.push(rule);
+    redirects.push({ source, destination, statusCode: 301 });
   }
-  redirects.unshift(...canonicalRetirements);
+
+  // Resolve aliases before host fallbacks. A relative Location on a legacy
+  // host would otherwise require another request to switch domains.
+  const routes = new Map();
+  for (const rule of redirects) {
+    if (!blocked.includes(rule.source) && !routes.has(rule.source)) routes.set(rule.source, rule);
+  }
+  const origin = 'https://styerteam.com';
+  const direct = Array.from(routes.values(), rule => {
+    let target = new URL(rule.destination, origin);
+    const visited = new Set([rule.source]);
+    while (target.origin === origin && routes.has(target.pathname)) {
+      if (visited.has(target.pathname)) throw new Error('Redirect cycle at ' + target.pathname);
+      visited.add(target.pathname);
+      const next = new URL(routes.get(target.pathname).destination, origin);
+      for (const [key, value] of target.searchParams) {
+        if (!next.searchParams.has(key)) next.searchParams.append(key, value);
+      }
+      if (!next.hash) next.hash = target.hash;
+      target = next;
+    }
+    return { ...rule, destination: target.href };
+  });
 
   const headers = parseTomlHeaders(toml).map((block) => ({
     source: headerSource(block.source),
@@ -160,7 +169,7 @@ export function buildConfig({ redirectsText, tomlText } = {}) {
     trailingSlash: false,
     // This review branch must never trigger a Vercel Git deployment.
     git: { deploymentEnabled: { 'fix/consistent-compliant-schema': false } },
-    redirects,
+    redirects: [...direct, ...hostRules()],
     rewrites,
     headers,
     functions: { 'api/**/*.js': { maxDuration: 30 } },
@@ -207,7 +216,14 @@ export function matchRequest(config, { host = 'styerteam.com', path: pathname })
     const values = {};
     compiled.names.forEach((name, index) => { values[name] = match[index + 1] || ''; });
     let destination = fill(rule.destination, values);
-    if (query && !destination.includes('?')) destination += `?${query}`;
+    if (query) {
+      const url = new URL(destination);
+      const fixed = new Set(url.searchParams.keys());
+      for (const [key, value] of new URLSearchParams(query)) {
+        if (!fixed.has(key)) url.searchParams.append(key, value);
+      }
+      destination = url.href.replaceAll('+', '%20');
+    }
     return { kind: 'redirect', status: rule.statusCode, destination };
   }
   for (const rule of config.rewrites) {
@@ -218,7 +234,7 @@ export function matchRequest(config, { host = 'styerteam.com', path: pathname })
     compiled.names.forEach((name, index) => { values[name] = match[index + 1] || ''; });
     return { kind: 'rewrite', status: 200, destination: fill(rule.destination, values) };
   }
-  if (config.blocked.includes(bare)) return { kind: 'blocked', status: 404, destination: '/404.html' };
+  if (config.blocked?.includes(bare)) return { kind: 'blocked', status: 404, destination: '/404.html' };
   return null;
 }
 
