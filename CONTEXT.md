@@ -1,6 +1,6 @@
 # styerteam.com — Context
 
-Current state only. Replace, don't append. Updated December 10, 2026 (evening).
+Current state only. Replace, don't append. Updated December 16, 2026. Latest article: Texas barndominium cash-out refinancing with bank statements.
 
 ## Read this first
 
