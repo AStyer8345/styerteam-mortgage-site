@@ -3,6 +3,7 @@
 // Usage: node scripts/audit-copy-rules.mjs  (checks FAQ answers and visible page copy; fails the build on any hit)
 import fs from 'node:fs';
 import path from 'node:path';
+import { decisionClaims } from './decision-claims.mjs';
 
 const root = process.cwd();
 const SKIP = ['node_modules', '.git', '.netlify', '.site-dist', '.snapshots', '_archive', 'audits', 'design-review', '_deliverables', 'docs'];
@@ -53,6 +54,22 @@ function files(dir) {
 
 const strip = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const failures = [];
+// Only allow an existing sentence once in its original file and context.
+// Remove these entries as older pages are edited. Never expand this list.
+const legacy = JSON.parse(fs.readFileSync(new URL('./legacy-decision-copy.json', import.meta.url), 'utf8'));
+const seen = new Set();
+function checkAuthority(text, file, location) {
+  const name = path.relative(root, file).split(path.sep).join('/');
+  for (const claim of decisionClaims(text)) {
+    const key = JSON.stringify([name, location, claim]);
+    const allowed = legacy[name]?.[claim]?.split('+') || [];
+    if (!seen.has(key) && allowed.includes(location)) {
+      seen.add(key);
+      continue;
+    }
+    failures.push(`${name} (${location})\n    Attribute this decision to the guidelines or underwriting: "${claim}"`);
+  }
+}
 const bodyHits = [];
 let answers = 0;
 
@@ -63,6 +80,7 @@ function walk(value, file) {
     const q = strip(value.name);
     const a = strip(value.acceptedAnswer && value.acceptedAnswer.text);
     answers++;
+    checkAuthority(a, file, 'FAQ');
     if (!ALLOW.has(q.toLowerCase().replace(/[‘’]/g, "'"))) {
       for (const re of BANNED) {
         const m = a.match(re);
@@ -81,6 +99,11 @@ for (const file of files(root)) {
   // Page copy: every visible sentence is checked too. Allowed only inside BODY_ALLOW contexts.
   if (!/scenarios\/_TEMPLATE\.html$/.test(file)) {
     const text = strip(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' '));
+    checkAuthority(text, file, 'page');
+    for (const [tag] of html.matchAll(/<meta\s[^>]*>/gi)) {
+      const content = tag.match(/\bcontent="([^"]*)"/i)?.[1];
+      if (content) checkAuthority(content, file, 'metadata');
+    }
     for (const re of BANNED) {
       for (const m of text.matchAll(new RegExp(re.source, 'gi'))) {
         const ctx = text.slice(Math.max(0, m.index - 120), m.index + m[0].length + 120);

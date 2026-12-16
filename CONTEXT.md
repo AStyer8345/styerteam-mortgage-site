@@ -2,7 +2,7 @@
 
 Current state only. Replace, don't append. Updated December 16, 2026.
 
-The Texas CPA page includes sample letter language, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged.
+The Texas CPA page includes sample letter language, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged. The site copy rule reserves first person for service. Attribute eligibility and income treatment to the applicable guidelines and underwriting.
 
 ## Read this first
 

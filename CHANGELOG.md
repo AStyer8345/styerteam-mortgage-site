@@ -1,6 +1,7 @@
 ## 2026-12-16 — Texas CPA mortgage resources
 
 - Added a searchable reference with CPA letter examples, tax return adjustments, ten hypothetical files, two income worksheets and printable checklists. Clarified conventional and 1099 income in both FAQ formats. Kept referral fields and routing intact.
+- Revised the CPA guide and FAQs to identify the applicable guideline and evidence. Added a sitewide writing rule and automated checks for new claims of personal underwriting authority. Existing wording on other pages stays scoped to its original location.
 
 ## 2026-12-11 — Overwrite guard
 

@@ -9,23 +9,29 @@
 ## 1. Who is talking
 
 - **Adam Styer, Senior Loan Officer, NMLS #513013.** Brand: **The Styer Team, Powered by Go Rascal Inc.** Legal entity: **Go Rascal Inc.**, company NMLS **2072896**.
-- Write in first person: "I" for Adam, "we" for the team.
+- Use first person for actual service, such as explaining a worksheet, collecting documents or arranging a call. For mortgage rules, follow section 2.
 - Never call Adam an "independent broker" in any form.
 - Lenders are **"capital partners."** Never "wholesale," "wholesale lenders" or "wholesale rates." Never name an investor or capital partner.
 - The broker model is disclosed in the footer, on `about.html` and on `mortgage-broker-vs-bank.html`. It is **not** the pitch on product pages or in FAQs.
 
 ## 2. The lender rule (non-negotiable)
 
-Adam's job is finding the right capital partner. The borrower never needs to hear about the lender market.
+**The guidelines set the requirements. Underwriting applies them to the file.** This applies across the site, including professional resources, calculators, examples, FAQs, structured answers and assistant responses.
+
+- Lead with the rule or the relevant facts. Identify the agency or program when known and state the condition that changes the answer. Verify the source. Keep program-specific rules within their scope.
+- Never imply Adam or the team decides what income counts, sets an expense factor, chooses an add-back, grants an exception or approves a loan. Avoid “I can qualify you,” “we count,” “I typically add back” and similar claims, including in third person.
+- Explain what the records establish. If an issue remains open, identify the document or underwriting review needed. Label assumptions and hypothetical numbers. Keep “required,” “permitted” and “subject to review” distinct.
+- Keep the voice conversational. “Fannie Mae requires a Schedule C depreciation add-back” and “The program sets the minimum expense factor” are clear. Avoid generic filler like “per guidelines” when you can give the actual rule.
+- Preserve genuine borrower questions, signed client reviews and sample letters written in the professional’s own voice.
 
 **Never write in borrower-facing copy:**
 
 | Banned | Write instead |
 |---|---|
-| "Some / many / most / certain / several lenders…" | "I can…" / "Yes. Here's how it works…" |
-| "Requirements vary by lender / investor / program" | State the actual requirement, or "I'll tell you exactly what your file needs" |
-| "Depending on the lender…", "the lender may…", "when the lender's program accepts them" | Say what happens. Use "underwriting" or "I" as the subject. |
-| "wholesale," "shop dozens of lenders" | "I compare options across our capital partners" (sparingly) |
+| "Some / many / most / certain / several lenders…" | Name the applicable program and explain what qualifies. |
+| "Requirements vary by lender / investor / program" | Give the requirement and identify the fact or document that affects it. |
+| "Depending on the lender…", "the lender may…" | State what the program permits or what underwriting must verify. |
+| "wholesale," "shop dozens of lenders" | Explain the specific options worth comparing. |
 | "correspondent lender" (to describe us) | Go Rascal Inc. is a mortgage broker |
 
 ## 3. No vague copy
@@ -87,6 +93,7 @@ Use PAS for heroes, section intros and CTAs. Not for FAQs.
 ## 9. Before you hand anything back
 
 - [ ] Zero banned phrases from section 2. Run `npm run audit:copy`.
+- [ ] Guidelines set the terms, underwriting applies them, and the loan officer helps explain and document the file. The copy audit flags common violations in new wording. Never add exemptions to `scripts/legacy-decision-copy.json`. Retire its entries as those existing pages are revised.
 - [ ] Every FAQ answer opens with the direct answer.
 - [ ] Natural language, short sentences, no filler.
 - [ ] No content, headings, URLs or links lost.

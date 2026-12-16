@@ -32,3 +32,10 @@ test('worksheets are separate from the referral form and contain no submission f
   assert.match(html, /name="cpa-client-scenario"/);
   assert.match(html, /Do not paste tax returns/);
 });
+
+test('CPA guidance explains the rules without narrating personal decisions', () => {
+  const page = html.split('<main id="main">')[1].split('</main>')[0];
+  const copy = page.replace(/<form[\s\S]*?<\/form>|<div class="cpa-sample">[\s\S]*?<\/div>|<[^>]*>/g, ' ');
+  assert.doesNotMatch(copy, /\b(?:I|me|my)\b/i);
+  assert.match(copy, /Fannie Mae requires depreciation deducted on Schedule C/);
+});
