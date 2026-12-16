@@ -88,6 +88,31 @@
     update();
   });
 
+  guide.querySelectorAll('.cpa-sample').forEach(sample => {
+    const body = sample.querySelector('p');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'cpa-copy';
+    button.textContent = 'Copy';
+    button.setAttribute('aria-label', 'Copy ' + sample.querySelector('h4').textContent);
+    const status = document.createElement('span');
+    status.setAttribute('role', 'status');
+    status.className = 'cpa-copy-status';
+    sample.append(button, status);
+    let timer;
+    button.addEventListener('click', async () => {
+      clearTimeout(timer);
+      try {
+        await navigator.clipboard.writeText(body.textContent.trim());
+        status.textContent = 'Copied';
+      } catch {
+        window.getSelection().selectAllChildren(body);
+        status.textContent = 'Text selected. Use your device’s copy command.';
+      }
+      timer = setTimeout(() => { status.textContent = ''; }, 4000);
+    });
+  });
+
   let restorePrint;
   function preparePrint(id) {
     if (restorePrint) return;

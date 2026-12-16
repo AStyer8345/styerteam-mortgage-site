@@ -127,6 +127,9 @@
   border-radius: 6px;
 }
 #cpa-library .cpa-sample { background: #faf7ef; border-left: 3px solid #b79a58; }
+#cpa-library .cpa-sample p { margin-bottom: .5rem; }
+#cpa-library button.cpa-copy { font-size: .92rem; padding: .5rem .95rem; }
+#cpa-library .cpa-copy-status { margin-inline-start: .6rem; font-size: .92rem; }
 #cpa-library :is(.cpa-sample,.cpa-note,.cpa-pair div) > p:last-child { margin: 0; }
 #cpa-library .cpa-pair, #cpa-library .cpa-calc { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
 #cpa-library .cpa-pair > div { margin: .25rem 0 1rem; }
@@ -146,6 +149,11 @@
   #cpa-library .cpa-pair, #cpa-library .cpa-calc { grid-template-columns: minmax(0,1fr); gap: .75rem; }
 }
 @media print {
+  #cpa-library .cpa-copy-status,
+  #cpa-library[data-printing="cpa-letters"] #cpa-letters :is(summary, #letter-check, .cpa-cites, details > p, details > a) { display: none !important; }
+  #cpa-library[data-printing="cpa-letters"] #cpa-letters details { border: none; padding: 0; }
+  #cpa-library[data-printing="cpa-letters"] .cpa-sample { margin: 9pt 0; padding: 0 0 0 9pt; }
+  #cpa-library[data-printing="cpa-letters"] .cpa-sample h4 { margin: 0 0 2pt; font-size: 11pt; }
   html, body, body #main { padding: 0 !important; margin: 0 !important; min-height: 0 !important; }
   #cpa-library[data-printing="letter-check"] #cpa-letters h3::after { content: ' · Request checklist'; }
   #cpa-library[data-printing]:not([data-printing="all"]) h3 { font-size: 18pt; }

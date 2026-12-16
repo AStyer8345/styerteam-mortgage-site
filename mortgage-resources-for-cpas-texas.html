@@ -359,60 +359,72 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
         <p id="cpa-none" hidden>No matching topics. Try “expense”, “ownership” or “rental”, or clear your search to browse the guide.</p>
         <section id="cpa-letters">
           <h3>CPA letters for a mortgage file</h3>
-          <p>Start with the written underwriting request. Check who can sign, which period the letter must cover and whether a specific form is required. If the CPA can’t provide a letter, ask which other records the program accepts. An expense ratio, ownership history and current operations are three separate questions.</p>
-          <div class="cpa-note"><strong>Before sharing client information</strong>
-            <p>Check your engagement, firm policy and applicable professional standards. Obtain the required written consent before disclosing protected information, including any applicable Section 7216 consent. Use a secure channel. Ask first whether the client can provide existing records directly. A CPA can decline any request or limit a response to work performed. These examples illustrate the information underwriting asks about. They are not professional association forms or a recommendation to sign.</p>
-          </div>
+          <p>Copy the wording that matches the request onto firm letterhead. Replace the examples with the dates and percentages supported by the client’s records.</p>
+          <button type="button" data-print="cpa-letters" hidden>Print sample letters</button>
           <details id="expense-letter" open>
-            <summary>Expense factor letter for a bank statement loan</summary>
-            <p><strong>The expense factor is the share of gross revenue that goes toward business expenses.</strong> It answers a different question from the profit margin. If the records show $90,000 of qualifying expenses on $300,000 in gross revenue, the expense ratio is 30% and the remaining margin is 70%.</p>
-            <p>The program’s definition of expenses determines which costs belong in the calculation. Check the treatment of cost of goods sold, payroll, owner compensation and depreciation. Use the same entity, period and accounting basis for expenses and revenue. Exclude an expense only when the method allows it and the records support the adjustment.</p>
-            <p>The loan program can specify a standard expense factor, accept a signed ratio based on a filed return or use a qualifying profit and loss statement (P&amp;L) checked against deposits. A program can impose a minimum factor or require the preparer who filed the most recent return. A letter alone doesn’t set the factor.</p>
+            <summary>Expense factor for a bank statement loan</summary>
             <div class="cpa-sample">
-              <h4>Sample wording for the firm to evaluate</h4>
-              <p>[Date] · To [authorized recipient] · Re [business legal name]</p>
-              <p>Our firm prepared [return and year, if true]. For the period [start through end], [identify record and accounting basis] reports gross revenue of [amount] and [specify included expense categories] totaling [amount]. Dividing those expenses by gross revenue gives [percentage]%. The calculation [describe treatment of depreciation, owner compensation and other adjustments].</p>
-              <p>[Firm letterhead, professional’s name, signature, credentials, license details if required and business contact information]</p>
+              <h4>Expense limit · 50% example</h4>
+              <p>For [year], [Business Name]’s expenses did not exceed 50% of gross revenue.</p>
             </div>
-            <p>Describe only work actually performed. If the request specifies an expense ceiling the records don’t support, report the actual figures or decline the request. Ask about alternative documentation if the request calls for a forecast or a different expense definition. Include any limitations your firm requires.</p>
+            <div class="cpa-sample">
+              <h4>Exact expense ratio · 25% example</h4>
+              <p>For [year], [Business Name]’s expenses were 25% of gross revenue.</p>
+            </div>
+            <p>Use “did not exceed” when the request allows a maximum. If it asks for the actual expense ratio, give the exact percentage.</p>
             <a href="#bank-math">Try the expense factor worksheet →</a>
           </details>
           <details id="history-letter">
-            <summary>How long has the client been in business? Ownership and start dates</summary>
-            <p><strong>Separate the date the business started from the date the client became an owner.</strong> A state filing can show formation, a purchase agreement can document acquisition, and tax records can show activity over specific periods. The date a CPA took on a client is a fourth date.</p>
+            <summary>Time in business and ownership</summary>
             <div class="cpa-sample">
-              <h4>Sample business history and ownership wording</h4>
-              <p>[Date] · To [authorized recipient] · Re [business legal name and DBA]</p>
-              <p>Our firm has provided [specific services] since [date]. The [formation record] is dated [date]. The earliest business activity shown in [records reviewed] is [month/year]. The [ownership record] lists [owner] with a [percentage]% interest effective [date]. Our records cover [period].</p>
-              <p>[Professional’s name, firm, credentials, business phone and signature]</p>
+              <h4>Business established</h4>
+              <p>[Business Name] was established on [date].</p>
             </div>
-            <p>If the records only show ownership at year-end, state that date. Don’t infer continuous ownership. For a sole proprietor who later formed an LLC, a timeline can link the earlier Schedule C, registration, contracts and current entity. Explain any acquisition, change in partners or new line of work separately.</p>
+            <div class="cpa-sample">
+              <h4>Ownership history</h4>
+              <p>[Client Name] has owned [percentage]% of [Business Name] since [date].</p>
+            </div>
+            <div class="cpa-sample">
+              <h4>Business history and expenses in one letter</h4>
+              <p>[Business Name] was established on [date]. [Client Name] has owned [percentage]% of the business since [date]. For [year], business expenses did not exceed [percentage]% of gross revenue.</p>
+            </div>
           </details>
           <details id="operating-letter">
-            <summary>Current operations, return preparation and P&amp;L requests</summary>
-            <p><strong>A filed return documents a past period.</strong> A request for evidence of current operations should specify the verification date and acceptable records. A recent paid invoice and matching business deposit can document activity. A current license or state certificate of good standing alone doesn’t show current revenue.</p>
-            <div class="cpa-sample"><h4>Limited response about prior work</h4>
-              <p>Our firm prepared [specific return] for [entity] for the year ended [date] using information provided by the client. Our engagement covered [scope]. We have not assessed the client’s ability to repay a loan.</p>
+            <summary>Current operations, tax returns and P&amp;L</summary>
+            <div class="cpa-sample">
+              <h4>Active business</h4>
+              <p>[Business Name] is operating as of [date].</p>
             </div>
-            <p>Use the last sentence only if accurate. For a P&amp;L request, check the program’s requirements for the reporting period, preparer credentials, signatures and supporting statements. A preparation engagement, a review and an audit are distinct services. A signature request doesn’t change the service performed.</p>
+            <div class="cpa-sample">
+              <h4>Tax return preparation</h4>
+              <p>Our firm prepared the [year] tax return for [Business Name].</p>
+            </div>
+            <div class="cpa-sample">
+              <h4>Profit and loss statement</h4>
+              <p>Our firm prepared the attached profit and loss statement for [Business Name] covering [start date] through [end date].</p>
+            </div>
           </details>
           <details id="withdrawal-letter">
-            <summary>Business funds, solvency and “no adverse impact” requests</summary>
-            <p><strong>Underwriting evaluates the effect of a business withdrawal.</strong> Fannie Mae requires a cash flow analysis when the same business provides qualifying income and funds for closing or reserves. Relevant records include cash balances, upcoming payroll, payables, seasonal needs and the proposed draw. The CPA can document facts within the engagement without predicting solvency.</p>
-            <div class="cpa-sample"><h4>Sample response when the firm declines</h4>
-              <p>Our engagement does not include an opinion on solvency, future earnings, repayment ability or the effect of a proposed withdrawal. Please direct requests for supporting financial records to the client through your secure document process.</p>
+            <summary>Access to business funds</summary>
+            <div class="cpa-sample">
+              <h4>Business account access</h4>
+              <p>[Client Name] is authorized to withdraw funds from [Business Name]’s business account.</p>
             </div>
-            <p>If the firm declines a letter, ask whether the program accepts an existing return, ownership agreement, balance sheet or recent statements. For an expense request, check whether the program offers a standard expense factor. Confirm any outstanding conditions before relying on the estimate.</p>
+            <div class="cpa-sample">
+              <h4>Business account balance</h4>
+              <p>As of [date], [Business Name]’s business account had a balance of $[amount].</p>
+            </div>
+            <p>When the same business provides qualifying income and funds for closing or reserves, Fannie Mae requires underwriting to assess the withdrawal’s impact on cash flow.</p>
           </details>
           <details id="letter-check">
             <summary>Print the CPA letter request checklist</summary>
             <ul>
-              <li>Identify the authorized recipient, purpose and exact condition. Check client consent and firm policy.</li>
-              <li>Confirm eligible signer, recent return preparation requirement, independence restrictions, letterhead, date, contact details, credentials and signature.</li>
-              <li>Match the legal entity, DBA, reporting period, ownership percentage and effective date to the records.</li>
-              <li>Separate formation, operating history, ownership history and evidence of current activity.</li>
-              <li>For an expense factor, reconcile gross receipts, expenses, exclusions and calculation basis. Label the expense percentage and the remaining margin separately.</li>
-              <li>Remove unsupported statements and decline requests outside the engagement. Confirm secure delivery and any alternative documentation with the loan team.</li>
+              <li>Confirm the client’s permission and the intended recipient.</li>
+              <li>Check the requested period, signer and any required form.</li>
+              <li>Use the business’s legal name and verify the dates and percentages.</li>
+              <li>For an expense letter, check whether the request calls for a maximum or the actual ratio.</li>
+              <li>Use firm letterhead. Include the date, signature, credentials and contact information.</li>
+              <li>Send the signed letter through the secure channel provided.</li>
             </ul>
             <button type="button" data-print="letter-check" hidden>Print letter checklist</button>
           </details>
@@ -625,7 +637,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
           <details id="cpa-example-9">
             <summary>9. A client needs business funds to close</summary>
             <p>The company has $140,000 in cash. A proposed $65,000 draw leaves $75,000. Payroll, taxes and near-term vendor bills total $82,000. That leaves a $7,000 gap before new collections.</p>
-            <p><strong>Cash available.</strong> Check when receivables are due and whether other funds are available. The $7,000 gap flags a timing issue. It doesn’t establish solvency or eligibility.</p>
+            <p><strong>Cash available.</strong> Check when receivables are due and whether other funds are available. The $7,000 gap flags a timing issue. Underwriting still needs to verify the source of funds.</p>
           </details>
           <details id="cpa-example-10">
             <summary>10. A client is keeping a former home as an investment</summary>

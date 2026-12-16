@@ -39,3 +39,14 @@ test('CPA guidance explains the rules without narrating personal decisions', () 
   assert.doesNotMatch(copy, /\b(?:I|me|my)\b/i);
   assert.match(copy, /Fannie Mae requires depreciation deducted on Schedule C/);
 });
+
+test('CPA letter bodies use short factual statements without worksheets or refusal language', () => {
+  const letters = guide.slice(guide.indexOf('id="cpa-letters"'), guide.indexOf('id="cpa-deductions"'));
+  const samples = [...letters.matchAll(/<div class="cpa-sample">\s*<h4>.*?<\/h4>\s*<p>(.*?)<\/p>/g)];
+  assert.equal(samples.length, 10);
+  for (const [, body] of samples) assert.ok(body.split(/\s+/).length <= 35, body);
+  assert.match(letters, /expenses did not exceed 50% of gross revenue/);
+  assert.match(letters, /expenses were 25% of gross revenue/);
+  assert.match(letters, /\[Business Name\] was established on \[date\]\./);
+  assert.doesNotMatch(letters, /solvency|earliest business activity|decline|dividing|our engagement/i);
+});
