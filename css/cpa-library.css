@@ -1,4 +1,4 @@
-/* This stylesheet is only loaded by the CPA resource page. */
+/* Shared by the CPA and financial advisor reference guides. */
 .professional-page .pro-hero .cpa-byline { font-size: .93rem; line-height: 1.6; color: #445362; }
 .professional-page .pro-hero .cpa-byline a { font-weight: 600; color: #164b68; text-decoration: underline; }
 .professional-page .pro-hero-grid { row-gap: 1.25rem; }
@@ -36,27 +36,27 @@
 }
 .professional-page .pro-hero .cpa-jumps a::after { content: '↓'; color: #eed08a; }
 .professional-page .pro-hero .cpa-jumps a:hover { text-decoration: underline; }
-.cpa-mobile-jump, #cpa-library a.cpa-back { display: none; }
+.cpa-mobile-jump, :is(#cpa-library, #advisor-library) a.cpa-back { display: none; }
 @media (min-width: 901px) {
   .professional-page .pro-hero-grid { grid-template-rows: max-content 1fr; }
   .professional-page .pro-hero-grid > div:first-child { grid-row: 1 / 3; }
 }
 @media (max-width: 900px) {
-  .professional-page .pro-hero .cpa-mobile-jump, #cpa-library a.cpa-back {
+  .professional-page .pro-hero .cpa-mobile-jump, :is(#cpa-library, #advisor-library) a.cpa-back {
     display: inline-block;
     padding: .65rem 0;
     color: #164b68;
     text-decoration: underline;
   }
 }
-#cpa-library a {
+:is(#cpa-library, #advisor-library) a {
   color: #164b68;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: .2em;
   text-decoration-thickness: 1px;
 }
-#cpa-library {
+:is(#cpa-library, #advisor-library) {
   --ink: #112b44;
   --line: #d5dce0;
   --brass: #815e29;
@@ -66,10 +66,10 @@
   padding: clamp(36px,5vw,76px) 0;
   overflow-wrap: anywhere;
 }
-#cpa-library [hidden] { display: none !important; }
-#cpa-library, #cpa-library [id] { scroll-margin-top: 110px; }
-#cpa-library .cpa-shell { width: min(1120px, 92%); margin: auto; }
-#cpa-library .cpa-mast {
+:is(#cpa-library, #advisor-library) [hidden] { display: none !important; }
+:is(#cpa-library, #advisor-library), :is(#cpa-library, #advisor-library) [id] { scroll-margin-top: 110px; }
+:is(#cpa-library, #advisor-library) .cpa-shell { width: min(1120px, 92%); margin: auto; }
+:is(#cpa-library, #advisor-library) .cpa-mast {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -79,22 +79,22 @@
   padding-bottom: 1.5rem;
   gap: 1rem;
 }
-#cpa-library :is(h2,h3,h4,p,ul,ol,dl) { max-width: none; margin: 0 0 1rem; text-align: left; }
-#cpa-library :is(h2,h3,h4) { color: var(--ink); line-height: 1.18; text-wrap: balance; }
-#cpa-library h2 { font-size: clamp(2rem,4vw,3rem); }
-#cpa-library h3 { font-size: clamp(1.55rem,3vw,2.05rem); }
-#cpa-library h4 { font-size: 1.16rem; }
-#cpa-library :is(p,li,dd,dt) { font-size: 1.03rem; line-height: 1.65; color: #364857; }
-#cpa-library .cpa-mast p { max-width: 68ch; margin: 0; }
-#cpa-library p.cpa-label { font-size: .78rem; color: var(--brass); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin-bottom: .5rem; }
-#cpa-library .cpa-layout { display: grid; grid-template-columns: 262px minmax(0,1fr); gap: clamp(32px,5vw,76px); }
-#cpa-library .cpa-rail { position: sticky; top: 100px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; padding: 4px; }
-#cpa-library .cpa-rail nav { display: grid; grid-template-columns: minmax(0,1fr); position: static; background: white; padding: 0; margin: .35rem 0 1rem; }
-#cpa-library .cpa-rail nav a { padding: .55rem .2rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; line-height: 1.4; font-size: .96rem; }
-#cpa-library .cpa-rail nav a:hover { color: var(--brass); background: #faf7ef; }
-#cpa-library .cpa-feedback { display: flex; align-items: center; justify-content: space-between; font-size: .9rem; }
-#cpa-library #cpa-clear { background: none; color: #164b68; padding: .5rem; text-decoration: underline; }
-#cpa-library button {
+:is(#cpa-library, #advisor-library) :is(h2,h3,h4,p,ul,ol,dl) { max-width: none; margin: 0 0 1rem; text-align: left; }
+:is(#cpa-library, #advisor-library) :is(h2,h3,h4) { color: var(--ink); line-height: 1.18; text-wrap: balance; }
+:is(#cpa-library, #advisor-library) h2 { font-size: clamp(2rem,4vw,3rem); }
+:is(#cpa-library, #advisor-library) h3 { font-size: clamp(1.55rem,3vw,2.05rem); }
+:is(#cpa-library, #advisor-library) h4 { font-size: 1.16rem; }
+:is(#cpa-library, #advisor-library) :is(p,li,dd,dt) { font-size: 1.03rem; line-height: 1.65; color: #364857; }
+:is(#cpa-library, #advisor-library) .cpa-mast p { max-width: 68ch; margin: 0; }
+:is(#cpa-library, #advisor-library) p.cpa-label { font-size: .78rem; color: var(--brass); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin-bottom: .5rem; }
+:is(#cpa-library, #advisor-library) .cpa-layout { display: grid; grid-template-columns: 262px minmax(0,1fr); gap: clamp(32px,5vw,76px); }
+:is(#cpa-library, #advisor-library) .cpa-rail { position: sticky; top: 100px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; padding: 4px; }
+:is(#cpa-library, #advisor-library) .cpa-rail nav { display: grid; grid-template-columns: minmax(0,1fr); position: static; background: white; padding: 0; margin: .35rem 0 1rem; }
+:is(#cpa-library, #advisor-library) .cpa-rail nav a { padding: .55rem .2rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; line-height: 1.4; font-size: .96rem; }
+:is(#cpa-library, #advisor-library) .cpa-rail nav a:hover { color: var(--brass); background: #faf7ef; }
+:is(#cpa-library, #advisor-library) .cpa-feedback { display: flex; align-items: center; justify-content: space-between; font-size: .9rem; }
+:is(#cpa-library, #advisor-library) :is(#cpa-clear, #advisor-clear) { background: none; color: #164b68; padding: .5rem; text-decoration: underline; }
+:is(#cpa-library, #advisor-library) button {
   background: var(--ink);
   color: white;
   font: inherit;
@@ -104,77 +104,89 @@
   border-radius: 6px;
   cursor: pointer;
 }
-#cpa-library button:hover { background: #21516c; }
-#cpa-library :focus-visible { outline: 3px solid #ad781c; outline-offset: 2px; }
-#cpa-library label { display: block; color: var(--ink); font-size: .95rem; font-weight: 600; }
-#cpa-library :is(input,select) { display: block; box-sizing: border-box; width: 100%; margin: .4rem 0 0; height: 46px; background: white; color: var(--ink); font-weight: 400; font-family: inherit; font-size: 1rem; padding: 0 .8rem; border: 1px solid #85919a; border-radius: 5px; }
-#cpa-library .cpa-book section { padding: 0; background: white; }
-#cpa-library .cpa-book section + section { margin-top: 3.3rem; }
-#cpa-library details { border: 0; border-top: 1px solid var(--line); margin: 0; padding: 0; background: white; }
-#cpa-library details:last-of-type { border-bottom: 1px solid var(--line); }
-#cpa-library summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.05rem 0; font-weight: 650; font-size: 1.08rem; line-height: 1.45; color: var(--ink); list-style: none; cursor: pointer; }
-#cpa-library summary::-webkit-details-marker { display: none; }
-#cpa-library summary::after { content: '+'; color: var(--brass); font-size: 1.5rem; line-height: 1; }
-#cpa-library details[open] > summary::after { content: '−'; }
-#cpa-library details[open] { padding-bottom: 1rem; }
-#cpa-library summary:hover, #cpa-library a:hover { color: var(--brass); }
-#cpa-library :is(ul,ol) { padding-inline-start: 1.2em; }
-#cpa-library li { margin: .6rem 0; }
-#cpa-library dt { font-weight: 700; }
-#cpa-library dd { margin: .25rem 0 1rem; }
-#cpa-library .cpa-note, #cpa-library .cpa-sample, #cpa-library .cpa-pair > div, #cpa-library .cpa-calc {
+:is(#cpa-library, #advisor-library) button:hover { background: #21516c; }
+:is(#cpa-library, #advisor-library) :focus-visible { outline: 3px solid #ad781c; outline-offset: 2px; }
+:is(#cpa-library, #advisor-library) label { display: block; color: var(--ink); font-size: .95rem; font-weight: 600; }
+:is(#cpa-library, #advisor-library) :is(input,select) { display: block; box-sizing: border-box; width: 100%; margin: .4rem 0 0; height: 46px; background: white; color: var(--ink); font-weight: 400; font-family: inherit; font-size: 1rem; padding: 0 .8rem; border: 1px solid #85919a; border-radius: 5px; }
+:is(#cpa-library, #advisor-library) .cpa-book section { padding: 0; background: white; }
+:is(#cpa-library, #advisor-library) .cpa-book section + section { margin-top: 3.3rem; }
+:is(#cpa-library, #advisor-library) details { border: 0; border-top: 1px solid var(--line); margin: 0; padding: 0; background: white; }
+:is(#cpa-library, #advisor-library) details:last-of-type { border-bottom: 1px solid var(--line); }
+:is(#cpa-library, #advisor-library) summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.05rem 0; font-weight: 650; font-size: 1.08rem; line-height: 1.45; color: var(--ink); list-style: none; cursor: pointer; }
+:is(#cpa-library, #advisor-library) summary::-webkit-details-marker { display: none; }
+:is(#cpa-library, #advisor-library) summary::after { content: '+'; color: var(--brass); font-size: 1.5rem; line-height: 1; }
+:is(#cpa-library, #advisor-library) details[open] > summary::after { content: '−'; }
+:is(#cpa-library, #advisor-library) details[open] { padding-bottom: 1rem; }
+:is(#cpa-library, #advisor-library) summary:hover, :is(#cpa-library, #advisor-library) a:hover { color: var(--brass); }
+:is(#cpa-library, #advisor-library) :is(ul,ol) { padding-inline-start: 1.2em; }
+:is(#cpa-library, #advisor-library) li { margin: .6rem 0; }
+:is(#cpa-library, #advisor-library) dt { font-weight: 700; }
+:is(#cpa-library, #advisor-library) dd { margin: .25rem 0 1rem; }
+:is(#cpa-library, #advisor-library) .cpa-note, :is(#cpa-library, #advisor-library) .cpa-sample, :is(#cpa-library, #advisor-library) .cpa-pair > div, :is(#cpa-library, #advisor-library) .cpa-calc {
   margin: 1.25rem 0;
   padding: clamp(16px,2.5vw,24px);
   background: #f1f5f7;
   border-radius: 6px;
 }
-#cpa-library .cpa-sample { background: #faf7ef; border-left: 3px solid #b79a58; }
-#cpa-library .cpa-sample p { margin-bottom: .5rem; }
-#cpa-library button.cpa-copy { font-size: .92rem; padding: .5rem .95rem; }
-#cpa-library .cpa-copy-status { margin-inline-start: .6rem; font-size: .92rem; }
-#cpa-library :is(.cpa-sample,.cpa-note,.cpa-pair div) > p:last-child { margin: 0; }
-#cpa-library .cpa-pair, #cpa-library .cpa-calc { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
-#cpa-library .cpa-pair > div { margin: .25rem 0 1rem; }
-#cpa-library .cpa-calc output { align-self: center; font-size: 1.08rem; font-weight: 700; grid-column: 1 / -1; }
-#cpa-library .cpa-calc button { justify-self: start; grid-column: 1 / -1; }
-#cpa-library details + p, #cpa-library p.cpa-cites, #cpa-library p.cpa-credit { margin-top: 1rem; }
-#cpa-library p.cpa-cites, #cpa-library p.cpa-credit { color: #526576; font-size: .9rem; }
-#cpa-library p.cpa-credit { border-top: 1px solid var(--line); padding-top: 1rem; }
+:is(#cpa-library, #advisor-library) .cpa-sample { background: #faf7ef; border-left: 3px solid #b79a58; }
+:is(#cpa-library, #advisor-library) .cpa-sample p { margin-bottom: .5rem; }
+:is(#cpa-library, #advisor-library) button.cpa-copy { font-size: .92rem; padding: .5rem .95rem; }
+:is(#cpa-library, #advisor-library) .cpa-copy-status { margin-inline-start: .6rem; font-size: .92rem; }
+:is(#cpa-library, #advisor-library) :is(.cpa-sample,.cpa-note,.cpa-pair div) > p:last-child { margin: 0; }
+:is(#cpa-library, #advisor-library) .cpa-pair, :is(#cpa-library, #advisor-library) .cpa-calc { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+:is(#cpa-library, #advisor-library) .cpa-pair > div { margin: .25rem 0 1rem; }
+:is(#cpa-library, #advisor-library) .cpa-calc output { align-self: center; font-size: 1.08rem; font-weight: 700; grid-column: 1 / -1; }
+:is(#cpa-library, #advisor-library) .cpa-calc button { justify-self: start; grid-column: 1 / -1; }
+:is(#cpa-library, #advisor-library) details + p, :is(#cpa-library, #advisor-library) p.cpa-cites, :is(#cpa-library, #advisor-library) p.cpa-credit { margin-top: 1rem; }
+:is(#cpa-library, #advisor-library) p.cpa-cites, :is(#cpa-library, #advisor-library) p.cpa-credit { color: #526576; font-size: .9rem; }
+:is(#cpa-library, #advisor-library) p.cpa-credit { border-top: 1px solid var(--line); padding-top: 1rem; }
 @media (max-width: 880px) {
-  #cpa-library .cpa-layout { display: block; }
-  #cpa-library .cpa-rail { position: static; max-height: none; overflow: visible; margin-bottom: 2rem; }
-  #cpa-library .cpa-rail nav { grid-template-columns: 1fr 1fr; column-gap: .7rem; }
-  #cpa-library .cpa-rail nav a { font-size: .9rem; }
+  :is(#cpa-library, #advisor-library) .cpa-layout { display: block; }
+  :is(#cpa-library, #advisor-library) .cpa-rail { position: static; max-height: none; overflow: visible; margin-bottom: 2rem; }
+  :is(#cpa-library, #advisor-library) .cpa-rail nav { grid-template-columns: 1fr 1fr; column-gap: .7rem; }
+  :is(#cpa-library, #advisor-library) .cpa-rail nav a { font-size: .9rem; }
 }
 @media (max-width: 640px) {
-  #cpa-library .cpa-shell { width: calc(100% - 40px); }
-  #cpa-library .cpa-pair, #cpa-library .cpa-calc { grid-template-columns: minmax(0,1fr); gap: .75rem; }
+  :is(#cpa-library, #advisor-library) .cpa-shell { width: calc(100% - 40px); }
+  :is(#cpa-library, #advisor-library) .cpa-pair, :is(#cpa-library, #advisor-library) .cpa-calc { grid-template-columns: minmax(0,1fr); gap: .75rem; }
 }
+#advisor-library .cpa-calc label { display: flex; flex-direction: column; justify-content: space-between; }
+#advisor-library .cpa-calc output { white-space: pre-line; line-height: 1.55; }
+#advisor-library #advisor-checklist { margin-bottom: 1.5rem; }
+#advisor-library .worksheet-paper { display: none; }
 @media print {
-  #cpa-library .cpa-copy-status,
-  #cpa-library[data-printing="cpa-letters"] #cpa-letters :is(summary, #letter-check, .cpa-cites, details > p, details > a) { display: none !important; }
-  #cpa-library[data-printing="cpa-letters"] #cpa-letters details { border: none; padding: 0; }
-  #cpa-library[data-printing="cpa-letters"] .cpa-sample { margin: 9pt 0; padding: 0 0 0 9pt; }
-  #cpa-library[data-printing="cpa-letters"] .cpa-sample h4 { margin: 0 0 2pt; font-size: 11pt; }
+  #advisor-library .worksheet-paper { display: block; break-inside: avoid; padding: 4pt 0; }
+  #advisor-library .worksheet-paper p { line-height: 1.7; }
+  #advisor-library #client-language { break-before: page; }
+  #advisor-library #client-language details { break-inside: avoid; }
+  #advisor-library #client-language .cpa-sample { margin: 5pt 0; padding: 0 0 0 9pt; }
+  #advisor-library #client-language .cpa-sample h4 { display: none; }
+  #advisor-library :is(#planning-worksheets,#advisor-examples,#advisor-case-6) { break-before: page; }
+  #advisor-library #advisor-examples details { break-inside: avoid; margin-bottom: 9pt; }
+  :is(#cpa-library, #advisor-library) .cpa-copy-status,
+  :is(#cpa-library, #advisor-library)[data-printing="cpa-letters"] #cpa-letters :is(summary, #letter-check, .cpa-cites, details > p, details > a) { display: none !important; }
+  :is(#cpa-library, #advisor-library)[data-printing="cpa-letters"] #cpa-letters details { border: none; padding: 0; }
+  :is(#cpa-library, #advisor-library)[data-printing="cpa-letters"] .cpa-sample { margin: 9pt 0; padding: 0 0 0 9pt; }
+  :is(#cpa-library, #advisor-library)[data-printing="cpa-letters"] .cpa-sample h4 { margin: 0 0 2pt; font-size: 11pt; }
   html, body, body #main { padding: 0 !important; margin: 0 !important; min-height: 0 !important; }
-  #cpa-library[data-printing="letter-check"] #cpa-letters h3::after { content: ' · Request checklist'; }
-  #cpa-library[data-printing]:not([data-printing="all"]) h3 { font-size: 18pt; }
-  #cpa-library[data-printing]:not([data-printing="all"]) li { font-size: 11pt !important; margin: 10pt 0; }
-  #cpa-library .cpa-credit, #cpa-library #cpa-checklist { break-inside: avoid; }
-  #cpa-library #cpa-checklist { break-before: page; }
-  #cpa-library[data-printing="cpa-checklist"] #cpa-checklist { break-before: auto; }
-  #cpa-library details[open] { padding-bottom: 2pt; }
-  body > :not(main):not(:has(main)), main > :not(#cpa-library), #cpa-library .cpa-rail,
-  #cpa-library a.cpa-back, #cpa-library button, #cpa-library #cpa-none, #cpa-library .cpa-handoff,
-  #cpa-library summary::after, #cpa-library .cpa-calc { display: none !important; }
-  #cpa-library .cpa-shell, #cpa-library .cpa-layout, #cpa-library .cpa-book, #cpa-library .cpa-mast { display: block; width: 100%; }
-  #cpa-library, #cpa-library .cpa-mast { padding: 0; margin: 0; }
-  #cpa-library .cpa-book section { margin: 14pt 0 !important; }
-  #cpa-library :is(p,li,dt,dd) { font-size: 10pt !important; line-height: 1.35; margin-bottom: 6pt; }
-  #cpa-library :is(h2,h3,h4,summary) { break-after: avoid; margin: 6pt 0; padding: 0; font-size: 13pt; }
-  #cpa-library :is(li,.cpa-sample,.cpa-pair) { break-inside: avoid; }
-  #cpa-library :is(.cpa-tasks,#letter-check ul) { list-style-type: '□  '; }
-  #cpa-library[data-printing="letter-check"] #cpa-letters > :not(#letter-check):not(h3),
-  #cpa-library[data-printing="letter-check"] #letter-check summary,
-  #cpa-library[data-printing]:not([data-printing="all"]) .cpa-mast { display: none !important; }
+  :is(#cpa-library, #advisor-library)[data-printing="letter-check"] #cpa-letters h3::after { content: ' · Request checklist'; }
+  :is(#cpa-library, #advisor-library)[data-printing]:not([data-printing="all"]) h3 { font-size: 18pt; }
+  :is(#cpa-library, #advisor-library)[data-printing]:not([data-printing="all"]) li { font-size: 11pt !important; margin: 10pt 0; }
+  :is(#cpa-library, #advisor-library) .cpa-credit, :is(#cpa-library, #advisor-library) :is(#cpa-checklist, #advisor-checklist) { break-inside: avoid; }
+  :is(#cpa-library, #advisor-library) :is(#cpa-checklist, #advisor-checklist) { break-before: page; }
+  :is(#cpa-library, #advisor-library):is([data-printing="cpa-checklist"], [data-printing="advisor-checklist"]) :is(#cpa-checklist, #advisor-checklist) { break-before: auto; }
+  :is(#cpa-library, #advisor-library) details[open] { padding-bottom: 2pt; }
+  body > :not(main):not(:has(main)), main > :not(:is(#cpa-library, #advisor-library)), :is(#cpa-library, #advisor-library) .cpa-rail,
+  :is(#cpa-library, #advisor-library) a.cpa-back, :is(#cpa-library, #advisor-library) button, :is(#cpa-library, #advisor-library) :is(#cpa-none, #advisor-none), :is(#cpa-library, #advisor-library) .cpa-handoff,
+  :is(#cpa-library, #advisor-library) summary::after, :is(#cpa-library, #advisor-library) .cpa-calc { display: none !important; }
+  :is(#cpa-library, #advisor-library) .cpa-shell, :is(#cpa-library, #advisor-library) .cpa-layout, :is(#cpa-library, #advisor-library) .cpa-book, :is(#cpa-library, #advisor-library) .cpa-mast { display: block; width: 100%; }
+  :is(#cpa-library, #advisor-library), :is(#cpa-library, #advisor-library) .cpa-mast { padding: 0; margin: 0; }
+  :is(#cpa-library, #advisor-library) .cpa-book section { margin: 14pt 0 !important; }
+  :is(#cpa-library, #advisor-library) :is(p,li,dt,dd) { font-size: 10pt !important; line-height: 1.35; margin-bottom: 6pt; }
+  :is(#cpa-library, #advisor-library) :is(h2,h3,h4,summary) { break-after: avoid; margin: 6pt 0; padding: 0; font-size: 13pt; }
+  :is(#cpa-library, #advisor-library) :is(li,.cpa-sample,.cpa-pair) { break-inside: avoid; }
+  :is(#cpa-library, #advisor-library) :is(.cpa-tasks,#letter-check ul) { list-style-type: '□  '; }
+  :is(#cpa-library, #advisor-library)[data-printing="letter-check"] #cpa-letters > :not(#letter-check):not(h3),
+  :is(#cpa-library, #advisor-library)[data-printing="letter-check"] #letter-check summary,
+  :is(#cpa-library, #advisor-library)[data-printing]:not([data-printing="all"]) .cpa-mast { display: none !important; }
 }

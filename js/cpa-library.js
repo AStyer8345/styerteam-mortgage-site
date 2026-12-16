@@ -1,14 +1,16 @@
 (() => {
   'use strict';
-  const guide = document.querySelector('#cpa-library');
+  const guide = document.querySelector('#cpa-library, #advisor-library');
   if (!guide) return;
-  const search = guide.querySelector('#cpa-find');
-  const reset = guide.querySelector('#cpa-clear');
+  const search = guide.querySelector('.cpa-search input');
+  const reset = guide.querySelector('.cpa-feedback button');
   const sections = [...guide.querySelectorAll('.cpa-book > section')];
   const entries = [...guide.querySelectorAll('details')];
   const normalize = text => text.toLowerCase()
     .replace(/(k|1120|w)[ -](1|s|2)\b/g, '$1$2')
     .replace(/p\s*(&|and)\s*l\b/g, 'profit loss')
+    .replace(/\b401\s*\(?k\)?/g, '401k')
+    .replace(/\b(rmd|rsu)s?\b/g, '$1')
     .replace(/[^a-z0-9]+/g, ' ').trim();
   const index = sections.map(section => {
     const intro = [...section.children].filter(el => !el.matches('details, .cpa-cites, button'));
@@ -42,8 +44,8 @@
     }
     if (!query) saved = null;
     reset.hidden = !search.value;
-    guide.querySelector('#cpa-none').hidden = count > 0;
-    guide.querySelector('#cpa-count').textContent = query ? count + (count === 1 ? ' section' : ' sections') : '';
+    guide.querySelector('#cpa-none, #advisor-none').hidden = count > 0;
+    guide.querySelector('.cpa-feedback [role="status"]').textContent = query ? count + (count === 1 ? ' section' : ' sections') : '';
   }
   function clearSearch() {
     search.value = '';
@@ -67,13 +69,34 @@
     const fields = [...calc.querySelectorAll('input, select')];
     const defaults = fields.map(field => field.value);
     const result = calc.querySelector('output');
+    const method = calc.dataset.method;
     function update() {
       if (fields.some(field => !field.validity.valid)) {
-        result.textContent = 'Complete each field. Use 0–100 for percentages. Only net profit or loss can be negative.';
+        result.textContent = method === 'liquidity' || method === 'draw'
+          ? 'Enter zero or a positive amount in every field.'
+          : 'Complete each field. Use 0–100 for percentages. Only net profit or loss can be negative.';
         return;
       }
       const [a, b, c, d] = fields.map(field => Number(field.value));
-      const bank = calc.dataset.method === 'bank';
+      if (method === 'liquidity') {
+        const remaining = a - b - c;
+        const gap = remaining - d;
+        result.textContent = !Number.isFinite(gap) ? 'Check the amounts entered.' :
+          (remaining < 0 ? 'Funding shortfall ' + money.format(-remaining) : 'Cash remaining ' + money.format(remaining)) +
+          '\n' + money.format(Math.abs(gap)) + (gap < 0 ? ' below target' : gap > 0 ? ' above target' : ' gap to target');
+        return;
+      }
+      if (method === 'draw') {
+        const average = a / 12;
+        const total = b * 36;
+        result.textContent = !Number.isFinite(total) ? 'Check the amounts entered.' :
+          'Historical monthly average ' + money.format(average) +
+          '\n' + 'Monthly change ' + money.format(b - average) +
+          '\n36 months of draws ' + money.format(total) +
+          '\n' + (c >= total ? 'Remaining balance ' : 'Shortfall ') + money.format(Math.abs(c - total));
+        return;
+      }
+      const bank = method === 'bank';
       const monthly = bank ? a * ((100 - c) / 100) * (d / 100) / b : (a + b + c - d) / 12;
       result.textContent = !Number.isFinite(monthly) ? 'Check the amounts entered.' :
         money.format(monthly) + ' per month' +

@@ -1,3 +1,7 @@
+## 2026-12-16 — Financial advisor mortgage guide
+
+- Expanded the Texas financial advisor page with sourced retirement and liquidity guidance, ten client examples, five messages, two planning worksheets and a printable meeting checklist. Added a contextual link from the asset depletion guide. Updated the advisor headline, metadata, FAQ answers and matching preservation entry. Retired two first-person copy exceptions.
+
 ## 2026-12-16 — Texas CPA mortgage resources
 
 - Updated the approved CPA headline, search and sharing descriptions, byline and matching article metadata. Added four answers on CPA mortgage documentation and a direct link from the bank statement guide. Refreshed the content baseline only for the CPA page.
