@@ -1,4 +1,6 @@
 /* This stylesheet is only loaded by the CPA resource page. */
+.professional-page .pro-hero .cpa-byline { font-size: .93rem; line-height: 1.6; color: #445362; }
+.professional-page .pro-hero .cpa-byline a { font-weight: 600; color: #164b68; text-decoration: underline; }
 .professional-page .pro-hero-grid { row-gap: 1.25rem; }
 .professional-page .pro-hero .cpa-jumps {
   display: grid;

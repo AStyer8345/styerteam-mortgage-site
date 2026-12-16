@@ -1,5 +1,7 @@
 ## 2026-12-16 — Texas CPA mortgage resources
 
+- Updated the approved CPA headline, search and sharing descriptions, byline and matching article metadata. Added four answers on CPA mortgage documentation and a direct link from the bank statement guide. Refreshed the content baseline only for the CPA page.
+
 - Added a searchable reference with CPA letter examples, tax return adjustments, ten hypothetical files, two income worksheets and printable checklists. Clarified conventional and 1099 income in both FAQ formats. Kept referral fields and routing intact.
 - Shortened the CPA letters to ten copyable examples with a one-page print option. Kept calculations in the worksheets.
 - Revised the CPA guide and FAQs to identify the applicable guideline and evidence. Added a sitewide writing rule and automated checks for new claims of personal underwriting authority. Existing wording on other pages stays scoped to its original location.

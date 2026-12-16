@@ -16,13 +16,27 @@ test('CPA desk guide topics and examples have working targets', () => {
   }
 });
 
+test('search listing, article and visible headline describe the same guide', () => {
+  const data = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const article = data['@graph'].find(entry => entry['@type'] === 'Article');
+  assert.equal(html.match(/<h1>/g).length, 1);
+  assert.equal(html.match(/<h1>(.*?)<\/h1>/)[1], article.headline);
+  assert.match(article.headline, /CPA Mortgage Letters.*Self-Employed.*Texas/);
+  assert.equal(article.url, 'https://styerteam.com/mortgage-resources-for-cpas-texas.html');
+  assert.ok(html.includes('href="' + article.url + '" rel="canonical"'));
+  assert.ok(html.includes('content="' + article.description + '" name="description"'));
+  assert.doesNotMatch(html, /noindex/i);
+  assert.ok(fs.readFileSync('sitemap.xml', 'utf8').includes('<loc>' + article.url + '</loc>'));
+  assert.ok(fs.readFileSync('bank-statement-loans.html', 'utf8').includes('href="/mortgage-resources-for-cpas-texas.html#expense-letter"'));
+});
+
 test('CPA FAQ text and structured answers agree', () => {
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   const faq = data['@graph'].find(entry => entry['@type'] === 'FAQPage');
   const decode = value => value.replaceAll('&amp;', '&');
   const visible = Array.from(html.matchAll(/class="accordion-button"><span>(.*?)<\/span>.*?class="accordion-body"><p>(.*?)<\/p>/g),
     ([, q, a]) => [decode(q), decode(a)]);
-  assert.equal(visible.length, 5);
+  assert.equal(visible.length, 9);
   assert.deepEqual(visible, faq.mainEntity.map(q => [q.name, q.acceptedAnswer.text]));
 });
 
