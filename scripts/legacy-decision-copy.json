@@ -1,0 +1,74 @@
+{
+  "1099-only-mortgage-texas.html": {
+    "I can count both": "FAQ+page",
+    "I qualify you on 1 or 2 years of 1099 forms instead, counting up to 90% of your gross earnings, with no tax returns required on eligible programs": "page"
+  },
+  "bank-statement-loans.html": {
+    "I qualify self-employed borrowers": "FAQ+page",
+    "I count deposits from customers and clients, apply an expense factor, and use the result as your income": "FAQ+page"
+  },
+  "blog/2026-03-31-dscr-loans-austin-tx-2026.html": {
+    "we decide whether the deal pencils out": "page"
+  },
+  "blog/2026-04-02-self-employed-mortgage-austin-tx.html": {
+    "I can qualify you on bank deposits, 1099 earnings or a CPA-prepared P&L instead of your returns": "FAQ+page"
+  },
+  "blog/2026-06-05-dscr-airbnb-str-loan-texas.html": {
+    "I qualify short-term rentals on 12 months of booking history or an AirDNA projection, usually counted at about 70% to 80% of projected revenue": "FAQ+page"
+  },
+  "blog/2026-06-30-bank-statement-loans-texas.html": {
+    "I count eligible business deposits from 12 or 24 months of statements, exclude transfers and other non-income deposits, and apply an expense factor": "FAQ+page"
+  },
+  "blog/2026-11-09-mortgage-low-taxable-income-self-employed-texas.html": {
+    "we can add back some things on the mortgage side": "page"
+  },
+  "blog/mortgage-denied-second-opinion.html": {
+    "I can qualify you on 12 or 24 months of bank statements, your 1099s or a CPA-prepared P&L instead of your tax returns": "FAQ+page"
+  },
+  "blog/mortgage-qualifying-income-multiple-sources-texas.html": {
+    "I can count W-2 wages and 1099 income together": "FAQ+page"
+  },
+  "dscr-loan-austin-tx.html": {
+    "I qualify short-term rentals using 12 months of booking history, an AirDNA projection, or a short-term rental appraisal": "FAQ+page"
+  },
+  "dscr-loans-texas.html": {
+    "I can use the property's rent to qualify the deal": "page"
+  },
+  "high-net-worth-mortgage.html": {
+    "I can count retirement accounts before 59½, usually at a discount to allow for early-withdrawal taxes and penalties": "FAQ+page"
+  },
+  "index.html": {
+    "I can qualify you on 12 or 24 months of bank statements, your 1099s, a CPA-prepared P&L, or the assets you already have instead of tax returns": "FAQ",
+    "I can qualify you on 12 or 24 months of bank statements , your 1099s , a CPA-prepared P&L , or the assets you already have instead of tax returns": "page"
+  },
+  "mortgage-for-business-owners-austin.html": {
+    "I qualify K-1 income using your personal and business returns, your ownership share and your distribution history": "FAQ+page",
+    "I count your W-2 wages plus your share of eligible business income, so a bigger paycheck alone doesn't add qualifying income": "FAQ+page"
+  },
+  "mortgage-strategies-financial-advisors-texas.html": {
+    "I can count eligible retirement balances as income without your client taking a single distribution": "FAQ+page",
+    "I can count them as income": "FAQ+page"
+  },
+  "p-and-l-mortgage-texas.html": {
+    "I qualify you on a 12- or 24-month profit and loss statement signed by your CPA": "page"
+  },
+  "resources/detailed-guides/1099-only-mortgage-texas.html": {
+    "I qualify you on the income you actually earn": "page"
+  },
+  "resources/detailed-guides/dscr-loans-texas.html": {
+    "I qualify them on AirDNA projected revenue or 12 months of booking history": "FAQ+page"
+  },
+  "resources/detailed-guides/mortgage-for-business-owners-austin.html": {
+    "I qualify K-1 income using your personal and business returns, your ownership share and your distribution history": "FAQ+page",
+    "I count your W-2 wages plus your share of eligible business income, so a bigger paycheck alone doesn't add qualifying income": "FAQ+page"
+  },
+  "san-antonio-mortgage-lender.html": {
+    "I can qualify a San Antonio short-term rental on 12 months of booking history or an AirDNA projection": "FAQ+page"
+  },
+  "self-employed-mortgage-austin.html": {
+    "I can qualify you on 12 or 24 months of bank statements, your 1099s, or a CPA-prepared P&L instead of your tax returns, so your write-offs don't cut your buying power": "FAQ+page",
+    "I can qualify you on tax returns, bank statements, 1099s, a profit and loss statement or eligible assets": "page",
+    "we add back depreciation, depletion, or one-time business expenses—we go the traditional route": "page",
+    "we qualify you using 12 or 24 months of business or personal bank deposits": "page"
+  }
+}

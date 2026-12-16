@@ -6,6 +6,7 @@ Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, C
 
 1. **Read `COPY-RULES.md` in full.** It is mandatory for every page, FAQ, blog post, scenario, meta description and schema text. Short version:
    - Never write "some lenders," "varies by lender," "the lender may," "wholesale" or "independent broker." Adam finds the right capital partner. The borrower never hears about the lender market.
+   - State the applicable guideline and what underwriting verifies. Never give Adam or the team authority over eligibility, income treatment, exceptions or approval. Use first person for service only.
    - No vague copy or stacked hedges. Every answer starts with the direct answer.
    - Natural, conversational language written to be quoted by AI answer engines (AEO) and to rank in search (SEO).
    - Compliant: no guarantees, no new Reg Z trigger terms, no performance claims, NMLS and Equal Housing on every page.

@@ -2,6 +2,8 @@
 
 Current state only. Replace, don't append. Updated December 16, 2026. Latest article: Texas barndominium cash-out refinancing with bank statements.
 
+The Texas guide to CPA mortgage letters and self-employed income includes ten short letter samples with copy and print controls, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged. The site copy rule reserves first person for service. Attribute eligibility and income treatment to the applicable guidelines and underwriting.
+
 ## Read this first
 
 * **Read `COPY-RULES.md` before writing any copy.** No "some lenders," "varies by lender," "wholesale" or "independent broker." Answer-first natural language for AEO and SEO. `npm run audit:copy` runs inside the build and fails on a banned phrase in any FAQ answer.
