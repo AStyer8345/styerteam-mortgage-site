@@ -1,6 +1,6 @@
 # styerteam.com — Context
 
-Current state only. Replace, don't append. Updated December 16, 2026.
+Current state only. Replace, don't append. Updated December 16, 2026. Latest article: Texas barndominium cash-out refinancing with bank statements.
 
 The Texas CPA page includes ten short letter samples with copy and print controls, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged. The site copy rule reserves first person for service. Attribute eligibility and income treatment to the applicable guidelines and underwriting.
 

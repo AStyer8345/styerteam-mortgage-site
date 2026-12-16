@@ -3743,3 +3743,7 @@ Fix for the GSC desktop-vs-mobile ranking gap (desktop avg 9.25 vs mobile 36.47)
 - About page stat "Many / Lenders accessed" is now "1,000+ / Loans closed."
 - Conforming loan limit updated to 2027 FHFA values on 31+ pages ($855,400; 2–4 units $1,095,250 / $1,323,900 / $1,645,350; ceiling $1,283,100). FHFA link updated to the 2027 release. Bee Cave per-square-foot and down-payment math recomputed; the incorrect Falconhead example is fixed.
 - Build passes; no new test failures (28 pre-existing).
+
+## 2026-12-16
+
+Added the Texas barndominium cash-out refinance article, three matching FAQs, blog listings and sitemap entry.
