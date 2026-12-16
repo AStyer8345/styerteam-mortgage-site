@@ -1,6 +1,8 @@
 # styerteam.com — Context
 
-Current state only. Replace, don't append. Updated December 10, 2026 (evening).
+Current state only. Replace, don't append. Updated December 16, 2026.
+
+The Texas CPA page includes sample letter language, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged.
 
 ## Read this first
 

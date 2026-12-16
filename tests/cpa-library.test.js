@@ -1,0 +1,34 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const html = fs.readFileSync('mortgage-resources-for-cpas-texas.html', 'utf8');
+const guide = html.slice(html.indexOf('<section id="cpa-library"'), html.indexOf('id="guide-section-2"'));
+
+test('CPA desk guide topics and examples have working targets', () => {
+  const topics = guide.match(/<section id="cpa-/g);
+  assert.equal(topics.length, 10); // Guide plus nine topics
+  assert.equal(guide.match(/id="cpa-example-/g).length, 10);
+  for (const [, id] of guide.matchAll(/href="#([^"]+)"/g)) {
+    assert.equal(html.split('id="' + id + '"').length, 2, id);
+  }
+  for (const [, link] of guide.matchAll(/href="\/([^"]+\.html)"/g)) {
+    assert.ok(fs.existsSync(link), link);
+  }
+});
+
+test('CPA FAQ text and structured answers agree', () => {
+  const data = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const faq = data['@graph'].find(entry => entry['@type'] === 'FAQPage');
+  const decode = value => value.replaceAll('&amp;', '&');
+  const visible = Array.from(html.matchAll(/class="accordion-button"><span>(.*?)<\/span>.*?class="accordion-body"><p>(.*?)<\/p>/g),
+    ([, q, a]) => [decode(q), decode(a)]);
+  assert.equal(visible.length, 5);
+  assert.deepEqual(visible, faq.mainEntity.map(q => [q.name, q.acceptedAnswer.text]));
+});
+
+test('worksheets are separate from the referral form and contain no submission fields', () => {
+  assert.equal(guide.match(/class="cpa-calc"/g).length, 2);
+  assert.doesNotMatch(guide, /<form|<input[^>]+name=|type="submit"/);
+  assert.match(html, /name="cpa-client-scenario"/);
+  assert.match(html, /Do not paste tax returns/);
+});

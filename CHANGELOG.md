@@ -1,3 +1,7 @@
+## 2026-12-16 — Texas CPA mortgage resources
+
+- Added a searchable reference with CPA letter examples, tax return adjustments, ten hypothetical files, two income worksheets and printable checklists. Clarified conventional and 1099 income in both FAQ formats. Kept referral fields and routing intact.
+
 ## 2026-12-11 — Overwrite guard
 
 - New `scripts/audit-content-preservation.mjs` (`npm run audit:content`) runs in every build. Fails the deploy if a page loses >20% of its visible words, any H1–H3, any FAQ question or any internal link, or is deleted without a retired-pages redirect. Stops any AI from gutting or regenerating a page.
