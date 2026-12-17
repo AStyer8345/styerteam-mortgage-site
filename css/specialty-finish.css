@@ -49,3 +49,17 @@ main:is(#main,#main-content).statewide-loan-guide.self-employed-layout {
  & :is(#specialty-guide-link,#bank-statement-guide-link){font-weight:600!important;line-height:1.55!important;text-underline-offset:4px!important;max-width:100%;padding-block:10px;overflow-wrap:anywhere}
  & .se-hero .se-trust svg{color:#ffcd59!important;fill:currentColor!important}
 }
+
+/* One optional guide after the worked example. The entire block is a single link. */
+main.statewide-loan-guide a.st-guide:is(#bank-statement-guide-link,#specialty-guide-link) {
+ display:flex!important;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px;grid-column:1/-1;
+ width:100%!important;box-sizing:border-box;margin:24px 0!important;padding:clamp(18px,2.4vw,30px)!important;
+ border:1px solid #dcd5c4!important;border-inline-start:4px solid #ab8136!important;border-radius:12px;
+ background:#faf7ef!important;text-align:left!important;text-decoration:none!important;white-space:normal;
+ font:400 16px/1.55 Inter,Arial,sans-serif!important;color:#354b59!important;
+ & .st-guide-copy{display:block;flex:1 1 400px;min-width:0;color:#354b59!important;font:inherit!important}
+ & strong{display:block;color:#102331!important;font:500 clamp(25px,2.2vw,32px)/1.14 "Source Serif 4",Georgia,serif!important;letter-spacing:-.023em;margin-bottom:7px}
+ & .st-guide-action{display:block;color:#123347!important;font:650 15px/1.5 Inter,Arial,sans-serif!important;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ab8136}
+ &:hover{background:#f5efdf!important;border-color:#aa8139!important}
+ &:focus-visible{outline:3px solid #176a91!important;outline-offset:4px}
+}
