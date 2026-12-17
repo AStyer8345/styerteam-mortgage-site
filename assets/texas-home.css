@@ -394,14 +394,18 @@
   #tx-home .tx-program-panel:not([hidden]) {
     display:block!important; visibility:visible!important; opacity:1!important; pointer-events:auto!important;
     position:absolute!important; top:calc(50% + 20px)!important; left:50%!important; transform:translateX(-50%)!important;
-    width:min(1080px,calc(100vw - 48px))!important; min-width:0!important; margin:0!important;
+    width:min(826px,calc(100vw - 48px))!important; min-width:0!important; margin:0!important;
+    padding:24px 23px 12px!important; box-sizing:border-box; border-radius:5px!important;
     max-height:calc(100dvh - var(--top) - 12px)!important; overflow:auto; overscroll-behavior:contain;
     background:#0b151e!important; z-index:10; font:400 14px/1.5 var(--sans);
   }
+  /* Shared pages switch to a hamburger at 1280px. This header stays wide to 1100px. */
+  #tx-home .tx-program-panel .nav-mega-grid { display:grid!important; grid-template-columns:repeat(3,minmax(0,1fr))!important; gap:28px!important }
+  #tx-home .tx-program-panel .nav-mega-title { font-family:var(--sans)!important; font-weight:700!important }
   #tx-home .tx-program-panel .nav-mega-col a {
-    padding:9px 16px!important; white-space:normal!important; text-align:left; text-decoration:none;
+    padding:9px 16px!important; min-height:39px!important; white-space:normal!important; text-align:left; text-decoration:none; font:400 13.5px/1.5 var(--sans)!important;
   }
-  #tx-home .tx-program-panel .nav-mega-footer { padding-bottom:10px }
+  #tx-home .tx-program-panel .nav-mega-footer { display:flex!important; flex-direction:row!important; padding-bottom:6px }
 }
 
 /* Match the Loan Programs panel on touch and keyboard navigation. */
