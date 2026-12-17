@@ -1,3 +1,8 @@
+## 2026-12-17 — Specialty page styling and six guide callouts
+
+- Published approved revision 28cdaa22 on 13 specialty pages. Preserved existing forms, headings, guide destinations and surrounding copy. No baseline changes.
+- Verified production version, 13 page headings and six guide callouts and destinations in a browser. The automated fetch encountered a security checkpoint. No production inquiries submitted. Previous revision f52ae2e4.
+
 ## 2026-12-17 — Five specialty mortgage guides
 
 - Expanded the DSCR and self-employed income articles at their existing URLs. Added asset utilization, 1099 payer and P&L deposit guides. The three new guides each have one product-page link.
