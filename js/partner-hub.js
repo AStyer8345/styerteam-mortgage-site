@@ -1,3 +1,11 @@
+(()=>{
+ const panel=document.querySelector('#ask-panel'), mobile=matchMedia('(max-width:850px)');
+ function layout(){ panel.open=!mobile.matches||['#ask','#client-scenario','#partner-scenario-form','#quick-options'].includes(location.hash); }
+ layout();mobile.addEventListener('change',layout);
+ function show(){panel.open=true;requestAnimationFrame(()=>{panel.scrollIntoView({block:'start'}); panel.querySelector('[name=name]').focus({preventScroll:true})})}
+ document.querySelectorAll('a[href="#ask"]').forEach(a=>a.addEventListener('click',show));
+ window.addEventListener('hashchange',()=>{if(['#ask','#client-scenario','#partner-scenario-form','#quick-options'].includes(location.hash))show()});
+})();
 (() => {
   'use strict';
   const form = document.querySelector('#ask');

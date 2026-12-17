@@ -1,3 +1,7 @@
+## 2026-12-17 — Partner page and planning guide refinements
+
+- Shortened the opening and made the mobile question form expandable. Brought the case evidence forward, linked the pending sale rule and revised the six-page guide with two QR codes, worksheet fields and direct calculator links. Preserved the professional-client-scenario contract and updated only the partner page baseline.
+
 ## 2026-12-17 — Professional partner resources
 
 - Published the approved redesign with high-contrast typography, a six-page fillable guide, professional questions through the existing LoanOS intake and receipt checks. Updated this page’s baseline and sitemap date.
