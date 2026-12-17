@@ -70,3 +70,67 @@
       'Total deductions '+dollars(payoffs+costs+credits)+'.'+(net<0 ? ' Deductions exceed the sale price.' : '')];
   });
 })();
+
+// The agent's email question is independent of the longer scenario form.
+// One request to the form bridge handles intake plus the optional owner alert.
+(() => {
+  'use strict';
+  const form = document.querySelector('#agent-question');
+  if (!form) return;
+  const question = form.elements.situation;
+  const submit = form.querySelector('[type="submit"]');
+  const status = form.querySelector('[role="status"]');
+  let attempted = false;
+  form.addEventListener('input', () => {
+    question.setCustomValidity('');
+    if (attempted) {
+      form.elements.inquiry_id.value = '';
+      attempted = false;
+    }
+    status.textContent = '';
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    question.setCustomValidity(question.value.trim() ? '' : 'Please enter your question.');
+    if (!form.reportValidity()) return;
+    if (form.elements['bot-field'].value) return;
+    status.textContent = '';
+    submit.disabled = true;
+    submit.textContent = 'Sending…';
+    let saved = null;
+    try {
+      const id = window.StyerInquiryId(form);
+      attempted = true;
+      const data = new FormData(form);
+      data.set('inquiry_id',id);
+      data.set('situation',question.value.trim());
+      data.set('page_url',location.origin + location.pathname);
+      const body = new URLSearchParams(data).toString();
+      const response = await window.StyerFetchWithTimeout('/', {
+        method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body
+      }, 20000);
+      const receipt = await response.json();
+      if (response.ok && receipt.preview === true) {
+        status.textContent = 'Preview only. No email was sent.';
+        return;
+      }
+      if (!response.ok || receipt.captured !== true || !receipt.inquiry_id) throw new Error('Missing receipt');
+      saved = receipt.inquiry_id;
+      if (form.elements.inquiry_id.value === id) {
+        form.reset();
+        attempted = false;
+        status.textContent = 'Thanks. Your question was received. I’ll reply by email.';
+      } else {
+        status.textContent = 'Your first question was received. The edits you made while sending are still here.';
+      }
+    } catch {
+      status.textContent = 'I couldn’t confirm receipt. Please try again or email adamstyer@gorascal.com directly.';
+    } finally {
+      submit.disabled = false;
+      submit.textContent = 'Send question';
+    }
+    if (saved) window.StyerTrackGenerateLead?.({ lead_type:'agent_question',form_name:'realtor-question',
+      form_id:form.id,inquiry_id:saved },{scenarioSubmit:false});
+  });
+})();

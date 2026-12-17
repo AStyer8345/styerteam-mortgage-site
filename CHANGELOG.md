@@ -3759,3 +3759,7 @@ Validated callback numbers for phone and text, sent one selected advisor role an
 ## 2026-12-17 — Texas real estate agent preview
 
 Updated realtors.html to lead with a direct call or a scheduled second opinion. Added six buyer questions with copyable texts, a two-page fillable worksheet, appraisal gap and seller proceeds tools. Retained the scenario form and partner resources. Aligned eight FAQs with their structured data.
+
+## 2026-12-17 — Agent second opinions and backup contracts
+
+Clarified purchase and refinance timing. Added an email-only agent question form using existing website intake and isolated preview receipts. Expanded examples on appraisals, self-employment, rental income and buying before selling. Linked the new Texas guaranteed backup contract guide and revised the printable worksheet.

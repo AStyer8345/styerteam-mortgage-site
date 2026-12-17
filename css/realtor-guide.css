@@ -87,3 +87,46 @@
 }
 #main.rg .rg-fields span:focus-within input:focus{outline:none!important;box-shadow:none!important}
 #main.rg .accordion-body a[href="#partner-form"]{display:inline-block}
+/* Quick email, case notes and the linked buy-before-selling resource. */
+#main.rg .rg-wrap .rg-quote{margin-left:0;font-size:clamp(42px,4.55vw,65px)!important;max-width:19ch}
+#main.rg .rg-answer{grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);align-items:start}
+#main.rg .rg-answer p+p{margin-top:14px}
+#main.rg .rg-msg{min-width:0}
+#main.rg .rg-ask{background:#f1f4f5;padding:38px 0!important;border-bottom:1px solid var(--line)}
+#main.rg .rg-mail{display:grid;grid-template-columns:2fr 3fr;gap:7%;align-items:center}
+#main.rg .rg-mail h2{font-size:clamp(30px,3vw,38px)!important}
+#main.rg .rg-mail p{margin-bottom:10px}
+#main.rg #agent-question{width:100%;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:0;padding:0;background:none;box-shadow:none;border:0}
+#main.rg #agent-question label{color:var(--ink);font:600 14px/1.45 var(--sans);margin:0;min-width:0}
+#main.rg #agent-question :is(input:not([type=hidden]),textarea){display:block;box-sizing:border-box;width:100%;min-width:0;color:var(--ink);background:white;border:1px solid #94a6af;border-radius:4px;font:400 16px/1.4 var(--sans);margin:6px 0 0;padding:10px 12px}
+#main.rg #agent-question textarea{resize:vertical;min-height:80px}
+#main.rg .rg-wide{grid-column:1/-1}
+#main.rg .rg-send{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#main.rg .rg-send button{cursor:pointer;border:0;padding:12px 20px}
+#main.rg .rg-send button:disabled{opacity:.76}
+#main.rg #agent-question [role=status]:empty{display:none}
+#main.rg #agent-question [role=status]{font-weight:600;color:var(--ink)}
+#main.rg .rg-wrap.rg-article{max-width:790px}
+#main.rg .rg-hero .rg-article{padding:clamp(36px,5vw,70px) 0}
+#main.rg .rg-article h1{font-size:clamp(38px,4.5vw,58px)!important;margin:16px 0 22px!important}
+#main.rg .rg-article h2{font-size:clamp(29px,3vw,37px)!important;margin:36px 0 16px!important}
+#main.rg .rg-article .rg-label+h2{margin-top:12px!important}
+#main.rg .rg-article :is(p,li){font:400 17px/1.69 var(--sans);color:var(--muted);margin:0 0 16px}
+#main.rg .rg-article :is(ul,ol){padding-left:24px}
+#main.rg .rg-article li{margin:9px 0}
+#main.rg .rg-article a:not(.rg-primary){color:#174964;text-decoration:underline;text-underline-offset:4px}
+#main.rg .rg-aside{padding:25px 28px;margin:28px 0;border-left:4px solid #c39d5d;background:var(--sand)}
+#main.rg .rg-sources{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+#main.rg .rg-sources a{display:block;margin:10px 0;font:500 15px/1.5 var(--sans)}
+@media(max-width:760px){
+ #main.rg .rg-wrap .rg-quote{font-size:clamp(36px,9.7vw,49px)!important}
+ #main.rg .rg-answer,#main.rg .rg-mail{grid-template-columns:minmax(0,1fr);gap:18px}
+ #main.rg .rg-ask{padding:22px 0 32px!important}
+}
+@media(max-width:510px){
+ #main.rg .rg-actions{grid-template-columns:auto auto;justify-items:center}
+ #main.rg .rg-actions .rg-primary{grid-column:1/-1;width:100%}
+ #main.rg .rg-article .rg-actions .rg-link{grid-column:1/-1}
+ #main.rg .rg-actions a.rg-link{font-size:14px}
+ #main.rg #agent-question{grid-template-columns:minmax(0,1fr)}
+}
