@@ -14,7 +14,7 @@
     refi: {
       title:'Will refinancing pay off before the move?',
       guide:'Compare the current loan with two fixed-rate quotes. Use the same principal for all three. Enter net costs paid in cash, excluding escrow deposits.',
-      inputs:[...current,horizon,rate('Same payoff date rate',6),money('Same date costs',6500),rate('New term rate',6),months('New term length',360),money('New term costs',6500)],
+      inputs:[...current,horizon,rate('Rate for same payoff date',6),money('Same date costs',6500),rate('New term rate',6),months('New term length',360),money('New term costs',6500)],
       note:'Fixed, fully amortizing loans. No cash out, financed fees, prepayments or mortgage insurance. Include insurance differences separately using the PDF. Costs are nominal, before tax.',
       read:'fa-sell',
       compute([b,r,n,h,r1,f1,r2,n2,f2]) {
@@ -102,15 +102,16 @@
      paths.map((o,j)=>'<tr><th scope="row">'+names[j]+'</th><td>'+cash(o.p)+'</td><td>'+cash(o.left)+'</td></tr>').join('')+'</tbody></table>';
   }
   const states={};
-  let mode;
   function render(k){
-    const def=definitions[k]; mode=k;
+    const def=definitions[k];
     const state=states[k]??={values:def.inputs.map(()=>''),example:false};
     document.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===k)));
-    area.innerHTML='<h3>'+def.title+'</h3><p class="fa-lead">'+def.guide+'</p><div class="fa-split"><div><div class="fa-controls"><button type="button" data-demo>Use hypothetical example</button><button type="button" data-clear>Clear</button></div><div class="fa-grid">'+
+    area.innerHTML='<h3>'+def.title+'</h3><p class="fa-lead">'+def.guide+'</p><div class="fa-split"><div><div class="fa-controls"><button type="button" data-demo>Use hypothetical example</button><button type="button" data-clear>Clear</button></div><button type="button" class="fa-skip-result" hidden>See results ↓</button><div class="fa-grid">'+
        def.inputs.map(([label,suffix],i)=>'<label>'+label+'<span><input autocomplete="off" type="text" aria-label="'+label+' ('+suffix+')" inputmode="'+(suffix==='mo'?'numeric':'decimal')+'" maxlength="16" placeholder="—"><em>'+suffix+'</em></span></label>').join('')+
-       '</div></div><div class="fa-answer" role="status" aria-live="polite" aria-atomic="true"></div></div><p class="fa-note-small">'+def.note+' <a href="#'+def.read+'">See planning notes ↓</a></p>';
+       '</div></div><div class="fa-answer" tabindex="-1" role="status" aria-live="polite" aria-atomic="true"></div></div><p class="fa-note-small">'+def.note+' <a href="#'+def.read+'">See planning notes ↓</a></p>';
     const inputs=[...area.querySelectorAll('input')], out=area.querySelector('.fa-answer');
+    const skip=area.querySelector('.fa-skip-result');
+    skip.onclick=()=>{out.focus({preventScroll:true});out.scrollIntoView({block:'start'})};
     function refresh(){
       let err='';
       const nums=inputs.map((e,i)=>{
@@ -125,6 +126,7 @@
       const ready=!nums.includes(null)||partial;
       out.innerHTML=(state.example?'<small>Hypothetical inputs · No loan offer</small>':'')+(err?warn(err):ready?def.compute(nums):
         '<div class="fa-label">Your comparison</div><h4>'+({refi:'Look beyond the monthly payment.',recast:'Check the payment and the payoff date.',equity:'Start with the available equity.',retire:'Start with net eligible assets.'})[k]+'</h4><p>'+({refi:'Compare interest and fees alongside the balance due at sale. Extending the loan can lower the bill while leaving more debt.',recast:'A principal payment can shorten the loan. An approved recast spreads the new balance over the remaining term.',equity:'Enter the home value and balance to see the 80% ceiling. Add loan details to compare total costs.',retire:'See what remains after closing funds, penalties and reserves, then compare it with the monthly income gap.'})[k]+'</p><p>Enter your figures or choose the hypothetical example.</p>');
+      skip.hidden=!ready && !err;
       el('fa-print').disabled=!!err||!ready||!!out.querySelector('.fa-error');
     }
     inputs.forEach((e,i)=>{e.value=state.values[i];e.addEventListener('input',()=>{state.values[i]=e.value;refresh()})});

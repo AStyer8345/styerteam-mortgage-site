@@ -150,3 +150,26 @@
  body[data-fa-print] #main.fa-page a[href]:after{content:none}
  body[data-fa-print] #main.fa-page .fa-answer :is(table,dl div,caption){font-size:9pt;padding:3px 0}
 }
+.fa-skip-result{display:none}
+#main.fa-page>.blueprint-toc{margin:10px auto 14px!important;padding:2px 18px!important}
+#main.fa-page .fa-track:nth-of-type(3) i{background:#997132}
+@media screen and (max-width:900px){
+ #main.fa-page>.blueprint-breadcrumb{padding:8px 0!important}
+ #main.fa-page>.blueprint-breadcrumb li:not(:nth-child(3)){display:none}
+ #main.fa-page>.blueprint-breadcrumb li:nth-child(3):before{content:'←';margin-right:6px}
+ #main.fa-page>.blueprint-toc{width:92%!important;box-shadow:none}
+ #main.fa-page>.blueprint-toc summary{min-height:40px!important}
+ #main.fa-page .pro-hero{padding:26px 0!important}
+ #main.fa-page .fa-skip-result:not([hidden]){display:block;color:#174f68;margin:4px 0 8px}
+ #main.fa-page .fa-controls{margin-bottom:0}
+ #main.fa-page .fa-grid{margin-top:8px}
+ #main.fa-page .fa-answer{scroll-margin-top:112px}
+}
+@media screen and (max-width:640px){
+ #main.fa-page>.blueprint-toc{margin:6px auto 9px!important}
+ #main.fa-page .fa-actions{margin:17px 0 0}
+ #main.fa-page .fa-by{margin-top:13px}
+ #main.fa-page .pro-hero-grid{gap:20px}
+ #main.fa-page .fa-grid input{padding-left:7px;padding-right:26px}
+ #main.fa-page .fa-grid em{right:7px}
+}
