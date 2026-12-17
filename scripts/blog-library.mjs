@@ -46,7 +46,7 @@ function row(p){
 <div class="bl-meta"><span>${esc(labels[t]||topics[t][1])}</span> <time datetime="${p.date}">${date.format(new Date(p.date))}</time></div>
 <h3>${link(p.url,p.title)}</h3><p>${esc(p.answer)}</p></article>`
 }
-const filters=Object.entries(topics).map(([t,[id,title]])=>`<a data-filter="${t}" href="#topic-${id}">${esc(labels[t]||title)}</a>`).join('\n')
+const filters=Object.entries(topics).map(([t,[id,title]])=>`<a data-filter="${t}" href="#topic-${id}">${esc(labels[t]||title)}</a>`)
 const guides=Object.entries(topics).map(([t,[id,title,...links]])=>{
  const list=[]
  for(let i=0;i<links.length;i+=2)list.push(link(links[i],links[i+1]))
@@ -54,10 +54,11 @@ const guides=Object.entries(topics).map(([t,[id,title,...links]])=>{
 }).join('\n')
 const body=`<div id="blog-library">
 <div class="bl-intro"><div><h1>Texas Mortgage Insights</h1>
-<p>Answers for buyers and investors from ${link('/about.html','Adam Styer')} · Austin, Texas</p></div>
+<p>Texas home loans with ${link('/about.html','Adam Styer')} · Austin, Texas</p></div>
 <label hidden for="bl-search">Search ${posts.length} articles<input id="bl-search" type="search" placeholder="Try bank statements or DSCR" autocomplete="off"></label></div>
 <nav id="topic-browsing" aria-label="Filter articles by topic">
-<a data-filter="" href="#full-archive">All articles</a>${filters}</nav>
+<a data-filter="" href="#full-archive">All articles</a>${filters.slice(0,5).join('')}
+<details id="bl-extra"><summary>More topics</summary><div>${filters.slice(5).join('')}</div></details></nav>
 <section id="featured-articles"><div class="bl-line"><h2>Featured</h2>${link('/scenarios.html','Real Borrower Stories →')}</div>
 <div class="bl-picks">${picks.map(row).join('\n')}</div></section>
 <div id="bl-guides">${guides}</div>
