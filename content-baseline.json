@@ -1,10 +1,14 @@
 {
  "1099-only-mortgage-texas.html": {
-  "words": 845,
+  "words": 1034,
   "headings": [
-   "h1: 1099 income mortgages in Austin, TX",
+   "h1: Your biggest client changed. Did your buying power change with it?",
+   "h2: What took the place of the old contract?",
+   "h3: Same customer, different name",
+   "h3: One large client becomes several",
+   "h3: A gap between projects",
    "h2: What changed when you switched clients?",
-   "h2: Changing contracts without putting your move on hold",
+   "h2: Which contracts are still paying you?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -361,11 +365,15 @@
   ]
  },
  "asset-depletion-mortgage-texas.html": {
-  "words": 835,
+  "words": 1033,
   "headings": [
-   "h1: Asset utilization mortgages in Austin, TX",
+   "h1: How much can you keep invested and still buy the home?",
+   "h2: Give each dollar a job",
+   "h3: Set aside the cash to close",
+   "h3: Protect your spending reserve",
+   "h3: Review what can support income",
    "h2: Before you move money",
-   "h2: Buying a home between paychecks or after retirement",
+   "h2: What would you prefer to leave untouched?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -831,11 +839,15 @@
   ]
  },
  "bank-statement-loans.html": {
-  "words": 839,
+  "words": 1076,
   "headings": [
-   "h1: Bank statement loans in Texas",
-   "h2: What a year of growth can change",
-   "h2: Your tax return tells part of the story.",
+   "h1: What if your tax returns understate what you earn?",
+   "h2: How much of your cash flow counts as income?",
+   "h3: Start with the tax return",
+   "h3: Separate sales from transfers",
+   "h3: Account for what it costs to earn it",
+   "h2: Same business. A $2,000 difference in monthly income.",
+   "h2: What price range are you aiming for?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -8069,14 +8081,18 @@
   ]
  },
  "dscr-cash-out-refinance-texas.html": {
-  "words": 1391,
+  "words": 1577,
   "headings": [
-   "h1: Rental property cash-out refinance in Austin, TX",
+   "h1: How much cash can this rental put toward your next deal?",
+   "h2: Which property should carry the new debt?",
+   "h3: Compare the existing loans",
+   "h3: Work back from the next purchase",
+   "h3: Test a vacancy",
    "h2: Two limits can affect the result",
    "h2: Rental Cash-Out Refinance Calculator",
    "h3: Property and loan",
    "h3: Your estimate",
-   "h2: How much equity can you actually put to work?",
+   "h2: How much do you need after closing costs?",
    "h3: Your attached estimate",
    "h2: Common questions",
    "h2: Loans",
@@ -8489,11 +8505,15 @@
   ]
  },
  "dscr-loans-texas.html": {
-  "words": 795,
+  "words": 999,
   "headings": [
-   "h1: DSCR loans in Texas",
-   "h2: One rental, two calculations",
-   "h2: Will the rent support the loan?",
+   "h1: Will the rent cover the loan and leave enough to own the property?",
+   "h2: Three numbers I’d check before making an offer",
+   "h3: The rent you can document",
+   "h3: The cost of owning this address",
+   "h3: The cost of getting out",
+   "h2: What does 1.20× leave you?",
+   "h2: What does the deal look like at your offer price?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -9252,11 +9272,15 @@
   ]
  },
  "home-equity-loans-texas.html": {
-  "words": 784,
+  "words": 984,
   "headings": [
-   "h1: Home equity loans and HELOCs in Texas",
+   "h1: Do you need to replace your first mortgage to use your equity?",
+   "h2: What should you compare beyond the new rate?",
+   "h3: Your current first loan",
+   "h3: The way you’ll use the money",
+   "h3: How soon you’ll pay it back",
    "h2: Match the borrowing to the bill",
-   "h2: One expense or a project in stages?",
+   "h2: What do you need the equity to do?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -9715,11 +9739,15 @@
   ]
  },
  "investor-loans.html": {
-  "words": 804,
+  "words": 988,
   "headings": [
-   "h1: Investor mortgages in Austin, TX",
+   "h1: Which financing fits the way you plan to own this rental?",
+   "h2: Start with your investment plan",
+   "h3: Buying your first rental",
+   "h3: Adding to a portfolio",
+   "h3: Renovating before you rent",
    "h2: Start with how you plan to hold it",
-   "h2: Which loan fits your next rental?",
+   "h2: What’s your plan for the property?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -10971,11 +10999,15 @@
   ]
  },
  "loans/jumbo.html": {
-  "words": 838,
+  "words": 1048,
   "headings": [
-   "h1: Jumbo loans in Austin, TX",
-   "h2: Before you sell investments",
-   "h2: How much do you want to keep invested?",
+   "h1: How much house makes sense on your base salary alone?",
+   "h2: Build the offer around income you can document",
+   "h3: Salary and bonus",
+   "h3: Restricted stock",
+   "h3: Partnership distributions",
+   "h2: Two ways to finance the same home",
+   "h2: What would you like to keep invested?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -12374,11 +12406,15 @@
   ]
  },
  "non-qm-loans.html": {
-  "words": 821,
+  "words": 1007,
   "headings": [
-   "h1: Non-QM loans in Austin, TX",
+   "h1: A loan fell through. What would a different program actually solve?",
+   "h2: When another approach is worth exploring",
+   "h3: Income was left out",
+   "h3: The records tell different stories",
+   "h3: The problem is the property",
    "h2: What stopped the first review?",
-   "h2: A second look at a loan that didn’t fit",
+   "h2: What did the first review leave unresolved?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -12454,11 +12490,15 @@
   ]
  },
  "one-time-close-construction-loan-texas.html": {
-  "words": 767,
+  "words": 951,
   "headings": [
-   "h1: One-time-close construction loans in Texas",
+   "h1: Can you build on your lot before you sell your home?",
+   "h2: Find what the builder’s bid leaves out",
+   "h3: The lot and its existing loan",
+   "h3: The work outside the contract",
+   "h3: The gap before move-in",
    "h2: Two budgets for one build",
-   "h2: What will it take to get from land to move-in?",
+   "h2: Where are you in the build?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -12535,11 +12575,15 @@
   ]
  },
  "p-and-l-mortgage-texas.html": {
-  "words": 800,
+  "words": 971,
   "headings": [
-   "h1: P&L mortgages in Austin, TX",
+   "h1: Your business grew. Can this year’s profit help you buy now?",
+   "h2: What changed since the last return?",
+   "h3: You added a customer",
+   "h3: You added a crew",
+   "h3: You had a one-time sale",
    "h2: Why sales and deposits can disagree",
-   "h2: When this year’s profit looks different from last year’s",
+   "h2: Is an updated P&L worth ordering?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -18833,11 +18877,15 @@
   ]
  },
  "reverse-mortgage-texas.html": {
-  "words": 810,
+  "words": 994,
   "headings": [
-   "h1: Reverse mortgages in Austin, TX",
+   "h1: Would a reverse mortgage make it easier to stay in your home?",
+   "h2: Think about the next home decision, too",
+   "h3: If you expect to stay",
+   "h3: If you may move",
+   "h3: If someone else lives with you",
    "h2: What changes after the payoff?",
-   "h2: What would you like your equity to cover?",
+   "h2: What would you like to protect?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
@@ -19914,11 +19962,15 @@
   "links": []
  },
  "self-employed-mortgage-austin.html": {
-  "words": 841,
+  "words": 1050,
   "headings": [
-   "h1: Self-employed mortgages in Austin, TX",
+   "h1: You own the business. How much of its income can you use?",
+   "h2: Where a second look can change the answer",
+   "h3: A salary from your own company",
+   "h3: A stake in several businesses",
+   "h3: Cash earmarked for the purchase",
    "h2: One business, two different numbers",
-   "h2: How much of your business income can you use?",
+   "h2: What’s behind your income estimate?",
    "h2: Common questions",
    "h2: Loans",
    "h2: Guides",
