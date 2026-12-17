@@ -1,3 +1,7 @@
+## 2026-12-17 — Professional partner resources
+
+- Published the approved redesign with high-contrast typography, a six-page fillable guide, professional questions through the existing LoanOS intake and receipt checks. Updated this page’s baseline and sitemap date.
+
 ## 2026-12-16 — Texas CPA mortgage resources
 
 - Updated the approved CPA headline, search and sharing descriptions, byline and matching article metadata. Added four answers on CPA mortgage documentation and a direct link from the bank statement guide. Refreshed the content baseline only for the CPA page.
