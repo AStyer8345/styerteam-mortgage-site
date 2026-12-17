@@ -1,3 +1,7 @@
+## 2026-12-17 — Texas homepage
+
+- Updated the approved hero and linked review bar, restored the dark Loan Programs menu on desktop and mobile, and placed the inquiry form after the borrower stories and biography. Preserved the comparison table, FAQs, disclosures and pre-approval routing.
+
 ## 2026-12-17 — Seven additional loan pages
 
 - Applied the approved shared design and guide callouts to Conventional, VA, FHA, Refinance, First-Time Buyer, Buy Before You Sell and Investment Property in 43d20c9a. Previous revision 611304f9.
