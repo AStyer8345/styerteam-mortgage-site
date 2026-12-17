@@ -869,7 +869,7 @@
   ]
  },
  "bank-statement-loans.html": {
-  "words": 1632,
+  "words": 1606,
   "headings": [
    "h1: Bank Statement Loans in Texas",
    "h2: How do lenders use bank statements?",
@@ -13069,17 +13069,17 @@
   ]
  },
  "products.html": {
-  "words": 1436,
+  "words": 1374,
   "headings": [
    "h1: Mortgage Options in Texas",
    "h2: Which Situation Sounds Like Yours?",
+   "h3: Home Buying & Pre-Qualification",
    "h3: Self-Employed & Alternative Income",
-   "h3: Home Equity Loans (HELOAN)",
-   "h3: Investment Property & DSCR",
    "h3: Jumbo Mortgages",
+   "h3: Investment Property & DSCR",
    "h3: Buy Before You Sell",
    "h3: Refinance",
-   "h3: Home Buying & Pre-Qualification",
+   "h3: Home Equity Loans (HELOAN)",
    "h3: Construction Loans",
    "h2: Go Straight to the Program Details",
    "h3: Home Purchase Loans",
@@ -13101,8 +13101,9 @@
   "faqs": [
    "Do I need to know which mortgage program I want before reaching out?",
    "Can a self-employed business owner qualify for a conventional loan?",
+   "How does working with a mortgage broker differ from a retail bank?",
    "What is a scenario review?",
-   "Can a business owner use a conventional mortgage?",
+   "What if my K-1 income and distributions are different?",
    "How should I compare two mortgage options?",
    "Where should I start if I want to refinance or use equity?"
   ],

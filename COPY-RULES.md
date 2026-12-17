@@ -101,3 +101,7 @@ Use PAS for heroes, section intros and CTAs. Not for FAQs.
 - [ ] No content, headings, URLs or links lost.
 - [ ] No guarantees, no new trigger terms, no performance claims.
 - [ ] FAQ schema matches the visible text.
+
+## Review existing exceptions
+
+When editing a page, check scripts/legacy-decision-copy.json for that URL. Replace obsolete claims in visible copy and structured data together and remove the corresponding exception. Do not add exceptions. Statements that submitting a form does not trigger a credit check also fall under section 3. Explain what the visitor can ask and what information to leave out instead.

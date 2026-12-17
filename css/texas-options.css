@@ -1,0 +1,39 @@
+/* Only loaded by the Texas loan program directory. */
+#main .u-hero{background:#102232!important;padding:clamp(38px,5vw,84px) 0!important;position:relative;isolation:isolate}
+#main .u-hero::before,#main .u-hero::after{display:none!important}
+#main .u-hero .u-hero-inner{max-width:1240px!important;margin:auto!important;display:grid!important;grid-template-columns:1.1fr 1fr;gap:16px 5%;align-items:center;text-align:left!important}
+#main .u-hero .u-hero-inner>*{grid-column:1;text-align:left!important;margin:0!important}
+#main .u-hero .u-hero-inner::after{content:"";position:static!important;grid-column:2;grid-row:1/6;display:block!important;align-self:stretch;background:url('/assets/austin-jumbo-westlake-estate-card.webp') center / cover!important;border-radius:18px;opacity:1!important}
+#main .u-hero h1{font:500 clamp(38px,4.4vw,72px)/1.04 'Source Serif 4',Georgia,serif!important;color:white!important;letter-spacing:-.04em!important}
+#main .u-hero .u-hero-lead{font:400 clamp(17px,1.3vw,21px)/1.55 Inter,sans-serif!important;color:#f4f6f8!important}
+#main .u-hero .u-hero-actions{display:flex!important;gap:12px 22px!important;justify-content:flex-start!important;flex-wrap:wrap!important;align-items:center}
+#main .u-hero .u-hero-actions a{min-height:44px;display:inline-flex!important;align-items:center;color:#fff!important;width:auto!important}
+#main .u-hero .u-hero-actions .u-btn-primary{background:#ffcd59!important;color:#101e2e!important;box-shadow:none!important;border:none!important;border-radius:999px!important;padding:14px 21px!important}
+#main .u-hero .u-hero-byline,#main .u-hero .u-hero-byline a{color:#d9e0e7!important;font-size:14px!important}
+#borrower-situations{background:#f8f6f0!important}
+#borrower-situations,#program-directory{padding:clamp(36px,4vw,70px) 0!important;scroll-margin-top:100px}
+#borrower-situations .option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#borrower-situations .option-path{display:flex;flex-direction:column;background:white;border:1px solid #dce0dc;border-radius:16px;padding:clamp(21px,2.4vw,36px);text-align:left}
+#borrower-situations .option-path span{font:600 12px/1.4 Inter,sans-serif;text-transform:uppercase;color:#77571e;letter-spacing:.12em}
+#borrower-situations .option-path h3{font:500 clamp(24px,2.2vw,34px)/1.13 'Source Serif 4',Georgia,serif!important;margin:12px 0!important;letter-spacing:-.03em!important;color:#102232!important}
+#borrower-situations .option-path p{font:400 16px/1.55 Inter,sans-serif!important;color:#3d4d5b!important;margin:0 0 20px!important}
+#borrower-situations .option-path div{display:flex;flex-wrap:wrap;gap:0 20px;border-top:1px solid #dce0dc;padding-top:6px;margin-top:auto}
+#borrower-situations a,#program-directory a{color:#173e55!important;text-decoration:underline!important;text-underline-offset:4px}
+#borrower-situations .option-path a,#program-directory li a{display:inline-flex;align-items:center;min-height:44px;font:600 15px/1.42 Inter,sans-serif!important}
+#main a:focus-visible{outline:3px solid #ad7423!important;outline-offset:4px}
+@media(max-width:960px){
+ #main .u-hero .u-hero-inner{display:flex!important;flex-direction:column;align-items:flex-start}
+ #main .u-hero .u-hero-inner::after{display:none!important}
+}
+@media(max-width:740px){
+ #borrower-situations .option-grid{grid-template-columns:1fr;gap:14px}
+ #main .u-hero .u-hero-actions{gap:6px 14px!important}
+ #main .u-hero .u-hero-actions a{font-size:14px!important}
+}
+#main .u-hero>.container{max-width:1240px!important;width:92%!important;padding:0!important}
+#main .u-hero .u-hero-inner{width:100%!important;padding:0!important;min-height:0!important}
+#main .u-hero .u-hero-inner>.u-eyebrow{display:none!important}
+#main .u-hero .u-hero-inner::after{grid-row:1/5}
+@media(min-width:961px){
+ #main #borrower-situations>.container,#main #program-directory>.container{width:92%!important;max-width:1140px!important;padding:0!important}
+}

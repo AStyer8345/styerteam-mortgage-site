@@ -19,3 +19,9 @@ Use this for each change. Record the scope, commit, checks run, exceptions and a
 - [ ] Confirm Vercel READY, production domain assignment and matching commit. Check /api/version, changed pages, links and redirects. Distinguish deployment status from live HTTP verification.
 - [ ] For intake changes, verify one unique inquiry ID, correct note and attribution, consent, duplicate prevention, failure recovery and confirmation. Use synthetic data and mocks locally. Never submit a production lead for QA. For separately authorized end-to-end checks use an approved isolated test path and internal mailboxes. Verify LoanOS capture, owner alert and customer confirmation separately. A provider receipt alone does not prove inbox delivery. Label blocked or simulated checks explicitly.
 - [ ] Record production errors and unresolved items. If a critical flow breaks, stop rollout and use the last verified revision under the project’s release authority. Confirm recovery. Update CONTEXT.md and CHANGELOG.md. Report which pages changed and what remains unverified.
+
+## Borrower page regression checks
+
+- [ ] Run the copy audit including scripts/audit-borrower-pages.mjs. Confirm visible FAQs match JSON-LD, legacy claims stay retired, permission choices start blank and scheduling labels are accurate. Review pages outside the automated list manually.
+- [ ] Compare phone and desktop screenshots to the production reference. Check every comparison card and link, both pre-approval entry points, the general question route, and professional inquiry options. Verify that a shared footer rebuild preserves statewide navigation.
+- [ ] Confirm that no unrelated page baseline changed. Record actual checks and any unavailable end-to-end verification.

@@ -16,3 +16,7 @@ Use the Texas homepage as the visual reference for new work. Preserve a page’s
 - Check the sticky header, menu, form errors, open disclosures, calculator output and footer. Avoid horizontal scrolling and overlays that hide actions. Allow room for a phone keyboard.
 - Use native links, buttons, labels and disclosures where possible. Keep calculator values local unless the visitor intentionally requests a handoff.
 - Compare screenshots and complete the main task at each size. A passing stylesheet audit alone cannot establish that a page is usable. Follow RELEASE-CHECKLIST.md.
+
+## Navigation and choices
+
+Preserve the full desktop homepage navigation, gold See My Options action, separate Apply Now link and phone control. Keep the mobile menu and primary action usable together. Keep the homepage photo cards visible. Use static, independently linked choices for loan comparisons. Never nest a card or its links inside another choice. Reserve disclosures for optional detail such as FAQs, a longer biography or a detailed partner request. Give the short and detailed requests distinct purposes.

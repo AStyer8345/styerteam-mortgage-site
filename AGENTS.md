@@ -31,3 +31,7 @@ Improve borrower understanding, trust, usability, qualified inquiries or search 
 ## Before you hand back work
 
 Run `CONTEXT=deploy-preview npm run build` including the copy, content and homepage audits. Run `npm run test:homepage` for homepage or shared UI changes. Record actual results. Show a working preview for material website changes and obtain Adam’s approval before publication.
+
+## Before designing or revising a visitor page
+
+Check the latest published homepage and the target page against the current main branch. Compare the header, mobile menu, primary action and footer before editing. Preserve changes published in parallel. If a live view is blocked, use the production commit, test its rendering and note the limitation. Apply these rules to previews and scheduled drafts as well as direct edits. A preview never authorizes publication.

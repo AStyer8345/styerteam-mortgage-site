@@ -15,7 +15,7 @@
     "typecheck": "tsc --noEmit",
     "validate:knowledge": "node scripts/validate-ai-knowledge.mjs",
     "audit:schema": "node scripts/audit-structured-data.mjs",
-    "audit:copy": "node scripts/audit-copy-rules.mjs",
+    "audit:copy": "node scripts/audit-copy-rules.mjs && node scripts/audit-borrower-pages.mjs",
     "audit:content": "node scripts/audit-content-preservation.mjs",
     "baseline:content": "node scripts/audit-content-preservation.mjs --update",
     "audit:navigation": "node scripts/sync-navigation.mjs --check",

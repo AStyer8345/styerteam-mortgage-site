@@ -17,3 +17,7 @@
 ## Measure separately
 
 Keep search clicks, AI citations, mentions, explicit broker recommendations and qualified inquiries separate. Preserve historical benchmarks, fixed prompts and series boundaries. Compare only matched prompts and modes within the same series. Mark blocked runs untested. Avoid duplicate audits or scheduling new work during page edits. A missing citation alone does not establish a missing page or lost visibility.
+
+## Regional navigation
+
+Keep one statewide row on the homepage with the Austin area directory and the Dallas–Fort Worth, Houston and San Antonio guides. Make statewide service explicit. Keep community links in the directory. Check the shared footer generator before changing this arrangement. Preserve direct links between a sales page and its detailed guide. Use distinct FAQ questions and keep every visible question and answer identical to its structured version.

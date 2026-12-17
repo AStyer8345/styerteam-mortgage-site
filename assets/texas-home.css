@@ -385,3 +385,8 @@
  #tx-home .tx-regions .tx-inner{justify-content:center}
  #tx-home .tx-regions strong{flex-basis:100%;text-align:center}
 }
+@media(max-width:740px){
+ #tx-home #tx-hero .tx-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;max-width:365px}
+ #tx-home #tx-hero .tx-actions .tx-primary{grid-column:1/-1;justify-content:center}
+ #tx-home #tx-hero .tx-actions .tx-direct{display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;font-size:clamp(13px,3.7vw,15px);background:#102232ad;border-radius:8px}
+}
