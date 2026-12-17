@@ -1,3 +1,7 @@
+## 2026-12-17 — Shared site navigation
+
+- Applied the approved homepage header to all 152 standard pages during packaging. Shared desktop and mobile navigation now use the complete mortgage menu, including all five headings, dividers and footer. Kept the confirmation, saved analysis and Google verification documents separate.
+
 ## 2026-12-17 — Texas homepage
 
 - Updated the approved hero and linked review bar, restored the dark Loan Programs menu on desktop and mobile, and placed the inquiry form after the borrower stories and biography. Preserved the comparison table, FAQs, disclosures and pre-approval routing.
