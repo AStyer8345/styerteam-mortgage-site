@@ -339,7 +339,15 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
   };
   var select = document.getElementById('loan_type');
   if (select && map[loan]) select.value = map[loan];
-  if (params.get('intent') === 'closing-timeline') {
+  if (loan === 'second-look') {
+    document.getElementById('contact-form-title').textContent = 'Compare my Loan Estimate';
+    var hint = document.createElement('p');
+    hint.className = 'journey-hint';
+    hint.id = 'comparison-hint';
+    hint.textContent = 'Choose purchase or refinance. If you have a closing date, include it in your note. I’ll follow up with a secure way to share your Loan Estimate. Please leave document details and account numbers out of this form.';
+    document.getElementById('contact-form-title').after(hint);
+    document.getElementById('contact-message').setAttribute('aria-describedby', hint.id);
+  } else if (params.get('intent') === 'closing-timeline') {
     document.getElementById('contact-form-title').textContent = 'Check your closing timeline';
     document.getElementById('contact-timeline-hint').hidden = false;
     document.getElementById('contact-message').setAttribute('aria-describedby', 'contact-timeline-hint');

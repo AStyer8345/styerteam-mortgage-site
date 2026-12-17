@@ -228,6 +228,20 @@
 
     // Events deliberately contain only fixed intent/form identifiers and a clean
     // page path. Financial answers, contact data and arbitrary URL text stay out.
+    // Fixed categories only. Keep contact data, receipt IDs and query parameters out of analytics.
+    function measure(stage) {
+      try {
+        var source = form.elements.source && form.elements.source.value;
+        var route = source === 'homepage_preapproval' ? 'preapproval' :
+          form.elements.loan_type && form.elements.loan_type.value === 'Second look' ? 'comparison' :
+          source === 'homepage_income' ? 'income' : 'general';
+        form.dispatchEvent(new CustomEvent('styer:funnel', {bubbles:true, detail:{stage:stage,route:route}}));
+      } catch (_) { /* Analytics must never interrupt capture. */ }
+    }
+    var measuredStart = false;
+    form.addEventListener('input', function () {
+      if (!measuredStart) { measuredStart = true; measure('started'); }
+    });
     function attributionEvent(name, inquiryId) {
       if (name === 'generate_lead' && typeof root.StyerTrackGenerateLead === 'function') {
         root.StyerTrackGenerateLead({
@@ -314,6 +328,7 @@
         if (!Array.from(form.querySelectorAll('[aria-invalid="true"]')).length) errorSummary([]);
         return true;
       }
+      measure('invalid');
       errorSummary(invalid.map(function (field) { return field.validationMessage || 'Please complete this field.'; }));
       invalid[0].focus();
       return false;
@@ -398,8 +413,10 @@
       if (!valid(first)) { showStep(1, true); return; }
       if (!valid(second)) return;
       if (form.elements.preferred_follow_up && form.elements.preferred_follow_up.value === 'Phone' && !form.elements.phone.value.trim()) {
+        measure('invalid');
         form.elements.phone.setCustomValidity('Add your phone number or choose email.');showFieldError(form.elements.phone, form.elements.phone.validationMessage);errorSummary([form.elements.phone.validationMessage]);form.elements.phone.focus();return;
       }
+      measure('attempted');
       busy = true;
       submit.disabled = true;
       if (back) back.disabled = true;
@@ -450,11 +467,13 @@
             root.sessionStorage.setItem(receiptKey, 'true');
           } catch (_) {}
           try {
+            measure('accepted');
             attributionEvent('accepted_submit');
             attributionEvent('generate_lead', payload.inquiry_id);
           } catch (_) { /* Analytics must not hide a saved request. */ }
         }
       } catch (_) {
+        measure('failed');
         status.dataset.tone='error';
         status.textContent = 'We could not confirm that your scenario was saved. Please try again, or call (512) 956-6010. Your answers are still here.';
         if (singleStep) status.textContent = 'We could not confirm that your message was saved. Please try again, or call (512) 956-6010. Your message is still here.';
