@@ -3763,3 +3763,5 @@ Updated realtors.html to lead with a direct call or a scheduled second opinion. 
 ## 2026-12-17 — Agent second opinions and backup contracts
 
 Clarified purchase and refinance timing. Added an email-only agent question form using existing website intake and isolated preview receipts. Expanded examples on appraisals, self-employment, rental income and buying before selling. Linked the new Texas guaranteed backup contract guide and revised the printable worksheet.
+
+Included financing, contract, deadline and property details in the agent scenario alert. Omit the optional buyer name without contact permission.

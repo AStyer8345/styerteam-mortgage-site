@@ -138,3 +138,30 @@
       form_id:form.id,inquiry_id:saved },{scenarioSubmit:false});
   });
 })();
+
+// The shared quick-contact handler sends the same situation to both intake
+// paths. Build it from the current form each time, including after a retry.
+(() => {
+  'use strict';
+  const form = document.querySelector('#realtor-contact-form');
+  if (!form) return;
+  form.addEventListener('formdata', event => {
+    const data = event.formData;
+    const value = name => String(data.get(name) || '').trim();
+    const lines = ['Real estate agent scenario'];
+    for (const [field, label] of [
+      ['company', 'Company'], ['primaryIssue', 'Financing issue'],
+      ['contractStatus', 'Contract status'], ['financingDeadline', 'Financing deadline'],
+      ['propertyType', 'Property type'], ['purchasePrice', 'Approximate purchase price']
+    ]) {
+      if (value(field)) lines.push(label + ': ' + value(field));
+    }
+    if (value('borrowerPermission') === 'yes' && value('borrowerFirstName')) {
+      lines.push('Borrower first name (contact authorized): ' + value('borrowerFirstName'));
+    } else {
+      data.delete('borrowerFirstName');
+    }
+    lines.push('Scenario summary: ' + value('notes'));
+    data.set('situation', lines.join('\n'));
+  });
+})();

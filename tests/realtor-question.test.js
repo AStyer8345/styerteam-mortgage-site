@@ -43,3 +43,27 @@ test('agent questions accept email only, skip marketing and require a separate p
   assert.equal(calls[1][1].dispatch_inquiry_id,'receipt-id-123');
   assert.equal(calls[2][1].data.email,fields.email);
 });
+
+test('realtor scenario includes all relevant answers in the notification, respecting permission', () => {
+  const listeners = {};
+  const form = { addEventListener(type, fn) { listeners[type] = fn; } };
+  const document = { querySelector: selector => selector === '#realtor-contact-form' ? form : null };
+  require('node:vm').runInNewContext(fs.readFileSync('js/realtor-guide.js','utf8'), {document});
+  const formData = new URLSearchParams({ company:'Agency', primaryIssue:'Other',
+    contractStatus:'Making an offer', propertyType:'Condo', purchasePrice:'400000',
+    financingDeadline:'2027-01-06', notes:'What paperwork is needed?', borrowerFirstName:'Example' });
+  listeners.formdata({formData});
+  const message = formData.get('situation');
+  for (const part of ['Agency','Other','Making an offer','Condo','400000','2027-01-06','What paperwork is needed?']) {
+    assert.ok(message.includes(part));
+  }
+  assert.doesNotMatch(message,/Example/);
+  assert.equal(formData.has('borrowerFirstName'),false);
+  formData.set('borrowerFirstName','Example');
+  formData.set('borrowerPermission','yes');
+  formData.delete('purchasePrice');
+  listeners.formdata({formData});
+  assert.match(formData.get('situation'),/contact authorized\): Example/);
+  assert.doesNotMatch(formData.get('situation'),/400000/);
+  assert.equal(formData.get('situation').split('Scenario summary:').length,2);
+});
