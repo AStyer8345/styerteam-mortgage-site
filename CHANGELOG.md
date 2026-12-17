@@ -1,3 +1,9 @@
+## 2026-12-17 — Seven additional loan pages
+
+- Applied the approved shared design and guide callouts to Conventional, VA, FHA, Refinance, First-Time Buyer, Buy Before You Sell and Investment Property in 43d20c9a. Previous revision 611304f9.
+- Preserved the existing guides, sales copy, headings, forms and content baseline. Moved two guide links and added five. Documented the design standard and distinct rental page purposes in DESIGN-STANDARDS.md.
+- Preview checks covered four screen widths, keyboard activation, guide targets, forms and FAQ controls. All 25 offline homepage cases passed.
+
 ## 2026-12-17 — Specialty page styling and six guide callouts
 
 - Published approved revision 28cdaa22 on 13 specialty pages. Preserved existing forms, headings, guide destinations and surrounding copy. No baseline changes.
