@@ -25,14 +25,22 @@ function installAnalytics(page) {
     beforeSend: event => safeReferrer ? { ...event, url: pageLocation } : null,
   }, process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG);
 
-  function trackLink(name) {
-    track(name);
+  document.addEventListener('styer:funnel', event => {
+    const {stage, route} = event.detail || {};
+    if (!['started','invalid','attempted','accepted','failed'].includes(stage) ||
+        !['general','income','comparison','preapproval'].includes(route)) return;
+    trackLink('inquiry_' + stage, { inquiry_route: route });
+  });
+
+  function trackLink(name, props = {}) {
+    track(name, props);
     // Reuse the site's live Google tag. Wait for the page view when GTM starts
     // on this same click, and send only to the GA4 stream.
     function send() {
       window.dataLayer.push(arguments);
     }
     const writeEvent = () => send('event', name, {
+      ...props,
       send_to: ga4Destination,
       page_location: pageLocation,
       page_referrer: referrerOrigin,
@@ -44,7 +52,9 @@ function installAnalytics(page) {
   function handleLink(event) {
     const link = event.target.closest?.('a[href]');
     if (!link) return;
-    if (link.protocol === 'tel:') trackLink('click_to_call');
+    if (link.dataset.start === 'letter') trackLink('preapproval_click');
+    else if (link.hostname === 'calendly.com') trackLink('booking_click');
+    else if (link.protocol === 'tel:') trackLink('click_to_call');
     else if (link.protocol === 'mailto:') trackLink('click_to_email');
     else if (link.origin === 'https://gorascal.my1003app.com') trackLink('application_click');
   }

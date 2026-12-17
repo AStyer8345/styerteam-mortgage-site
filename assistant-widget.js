@@ -1,6 +1,14 @@
 (function () {
   'use strict';
 
+  // Only on this review branch's Vercel preview. No model, persistence, network or lead tools.
+  var demo = location.hostname.endsWith('.vercel.app') && location.pathname === '/' &&
+    new URLSearchParams(location.search).get('review') === 'chat';
+  var examples = {
+    'I own land': 'Start with the lot payoff, site work and builder budget. Adam can help compare land equity with the cash still needed for the build.',
+    'I work for myself': 'What your business deposits and what you take home can differ. Adam can explain which business records to gather for an income review.',
+    'I have a Loan Estimate': 'Compare the same loan amount, term and lock period. Ask Adam for a secure way to share the estimate. Leave documents out of chat.'
+  };
   var endpoint = '/api/mortgage-assistant';
   var STORAGE_KEY = 'mortgageAssistantConversationV1';
   var state = {
@@ -27,6 +35,7 @@
   var ui = {};
 
   function loadStoredConversation() {
+    if (demo) return null;
     try {
       var raw = window.sessionStorage.getItem(STORAGE_KEY);
       if (!raw) return null;
@@ -37,6 +46,7 @@
   }
 
   function persistConversation() {
+    if (demo) return;
     try {
       window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
         conversationId: state.conversationId,
@@ -47,7 +57,8 @@
     } catch (_) {}
   }
 
-  fetch(endpoint, { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+  (demo ? Promise.resolve({ok:true,json:function(){return {enabled:true,aiDisclosure:'Preview only · Choose a sample question. These are scripted answers.',sensitiveDataNotice:'No messages are sent or saved.'};}}) :
+    fetch(endpoint, { credentials: 'same-origin', headers: { Accept: 'application/json' } }))
     .then(function (response) { return response.ok ? response.json() : Promise.reject(new Error('disabled')); })
     .then(function (config) {
       if (!config || config.enabled !== true) return;
@@ -134,6 +145,32 @@
     root.querySelector('#ma-disclosure').textContent = state.config.aiDisclosure;
     root.querySelector('.ma-sensitive-notice').textContent = state.config.sensitiveDataNotice;
 
+    if (demo) {
+      root.querySelector('.ma-kicker').textContent='CHAT PREVIEW';
+      root.querySelector('#ma-title').textContent='What would you like to explore?';
+      ui.form.style.display='none';
+      ui.leadToggle.style.display='none';
+      ui.preapprovalLink.textContent='View the inquiry form';
+      ui.preapprovalLink.href='#contact-form';
+      ui.preapprovalLink.addEventListener('click',function(){closePanel();});
+      function choices(){
+        var group=document.createElement('div');
+        group.className='ma-suggested-replies';
+        Object.keys(examples).forEach(function(label){
+          var b=document.createElement('button'); b.type='button'; b.textContent=label;
+          b.onclick=function(){group.remove();addMessage('user',label);addMessage('assistant',examples[label]);choices();ui.close.focus();};
+          group.appendChild(b);
+        });
+        ui.messages.appendChild(group);
+        ui.messages.scrollTop=ui.messages.scrollHeight;
+      }
+      choices();
+      ui.launcher.addEventListener('click',openPanel);
+      ui.close.addEventListener('click',closePanel);
+      document.addEventListener('keydown',function(e){if(!ui.panel.hidden){if(e.key==='Escape')closePanel();if(e.key==='Tab')trapFocus(e);}});
+      openPanel();
+      return;
+    }
     var stored = loadStoredConversation();
     if (stored && stored.turns.length) {
       // Continue the conversation across page navigation within this tab.
@@ -182,7 +219,7 @@
   function openPanel() {
     ui.panel.hidden = false;
     ui.launcher.setAttribute('aria-expanded', 'true');
-    window.setTimeout(function () { ui.input.focus(); }, 0);
+    window.setTimeout(function () { (demo ? ui.close : ui.input).focus(); }, 0);
     if (!state.opened) {
       state.opened = true;
       trackAssistant('assistant_opened');
@@ -612,6 +649,7 @@
   }
 
   function trackAssistant(eventName, extra) {
+    if (demo) return;
     var allowedEvents = ['assistant_impression', 'assistant_opened', 'conversation_started', 'opening_choice_selected', 'useful_answer_delivered', 'estimate_started', 'estimate_completed', 'pricing_range_viewed', 'complex_scenario_started', 'scenario_assessment_completed', 'contact_form_opened', 'contact_submitted', 'preapproval_clicked', 'application_clicked', 'scheduling_clicked', 'rate_review_clicked', 'assistant_error', 'conversation_storage_saved', 'conversation_storage_queued', 'conversation_storage_unavailable', 'conversation_abandoned'];
     if (allowedEvents.indexOf(eventName) < 0) return;
     var oncePerConversation = ['conversation_started', 'opening_choice_selected', 'estimate_started', 'estimate_completed', 'pricing_range_viewed', 'complex_scenario_started', 'scenario_assessment_completed', 'contact_submitted', 'preapproval_clicked', 'application_clicked', 'scheduling_clicked', 'rate_review_clicked', 'conversation_abandoned'];
