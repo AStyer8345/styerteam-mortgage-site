@@ -2,9 +2,10 @@
 (function () {
   'use strict';
   const el = id => document.getElementById(id);
-  const area = el('fa-work');
-  if (!area) return;
-  const referral=document.querySelector('form[name="advisor-client-scenario"]');
+  const testing = typeof document==='undefined' && typeof module!=='undefined' && module.exports;
+  const area = !testing && el('fa-work');
+  if (!area && !testing) return;
+  const referral=!testing && document.querySelector('form[name="advisor-client-scenario"]');
   if(referral){
     const follow=el('a-follow'),phone=el('a-phone');
     function syncPhone(){
@@ -38,6 +39,7 @@
   const rate = (name, example) => [name, '%', example, 0, 100];
   const months = (name, example) => [name, 'mo', example, 1, 600];
   const current = [money('Principal balance',400000,1),rate('Current rate',6.5),months('Months left',240)];
+  const duration = n => n===1?'1 month':n+' months';
   const horizon = months('Compare after',36);
   const definitions = {
     refi: {
@@ -67,7 +69,7 @@
         return outcome('Cost through month '+h,['Keep loan','Pay down¹','Recast'],[base,extra,fresh],
           'A recast reduces monthly principal and interest by '+cash(base.p-fresh.p)+' compared with the original loan.')+
           '<p>¹ Pay down assumes the client continues paying the original amount until payoff. The final payment can be smaller.</p>'+
-          rows([['Cash needed for recast',cash(l+f)],['Payoff with original payment',extra.end+' months'],['Recast payoff',n+' months']]);
+          rows([['Cash needed for recast',cash(l+f)],['Payoff with original payment',duration(extra.end)],['Recast payoff',duration(n)]]);
       }
     },
     equity:{
@@ -97,7 +99,7 @@
         if(net<0) return warn('Deductions exceed eligible assets by '+cash(-net)+'. Review the source of funds.');
         const m=net/n;
         return summary('Monthly qualifying income estimate',cash(m), 'This calculation does not set a withdrawal amount.')+
-          rows([['Eligible starting amount',cash(a)],['Total deducted',cash(p+d+r)],['Net assets',cash(net)],['Divisor',n+' months'],['Monthly gap remaining',cash(Math.max(0,g-m))]])+
+          rows([['Eligible starting amount',cash(a)],['Total deducted',cash(p+d+r)],['Net assets',cash(net)],['Divisor',duration(n)],['Monthly gap remaining',cash(Math.max(0,g-m))]])+
           '<p>Compare this amount with documented retirement distributions. The two methods use different eligibility tests.</p>';
       }
     }
@@ -130,6 +132,7 @@
      '<p><strong>'+caption+'</strong></p><table><caption>Interest and net fees shown above. P&amp;I means principal and interest.</caption><thead><tr><th>Option</th><th>Initial P&amp;I</th><th>Debt left</th></tr></thead><tbody>'+
      paths.map((o,j)=>'<tr><th scope="row">'+names[j]+'</th><td>'+cash(o.p)+'</td><td>'+cash(o.left)+'</td></tr>').join('')+'</tbody></table>';
   }
+  if(testing){module.exports=definitions;return}
   const states={};
   function render(k){
     const def=definitions[k];
