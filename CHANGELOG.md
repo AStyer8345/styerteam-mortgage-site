@@ -1,3 +1,8 @@
+## 2026-12-17 — Texas bank statement mortgage guide
+
+- Expanded the existing guide with income calculations, deposit and expense examples, business ownership and documentation questions. Kept the article URL and matched the FAQ schema to the visible answers.
+- Added one link below the 12 vs. 24 month comparison on the bank statement loan page. Updated both sitemap dates and retired the guide’s obsolete copy exception.
+
 ## 2026-12-17 — Texas homepage navigation and regional coverage
 
 - Restored the full desktop header and visible borrower and closing cards. Updated the inquiry introduction for bonus and stock compensation. Retained one inquiry form.
