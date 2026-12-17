@@ -1,3 +1,7 @@
+## 2026-12-17 — Home and payment headline preview
+
+- Updated only the homepage H1 baseline and matching hero. Replaced the generated inquiry text with empty fields and a pre-approval question requiring a reply. No production release.
+
 ## 2026-12-17 — Simplified Texas homepage preview
 
 - Replaced the Austin-only FAQ heading with Texas mortgage FAQs and updated only its baseline entry.

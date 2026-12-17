@@ -18,42 +18,52 @@
   const defaultIntro = intro.textContent;
   const heading = document.getElementById('home-conversation-title');
   const originalHeading = heading.textContent;
-  // Remember only a fingerprint of generated copy, never a second copy of the draft.
-  const summaryKey='styer:tx-summary:'+location.pathname;
-  let previous='';
-  try { previous=sessionStorage.getItem(summaryKey)||'' } catch {}
-  function fingerprint(line){
-    let result=0;
-    for(let j=0;j<line.length;j++)result=(Math.imul(result,31)+line.charCodeAt(j))|0;
-    return line.length+'-'+result;
-  }
-  // Only replace the exact summary we inserted. Leave any borrower edits intact.
-  function setSummary(summary){
-    let body=note.value;
-    const firstLine=body.split('\n',1)[0];
-    if(previous && fingerprint(firstLine)===previous)body=body.slice(firstLine.length).replace(/^\n\n?/,'');
-    if(summary && (body===summary || body.startsWith(summary+'\n')))body=body.slice(summary.length).trimStart();
-    const combined=[summary,body].filter(Boolean).join('\n\n');
-    if(combined.length>note.maxLength)return;
-    previous=summary?fingerprint(summary):'';
-    try { sessionStorage.setItem(summaryKey,previous) } catch {}
-    note.value=combined;
+  const noteLabel=inquiry.querySelector('label[for="message"]');
+  const defaultLabel=noteLabel.textContent;
+  const defaultHint=note.placeholder;
+  // Remove only a known generated line from an older same-tab draft.
+  function clearLegacyPrompt(){
+    const key='styer:tx-summary:'+location.pathname;
+    const first=note.value.split('\n',1)[0];
+    if(!['I’d like to start pre-approval.','How does my self-employment income affect my options?'].includes(first))return;
+    let hash=0;
+    for(let j=0;j<first.length;j++)hash=(Math.imul(hash,31)+first.charCodeAt(j))|0;
+    try {
+      if(sessionStorage.getItem(key)!==first.length+'-'+hash)return;
+      sessionStorage.removeItem(key);
+    }catch{return}
+    note.value=note.value.slice(first.length).replace(/^\n\n?/,'');
     note.dispatchEvent(new Event('input',{bubbles:true}));
   }
-
+  function showPrompt(pre,income){
+    note.required=pre;
+    note.setAttribute('aria-required',String(pre));
+    noteLabel.textContent=pre?'Where are you looking, and when would you like to move? *':defaultLabel;
+    note.placeholder=pre?'Example: We’re looking near Dallas this spring and need to sell our current home first.':income?'How do you get paid, and what would you like to know?':defaultHint;
+    note.setCustomValidity('');
+    if(note.hasAttribute('aria-invalid')){
+      document.getElementById('message-error')?.remove();
+      note.removeAttribute('aria-invalid');
+      note.setAttribute('aria-describedby','homepage-form-hint');
+    }
+    heading.textContent=pre?'Start pre-approval':income?'Ask about your income':originalHeading;
+    intro.textContent=pre?'A sentence or two is enough. I’ll follow up with how to apply and what to gather. A letter requires a separate application and review.':defaultIntro;
+  }
+  inquiry.addEventListener('focusin',()=>{
+    clearLegacyPrompt();
+    if(inquiry.elements.source.value==='homepage_preapproval'&&!note.required)showPrompt(true,false);
+  },{once:true});
   // All homepage inquiries use the same contact fields and consent.
   document.addEventListener('click',e=>{
     const link=e.target.closest('a[href="#contact-form"], a[data-scenario-panel]');
     if(!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)return;
     const pre=link.dataset.start==='letter',income=link.dataset.start==='income';
-    const label=pre?'I’d like to start pre-approval.':income?'How does my self-employment income affect my options?':'';
+    clearLegacyPrompt();
+    showPrompt(pre,income);
     inquiry.elements.loan_goal.value=pre?'Purchase':'';
     inquiry.elements.source.value=link.dataset.source||'homepage_options';
     inquiry.elements.cta_label.value=link.textContent.trim();
     inquiry.elements.loan_goal.dispatchEvent(new Event('change',{bubbles:true}));
-    if(previous||label)setSummary(label);
-    heading.textContent=pre?'Start pre-approval':income?'Ask about your income':originalHeading;
-    intro.textContent=pre?'I’ll follow up with what to gather and how to apply. A letter requires a separate application and review.':defaultIntro;
     if(link.hasAttribute('data-scenario-panel')){
       e.preventDefault();
       if(directory.classList.contains('active'))menu.click();
