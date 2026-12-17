@@ -1,3 +1,9 @@
+## 2026-12-17 — Simplified Texas homepage preview
+
+- Replaced the Austin-only FAQ heading with Texas mortgage FAQs and updated only its baseline entry.
+- Combined inquiry paths into one form, removed the initial questionnaire, shortcut strip and repeated contact block, and moved regional navigation below the FAQ. Preserved the existing form endpoint, fields, consent and attribution.
+- Unchanged regional and Austin pages. No release to production.
+
 ## 2026-12-17 — Texas coverage preview
 
 - Updated homepage positioning and added three regional guides with local planning tools, official resources and links from the homepage, product directory and sitemap. Kept Austin pages, contact routing and redirects intact.

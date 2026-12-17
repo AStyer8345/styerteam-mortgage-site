@@ -291,3 +291,19 @@
  #tx-home #tx-hero .tx-lede{max-width:min(100%,400px)!important;font-size:16px!important}
 }
 @media(max-width:600px){#tx-home #tx-hero:after{background:linear-gradient(0deg,transparent 0,rgba(12,25,41,.54) 39vw,#101e2e 82vw)!important}}
+
+/* One contact point, with the header action available throughout. */
+#tx-home #loan-options{padding:0!important}
+#tx-home #sticky-mobile-bar,#tx-home .advisory-contact-bar{display:none!important}
+#tx-home.has-advisory-contact-bar{padding-bottom:0!important}
+#tx-home .tx-end,#tx-home .tx-market-notes{padding:22px var(--edge);background:var(--paper);font:400 14px/1.8 var(--sans);color:var(--ink);text-align:center}
+#tx-home .tx-end a,#tx-home .tx-market-notes a{color:var(--ink)!important;text-underline-offset:4px}
+#tx-home .tx-end a{font:600 17px var(--sans)}
+#tx-home #faq .pwe-kicker{display:none!important}
+#tx-home #faq .accordion-button{line-height:1.35!important;padding-block:19px!important;min-height:48px}
+@media(max-width:600px){
+ #tx-home #faq h2{font-size:32px!important}
+ #tx-home #faq .accordion-button,#tx-home #faq .accordion-button span{font-size:19px!important}
+ #tx-home #tx-hero .tx-direct{font-size:14px}
+ #tx-home #tx-adam .pwe-hero-also{margin-top:12px!important}
+}
