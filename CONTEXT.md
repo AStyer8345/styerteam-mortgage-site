@@ -1,6 +1,6 @@
 # styerteam.com — Context
 
-Current state only. Replace, don't append. Updated December 17, 2026. Agent preview adds six buyer situations, a fillable guide and appraisal gap and seller proceeds tools at realtors.html. The advisor page includes four local calculators, the fillable Texas guide and case links. The calculator inputs stay separate from the referral form. Latest article: Texas barndominium cash-out refinancing with bank statements.
+Current state only. Replace, don't append. Updated December 17, 2026. Agent preview adds six buyer situations, a fillable guide and appraisal gap and seller proceeds tools at realtors.html. The live advisor page includes four local calculators, the fillable Texas guide and case links. The calculator inputs stay separate from the referral form. Latest article: Texas barndominium cash-out refinancing with bank statements.
 
 The Texas guide to CPA mortgage letters and self-employed income includes ten short letter samples with copy and print controls, Fannie Mae references, illustrative income worksheets and printable checklists. Confirm current program rules before quoting an expense method. The professional referral form is unchanged. The site copy rule reserves first person for service. Attribute eligibility and income treatment to the applicable guidelines and underwriting.
 

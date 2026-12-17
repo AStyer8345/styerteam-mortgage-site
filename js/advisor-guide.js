@@ -2,13 +2,44 @@
 (function () {
   'use strict';
   const el = id => document.getElementById(id);
-  const area = el('fa-work');
-  if (!area) return;
+  const testing = typeof document==='undefined' && typeof module!=='undefined' && module.exports;
+  const area = !testing && el('fa-work');
+  if (!area && !testing) return;
+  const referral=!testing && document.querySelector('form[name="advisor-client-scenario"]');
+  if(referral){
+    const follow=el('a-follow'),phone=el('a-phone');
+    function syncPhone(){
+      const needed=follow.value!=='Email';
+      el('a-callback').style.display=needed?'':'none';
+      phone.disabled=!needed;
+      phone.required=needed;
+      const number=phone.value.trim();
+      const valid=/^\+?[0-9(). \-]+$/.test(number) && /^1?\d{10}$/.test(number.replace(/\D/g,''));
+      phone.setCustomValidity(needed && number && !valid?'Enter a 10-digit phone number, with area code.':'');
+    }
+    follow.addEventListener('change',syncPhone);
+    phone.addEventListener('input',syncPhone);
+    window.addEventListener('pageshow',syncPhone);
+    referral.addEventListener('submit',event=>{
+      syncPhone();
+      if(!referral.reportValidity()){event.preventDefault();event.stopPropagation()}
+    });
+    referral.addEventListener('formdata',event=>{
+      const data=event.formData;
+      // The legacy hidden default must not override the advisor's selection.
+      data.set('partner_role',el('a-role').value);
+      data.set('first_name',el('a-name').value.trim());
+      if(!data.has('include_referrer_in_follow_up')) data.set('include_referrer_in_follow_up','no');
+      if(follow.value==='Email') data.delete('phone');
+    });
+    syncPhone();
+  }
   const cash = n => new Intl.NumberFormat('en-US', {style:'currency', currency:'USD', maximumFractionDigits:0}).format(Math.round(n) || 0);
   const money = (name, example, min=0) => [name, '$', example, min, 1000000000];
   const rate = (name, example) => [name, '%', example, 0, 100];
   const months = (name, example) => [name, 'mo', example, 1, 600];
   const current = [money('Principal balance',400000,1),rate('Current rate',6.5),months('Months left',240)];
+  const duration = n => n===1?'1 month':n+' months';
   const horizon = months('Compare after',36);
   const definitions = {
     refi: {
@@ -38,7 +69,7 @@
         return outcome('Cost through month '+h,['Keep loan','Pay down¹','Recast'],[base,extra,fresh],
           'A recast reduces monthly principal and interest by '+cash(base.p-fresh.p)+' compared with the original loan.')+
           '<p>¹ Pay down assumes the client continues paying the original amount until payoff. The final payment can be smaller.</p>'+
-          rows([['Cash needed for recast',cash(l+f)],['Payoff with original payment',extra.end+' months'],['Recast payoff',n+' months']]);
+          rows([['Cash needed for recast',cash(l+f)],['Payoff with original payment',duration(extra.end)],['Recast payoff',duration(n)]]);
       }
     },
     equity:{
@@ -48,9 +79,9 @@
       note:'Assumes one non-equity first lien, no other liens, eligible financing and costs paid separately. The ceiling is a screen, not approval. Excludes variable HELOCs, insurance, escrow and the tax impact of the use of proceeds.',
       read:'fa-cash',
       compute([v,b,l,h,r,n,s,t,f,u,m,g]){
-        const gap=.8*v-b;
+        const gap=Math.floor(v*80+1e-6)/100-b;
         let first=summary('Texas equity room before costs',cash(Math.max(0,gap)), '80% of value less existing secured principal.');
-        if(l!=null && l>gap) return first+warn('Requested cash exceeds the available room by '+cash(l-Math.max(0,gap))+'. Confirm valuation and outstanding liens.');
+        if(l!=null && l>gap+1e-7) return first+warn('Requested cash exceeds the available room by '+cash(l-Math.max(0,gap))+'. Confirm valuation and outstanding liens.');
         if([l,h,r,n,s,t,f,u,m,g].includes(null))return first+'<p>Complete the loan details for the cost comparison.</p>';
         const a=loan(b,r,n,h),d=loan(l,s,t,h,f),z=loan(b+l,u,m,h,g);
         const combo={p:a.p+d.p,left:a.left+d.left,cost:a.cost+d.cost};
@@ -68,7 +99,7 @@
         if(net<0) return warn('Deductions exceed eligible assets by '+cash(-net)+'. Review the source of funds.');
         const m=net/n;
         return summary('Monthly qualifying income estimate',cash(m), 'This calculation does not set a withdrawal amount.')+
-          rows([['Eligible starting amount',cash(a)],['Total deducted',cash(p+d+r)],['Net assets',cash(net)],['Divisor',n+' months'],['Monthly gap remaining',cash(Math.max(0,g-m))]])+
+          rows([['Eligible starting amount',cash(a)],['Total deducted',cash(p+d+r)],['Net assets',cash(net)],['Divisor',duration(n)],['Monthly gap remaining',cash(Math.max(0,g-m))]])+
           '<p>Compare this amount with documented retirement distributions. The two methods use different eligibility tests.</p>';
       }
     }
@@ -76,7 +107,7 @@
   // Iterate in full precision to stop at maturity, including a smaller final installment.
   function loan(start,apr,term,h,fees=0,payment){
     const i=apr/1200;
-    const p=payment ?? (i ? start*i/(-Math.expm1(-term*Math.log1p(i))) : start/term);
+    const p=payment!=null ? Math.min(payment,start*(1+i)) : (i ? start*i/(-Math.expm1(-term*Math.log1p(i))) : start/term);
     let left=start, cost=fees, end=0, atDate=0;
     for(let j=1;j<=term && left>1e-6;j++){
       const interest=left*i;
@@ -101,13 +132,14 @@
      '<p><strong>'+caption+'</strong></p><table><caption>Interest and net fees shown above. P&amp;I means principal and interest.</caption><thead><tr><th>Option</th><th>Initial P&amp;I</th><th>Debt left</th></tr></thead><tbody>'+
      paths.map((o,j)=>'<tr><th scope="row">'+names[j]+'</th><td>'+cash(o.p)+'</td><td>'+cash(o.left)+'</td></tr>').join('')+'</tbody></table>';
   }
+  if(testing){module.exports=definitions;return}
   const states={};
   function render(k){
     const def=definitions[k];
     const state=states[k]??={values:def.inputs.map(()=>''),example:false};
     document.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===k)));
     area.innerHTML='<h3>'+def.title+'</h3><p class="fa-lead">'+def.guide+'</p><div class="fa-split"><div><div class="fa-controls"><button type="button" data-demo>Use hypothetical example</button><button type="button" data-clear>Clear</button></div><button type="button" class="fa-skip-result" hidden>See results ↓</button><div class="fa-grid">'+
-       def.inputs.map(([label,suffix],i)=>'<label>'+label+'<span><input autocomplete="off" type="text" aria-label="'+label+' ('+suffix+')" inputmode="'+(suffix==='mo'?'numeric':'decimal')+'" maxlength="16" placeholder="—"><em>'+suffix+'</em></span></label>').join('')+
+       def.inputs.map(([label,suffix],i)=>'<label>'+label+'<span><input autocomplete="off" type="text" aria-label="'+label+' ('+suffix+')" inputmode="'+(suffix==='mo'?'numeric':'decimal')+'" maxlength="24" placeholder="—"><em>'+suffix+'</em></span></label>').join('')+
        '</div></div><div class="fa-answer" tabindex="-1" role="status" aria-live="polite" aria-atomic="true"></div></div><p class="fa-note-small">'+def.note+' <a href="#'+def.read+'">See planning notes ↓</a></p>';
     const inputs=[...area.querySelectorAll('input')], out=area.querySelector('.fa-answer');
     const skip=area.querySelector('.fa-skip-result');
@@ -115,9 +147,10 @@
     function refresh(){
       let err='';
       const nums=inputs.map((e,i)=>{
-        const [name,unit,,lo,hi]=def.inputs[i]; const raw=e.value.trim();
+        const [name,unit,,lo,hi]=def.inputs[i]; const typed=e.value.trim();
+        const raw=unit==='$'?typed.replace(/^\$\s*/, ''):unit==='%'?typed.replace(/\s*%$/, ''):typed;
         const v=Number(raw.replaceAll(',',''));
-        const bad=raw!=='' && (!/^(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)$/.test(raw) || v<lo || v>hi || (unit==='mo'&&!Number.isInteger(v)));
+        const bad=typed!=='' && (!/^(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)$/.test(raw) || v<lo || v>hi || (unit==='mo'&&!Number.isInteger(v)));
         e.setAttribute('aria-invalid',String(bad));
         if(bad&&!err)err='Check '+name.toLowerCase()+'. Enter '+(unit==='mo'?'whole months from 1 to 600':unit==='%'?'a rate from 0 to 100':'an amount from '+cash(lo)+' to '+cash(hi))+'.';
         return raw===''?null:v;

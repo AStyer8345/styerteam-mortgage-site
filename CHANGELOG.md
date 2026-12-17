@@ -3754,6 +3754,8 @@ Added the Texas barndominium cash-out refinance article, three matching FAQs, bl
 
 Added four browser-based mortgage worksheets, a fillable five-page advisor guide, Texas client examples and planning references. Updated FAQ text and schema together. Retained all referral fields and attribution.
 
+Validated callback numbers for phone and text, sent one selected advisor role and required a capture receipt before confirming submission. Corrected first payments for very large principal reductions and accepted pasted currency and rate symbols.
+
 ## 2026-12-17 — Texas real estate agent preview
 
 Updated realtors.html to lead with a direct call or a scheduled second opinion. Added six buyer questions with copyable texts, a two-page fillable worksheet, appraisal gap and seller proceeds tools. Retained the scenario form and partner resources. Aligned eight FAQs with their structured data.

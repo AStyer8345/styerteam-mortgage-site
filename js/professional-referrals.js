@@ -27,27 +27,36 @@
     try{
       var encoded=new URLSearchParams(data).toString();
       var payload=Object.fromEntries(data.entries());
+      var advisor=form.getAttribute('name')==='advisor-client-scenario';
+      async function confirmed(response,backup){
+        if(!response.ok)return false;
+        if(backup&&!advisor)return true;
+        var receipt=await response.json();
+        return receipt.captured===true&&(!advisor||!!receipt.inquiry_id);
+      }
       var results=await Promise.allSettled([
-        window.StyerFetchWithTimeout('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:encoded},20000),
-        window.StyerFetchWithTimeout('/.netlify/functions/lead-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)},20000).then(async function(response){return response.ok?response.json():null;})
+        window.StyerFetchWithTimeout('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:encoded},20000).then(function(response){return confirmed(response,true);}),
+        window.StyerFetchWithTimeout('/.netlify/functions/lead-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)},20000).then(function(response){return confirmed(response,false);})
       ]);
-      var accepted=(results[0].status==='fulfilled'&&results[0].value.ok)||(results[1].status==='fulfilled'&&results[1].value&&results[1].value.captured===true);
+      var accepted=results.some(function(result){return result.status==='fulfilled'&&result.value===true;});
       if(!accepted)throw new Error('capture_failed');
       try{window.sessionStorage.setItem('styer:professional-referral',JSON.stringify({propertyState:String(data.get('property_state')||''),partnerRole:String(data.get('partner_role')||''),includeReferrer:data.get('include_referrer_in_follow_up')==='yes'}));}catch(ignore){}
-      track('accepted_submit',{form_name:form.getAttribute('name'),page_path:window.location.pathname,page_location:window.location.origin+window.location.pathname});
-      var leadParams={lead_type:'professional_referral',form_name:form.getAttribute('name')||'professional-referral',form_id:form.id||form.getAttribute('name')||'professional-referral'};
-      if(window.StyerTrackGenerateLead) await window.StyerTrackGenerateLead({...leadParams,inquiry_id:String(data.get('inquiry_id')||'')},{waitForTags:true,scenarioSubmit:false});
-      else track('generate_lead',Object.assign({page_path:window.location.pathname,page_location:window.location.origin+window.location.pathname},leadParams));
+      try{
+        track('accepted_submit',{form_name:form.getAttribute('name'),page_path:window.location.pathname,page_location:window.location.origin+window.location.pathname});
+        var leadParams={lead_type:'professional_referral',form_name:form.getAttribute('name')||'professional-referral',form_id:form.id||form.getAttribute('name')||'professional-referral'};
+        if(window.StyerTrackGenerateLead) await window.StyerTrackGenerateLead({...leadParams,inquiry_id:String(data.get('inquiry_id')||'')},{waitForTags:true,scenarioSubmit:false});
+        else track('generate_lead',Object.assign({page_path:window.location.pathname,page_location:window.location.origin+window.location.pathname},leadParams));
+      }catch(ignore){/* Analytics cannot undo a confirmed submission. */}
       window.location.href='/thank-you.html?type=professional-referral';
     }catch(error){
       form.dataset.sending='false';
-      if(status)status.textContent='Your request did not send. Please try again or call (512) 956-6010.';
+      if(status)status.textContent='We could not confirm receipt. Please try again or call (512) 956-6010.';
       if(button){button.disabled=false;button.textContent=button.dataset.label||'Send Client Scenario';}
     }
   }
   document.addEventListener('click',openAssistant);
   document.addEventListener('submit',submit);
-  document.addEventListener('input',function(event){if(event.target.closest('.professional-referral-form')&&event.target.name==='phone')event.target.setCustomValidity('');});
-  document.addEventListener('change',function(event){var form=event.target.closest('.professional-referral-form');if(form&&event.target.name==='preferred_follow_up'&&form.elements.phone)form.elements.phone.setCustomValidity('');});
+  document.addEventListener('input',function(event){if(event.target.closest('.professional-referral-form')&&event.target.name==='phone'&&event.target.id!=='a-phone')event.target.setCustomValidity('');});
+  document.addEventListener('change',function(event){var form=event.target.closest('.professional-referral-form');if(form&&event.target.name==='preferred_follow_up'&&form.elements.phone&&form.elements.phone.id!=='a-phone')form.elements.phone.setCustomValidity('');});
   document.addEventListener('click',function(event){var link=event.target.closest('a[href*="calendly.com"]');if(link)track('partner_call_click',{source_page:window.location.pathname});});
 })();
