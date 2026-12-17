@@ -1,0 +1,78 @@
+/* Shared layout for specialty sales pages. Scoped to the page content. */
+#main.sp{--ink:#102331;--muted:#3d5060;--paper:#faf8f2;--brass:#78561a;--rule:#d6d9d6;--sf:'Source Serif 4',Georgia,serif;--ui:Inter,Arial,sans-serif;display:block!important;max-width:none!important;margin:0!important;padding:0!important;background:var(--paper)!important;color:var(--ink);font-family:var(--ui);text-align:left}
+#main.sp .sp-wrap{width:min(90%,1190px)!important;max-width:1190px!important;margin:0 auto!important}
+#main.sp :is(.sp-target,section,[id]){scroll-margin-top:116px}
+#main.sp .sp-target{display:block;height:0;pointer-events:none}
+#main.sp :is(.sp-hero,.sp-compare,.sp-talk,.sp-faq,.sp-more) :is(h1,h2,p){max-width:none!important;text-align:left!important;color:var(--ink)!important;margin:0!important;padding:0!important;text-transform:none!important;letter-spacing:normal!important}
+#main.sp :is(.sp-hero,.sp-compare,.sp-talk,.sp-faq) p{color:var(--muted)!important;font:400 clamp(16px,1.24vw,18px)/1.59 var(--ui)!important}
+#main.sp :is(.sp-hero,.sp-compare,.sp-talk,.sp-faq) h2{font:500 clamp(32px,3vw,49px)/1.1 var(--sf)!important;letter-spacing:-.038em!important;margin:13px 0 18px!important;text-wrap:balance}
+#main.sp :is(.sp-hero,.sp-compare,.sp-talk,.sp-more,.sp-liveguide) a{font:600 15px/1.45 var(--ui);text-decoration:underline;text-underline-offset:4px;color:var(--ink)!important}
+#main.sp .sp-hero{padding:clamp(28px,4.4vw,74px) 0!important;margin:0!important;position:relative;background:#112632!important;color:white!important}
+#main.sp .sp-hero .sp-wrap,#main.sp .sp-compare,#main.sp .sp-talk,#main.sp .sp-faq{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:6%}
+#main.sp .sp-hero .sp-wrap{grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);gap:5%}
+#main.sp .sp-hero h1{font:500 clamp(42px,4.35vw,73px)/1.03 var(--sf)!important;color:white!important;letter-spacing:-.043em!important;margin:20px 0!important;text-wrap:balance}
+#main.sp .sp-hero p{color:#edf1f4!important;font-size:clamp(17px,1.37vw,20px)!important}
+#main.sp .sp-hero img.sp-photo{width:100%!important;height:100%!important;max-height:530px;max-width:none;min-height:360px;object-fit:cover;display:block!important;border-radius:16px!important;margin:0!important;aspect-ratio:1.4}
+#main.sp .sp-hero a,#main.sp .sp-tools a,#main.sp .sp-more a,#main.sp .sp-liveguide a{display:inline-flex!important;align-items:center;min-height:44px;gap:9px}
+#main.sp .sp-hero a{color:white!important}
+#main.sp .sp-k,#main.sp .sp-hero a.sp-k,#main.sp .sp-pair span{font:650 12px/1.35 var(--ui)!important;letter-spacing:.13em!important;color:var(--brass)!important;text-transform:uppercase;text-decoration:none!important}
+#main.sp .sp-hero a.sp-k{color:#f5cf81!important;min-height:30px}
+#main.sp .sp-hero a.sp-k:before{content:'';width:32px;height:1px;background:currentColor}
+#main.sp .sp-actions,#main.sp .sp-tools{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:23px}
+#main.sp .sp-hero a.sp-go,#main.sp .sp-form button.journey-submit{background:#ffcd59!important;border:none!important;border-radius:999px!important;padding:15px 24px!important;color:#0d2030!important;font:700 16px/1.35 var(--ui)!important;text-decoration:none!important;box-shadow:none!important;justify-content:center}
+#main.sp .sp-hero a.sp-go:hover,#main.sp .sp-form button.journey-submit:hover{background:#ffda87!important}
+#main.sp .sp-compare,#main.sp .sp-talk,#main.sp .sp-faq{padding:clamp(40px,5vw,74px) 0!important;background:transparent!important}
+#main.sp .sp-sheet{background:white;border:1px solid var(--rule);padding:clamp(20px,2.2vw,36px);border-radius:16px;box-shadow:0 5px 20px #10233108}
+#main.sp .sp-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#main.sp .sp-pair>div+div{border-left:1px solid var(--rule);padding-left:clamp(15px,1.6vw,23px)}
+#main.sp .sp-pair strong{display:block;color:var(--ink)!important;font:500 clamp(25px,2.15vw,36px)/1.13 var(--sf);letter-spacing:-.035em;margin:10px 0;overflow-wrap:normal;word-break:normal}
+#main.sp .sp-pair p{font-size:15px!important}
+#main.sp :is(.sp-sheet,.sp-talk) p.sp-fine{font-size:14px!important;color:#465963!important;margin-top:20px!important}
+#main.sp .sp-sheet p.sp-fine{padding-top:17px!important;border-top:1px solid var(--rule)}
+#main.sp p.sp-liveguide{padding:0 0 25px!important;text-align:right!important}
+#main.sp .sp-liveguide a{background:#f0ebdf;padding:12px 22px;border-radius:12px}
+#main.sp .sp-talk,#main.sp .sp-faq,#main.sp .sp-more{border-top:1px solid #ccd2d0}
+#main.sp .sp-adam{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+#main.sp .sp-adam img{width:72px!important;height:72px!important;object-fit:cover;object-position:top;background:#e8e3d7;border-radius:100%!important;margin:0!important}
+#main.sp .sp-adam small{display:block;margin-top:6px;font:500 13px/1.42 var(--ui);color:var(--muted)}
+#main.sp .sp-form{max-width:none!important;margin:0!important;padding:clamp(18px,2.4vw,36px)!important;background:white!important;border:1px solid var(--rule)!important;box-shadow:0 8px 24px #10233108!important;border-radius:16px!important}
+#main.sp .sp-form :is(fieldset,.journey-field,form){min-width:0;width:100%;margin:0;padding:0;border:0}
+#main.sp .sp-form .journey-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+#main.sp .sp-form .journey-full{grid-column:1/-1!important}
+#main.sp .sp-form .name-split{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important}
+#main.sp .sp-form :is(input:not([type=hidden],[type=checkbox]),select,textarea){width:100%!important;min-width:0;min-height:46px!important;font-size:16px!important;border:1px solid #87959e!important;border-radius:6px;padding:9px 10px!important;color:var(--ink)!important;background:#fff!important}
+#main.sp .sp-form label{color:var(--ink)!important;line-height:1.45}
+#main.sp .sp-form .journey-consent{font:400 13px/1.5 var(--ui)!important;margin:16px 0!important}
+#main.sp .sp-form button.journey-submit{width:100%}
+#main.sp .sp-form [hidden]{display:none!important}
+#main.sp .sp-faq{align-items:start}
+#main.sp :is(.sp-faq,.sp-more) details{background:transparent!important;border:none!important;border-bottom:1px solid var(--rule)!important;margin:0!important;padding:0!important;border-radius:0!important;box-shadow:none!important}
+#main.sp :is(.sp-faq,.sp-more) summary{font:600 17px/1.5 var(--ui)!important;cursor:pointer;display:list-item!important;list-style:revert!important;padding:17px 0!important;color:var(--ink)!important}
+#main.sp :is(.sp-faq,.sp-more) summary::after,#main.sp :is(.sp-faq,.sp-more) summary::before{display:none!important}
+#main.sp .sp-faq .u-faq-answer{padding:0 0 20px!important}
+#main.sp .sp-more{padding:12px 0 60px}
+#main.sp .sp-more details>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 26px;padding-bottom:25px}
+#main.sp :focus-visible{outline:3px solid #ae7923!important;outline-offset:4px}
+#main.sp .sp-hero a:focus-visible{outline-color:#ffcd59!important}
+@media(max-width:1050px){
+ #main.sp .sp-pair{grid-template-columns:1fr}
+ #main.sp .sp-pair>div+div{border:0;border-top:1px solid var(--rule);padding:16px 0 0}
+}
+@media(max-width:850px){
+ #main.sp .sp-hero .sp-wrap,#main.sp .sp-compare,#main.sp .sp-talk,#main.sp .sp-faq{grid-template-columns:1fr;gap:24px}
+ #main.sp .sp-hero img.sp-photo{height:clamp(150px,44vw,280px)!important;min-height:0;border-radius:12px!important}
+ #main.sp .sp-hero h1{font-size:clamp(36px,8.6vw,55px)!important;margin:12px 0 16px!important}
+ #main.sp .sp-hero p{font-size:16px!important}
+ #main.sp .sp-tools{margin-top:12px;gap:0 18px}
+ #main.sp .sp-more details>div{grid-template-columns:1fr}
+ #main.sp .sp-actions{margin-top:17px}
+ #main.sp .sp-faq h2{margin-bottom:0!important}
+ #main.sp .sp-adam{margin-bottom:18px}
+}
+@media(max-width:570px){
+ #main.sp .sp-form .journey-fields{grid-template-columns:1fr!important}
+ #main.sp .sp-actions a{width:100%;justify-content:center}
+ #main.sp .sp-pair strong{font-size:29px}
+ #main.sp .sp-compare,#main.sp .sp-talk,#main.sp .sp-faq{padding:32px 0!important;gap:15px}
+ #main.sp .sp-liveguide a{width:100%;justify-content:center;text-align:center}
+}

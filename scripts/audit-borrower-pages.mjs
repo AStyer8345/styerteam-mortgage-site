@@ -42,3 +42,33 @@ assert.match(home,/class="tx-talk">See My Options</);
 assert.match(home,/data-start="letter">Start pre-approval</);
 assert.doesNotMatch(home,/<nav class="site-footer-areas"/);
 console.log('Borrower page checks passed for reviewed copy, FAQs, navigation and permissions.');
+
+// Keep specialty pages on the shared layout and catch broken inquiry or guide paths.
+const specialties=[
+  "bank-statement-loans.html",
+  "self-employed-mortgage-austin.html",
+  "1099-only-mortgage-texas.html",
+  "p-and-l-mortgage-texas.html",
+  "asset-depletion-mortgage-texas.html",
+  "non-qm-loans.html",
+  "dscr-loans-texas.html",
+  "dscr-cash-out-refinance-texas.html",
+  "investor-loans.html",
+  "loans/jumbo.html",
+  "home-equity-loans-texas.html",
+  "one-time-close-construction-loan-texas.html",
+  "reverse-mortgage-texas.html"
+];
+for(const path of specialties) {
+ const html=read(path);
+ const main=html.match(/<main\b[\s\S]*?<\/main>/)?.[0] || '';
+ assert.ok(html.includes('/css/specialty.css') && html.includes('/js/specialty.js'),path+' shared assets');
+ assert.equal((main.match(/data-quick-form="true"/g)||[]).length,1,path+' one inquiry');
+ assert.ok(main.includes('href="#next-step"') && main.includes('id="next-step"'),path+' inquiry destination');
+ const hrefs=[...main.matchAll(/href="([^"]+)"/g)].map(x=>x[1]);
+ const guides=hrefs.filter(h=>/^\/(?:blog|resources\/detailed-guides)\//.test(h));
+ assert.equal(new Set(guides).size,guides.length,path+' duplicate guide');
+ for(const h of hrefs.filter(h=>h.startsWith('#')&&h.length>1)) assert.ok(html.includes('id="'+h.slice(1)+'"'),path+' missing '+h);
+ checkFaq(path);
+}
+console.log('Specialty page checks passed for '+specialties.length+' pages.');
