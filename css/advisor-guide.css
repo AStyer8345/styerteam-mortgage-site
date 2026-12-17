@@ -1,0 +1,152 @@
+/* Page-local type and print rules for the financial advisor resource. */
+#main.fa-page{--ink:#102b43;--gold:#886224;--mute:#425b6c;--rule:#d7dfe1;--serif:"Source Serif 4",Georgia,serif;--sand:#f6f3ec}
+#main.fa-page [id]{scroll-margin-top:118px}
+#main.fa-page .pro-hero{background:var(--sand)!important;padding:clamp(36px,4vw,64px) 0!important;border-bottom:1px solid #e2dbcc}
+#main.fa-page .pro-hero-grid,.fa-page .fa-wrap,.fa-page .fa-contact{width:min(1120px,92%);margin:auto;padding:0}
+#main.fa-page .pro-hero-grid{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:6%;text-align:left}
+#main.fa-page .pro-hero h1{font:500 clamp(38px,4.35vw,61px)/1.05 var(--serif)!important;letter-spacing:-.038em!important;color:var(--ink)!important;text-wrap:balance;margin:17px 0 20px!important;text-align:left}
+#main.fa-page .fa-label,#main.fa-page .pro-kicker,#main.fa-page .fa-cover-heading{color:var(--gold)!important;font:700 12px/1.5 Inter,sans-serif!important;text-transform:uppercase;letter-spacing:.12em;margin:0;text-align:left}
+#main.fa-page .pro-answer{font:400 clamp(17px,1.37vw,19px)/1.62 Inter,sans-serif!important;color:var(--mute)!important;max-width:54ch;text-align:left}
+#main.fa-page .fa-by{font:500 13px/1.65 Inter,sans-serif!important;color:var(--mute)!important;margin:21px 0 0;text-align:left}
+.fa-by span{margin:0 4px}
+.fa-actions,.fa-intro,.fa-utility,.fa-controls,.fa-cover-heading,.fa-bar,#fa-work dl div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.fa-actions{justify-content:flex-start;gap:24px;margin:26px 0 12px}
+#main.fa-page :is(.fa-btn,.fa-download){display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;background:var(--ink);color:white!important;font:600 15px/1.35 Inter,sans-serif;border-radius:5px;text-decoration:none}
+#main.fa-page .fa-btn:hover{background:#21516c}
+#main.fa-page :is(.fa-text,.fa-wrap a,.fa-read){color:#174f68;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-weight:600}
+#main.fa-page .fa-text{font-size:15px}
+#main.fa-page .fa-cover{background:#102b43;color:#eccf91;border-radius:9px;padding:27px 32px 25px;box-shadow:0 12px 28px #102b4312;width:100%;max-width:480px;justify-self:end;text-align:left;overflow:hidden}
+#main.fa-page .fa-cover-heading{color:#eccf91!important;border-bottom:1px solid #ffffff40;padding-bottom:12px;font-size:11px!important}
+#main.fa-page .fa-book-title{font:500 clamp(33px,3.2vw,46px)/1.04 var(--serif);letter-spacing:-.028em;color:#fff;margin:19px 0 7px}
+#main.fa-page .fa-cover p{font:400 14px/1.5 Inter,sans-serif!important;color:#dde5eb!important;margin:0;text-align:left}
+.fa-house{display:block;width:calc(100% + 64px);max-width:none;margin:0 -32px 12px;height:auto}
+#main.fa-page .fa-download{background:#f1d49a;color:#102b43!important;width:100%;padding:13px}
+#main.fa-page .fa-download:hover{background:#ffe7ba}
+#main.fa-page .fa-read{display:block;width:fit-content;margin:14px auto 0;font-size:14px;color:white!important;text-decoration:none}
+#main.fa-page .fa-read:hover{text-decoration:underline}
+#main.fa-page .fa-wrap{padding:54px 0 10px;text-align:left;color:var(--ink);font:400 16px/1.64 Inter,sans-serif}
+#main.fa-page .fa-wrap :is(p,h2,h3,h4,ul,li){color:inherit;max-width:none;margin:0 0 14px;text-align:left;font-size:inherit;line-height:inherit}
+#main.fa-page .fa-wrap h2,#main.fa-page .fa-wrap h3,#main.fa-page .fa-wrap h4,.fa-big,#main.fa-page .fa-stories b{font:500 clamp(30px,3.3vw,43px)/1.14 var(--serif)!important;letter-spacing:-.025em!important;color:var(--ink)!important;margin:5px 0 0;text-transform:none}
+#main.fa-page .fa-wrap h3{font-size:clamp(26px,2.5vw,33px)!important;margin:4px 0 14px}
+#main.fa-page .fa-wrap h4,#main.fa-page .fa-stories b{font-size:26px!important;margin:16px 0}
+.fa-intro{margin-bottom:22px;align-items:flex-end}
+#fa-calc{border:1px solid var(--rule);border-radius:9px;overflow:hidden;background:white}
+.fa-tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#f3f5f6}
+#main.fa-page .fa-wrap button{color:#154863;appearance:none;cursor:pointer;font:600 14px/1.4 Inter,sans-serif;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:4px;background:none;min-height:42px;border:0;padding:6px 0;border-radius:0;box-shadow:none}
+#main.fa-page .fa-wrap button:disabled{color:#687784;cursor:default;text-decoration:none}
+#main.fa-page .fa-tabs button{font-size:16px;min-height:58px;padding:10px;border-bottom:1px solid var(--rule);text-decoration:none}
+#main.fa-page .fa-tabs button:hover{background:#e4e9ed}
+#main.fa-page .fa-tabs button[aria-pressed=true]{background:#102b43;color:white;border-color:#102b43;box-shadow:inset 0 -4px #d7ae64}
+#main.fa-page :is(button,a,summary,input):focus-visible{outline:3px solid #367ca0;outline-offset:3px}
+#main.fa-page .fa-tabs button:focus-visible{outline-offset:-4px;outline-color:#b9832f}
+#fa-work{padding:30px 34px 0}
+#main.fa-page .fa-lead{max-width:75ch!important;color:var(--mute)!important}
+.fa-split{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start;margin:24px 0 18px}
+.fa-split>div{min-width:0}
+.fa-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.fa-controls{margin:-8px 0 10px}
+#main.fa-page .fa-grid label{font:600 14px/1.45 Inter,sans-serif;letter-spacing:0;display:flex;flex-direction:column;justify-content:flex-end;text-transform:none;margin:0;min-width:0;color:var(--ink);text-align:left}
+.fa-grid label span{position:relative;display:block;margin-top:5px}
+.fa-grid em{position:absolute;right:12px;top:12px;font-style:normal;color:var(--mute);pointer-events:none}
+#main.fa-page .fa-grid input{display:block;box-sizing:border-box;font:500 16px/1.4 Inter,sans-serif;width:100%;border-radius:5px;background:#fff;color:var(--ink);border:1px solid #a8b8c1;padding:11px 36px 11px 11px;margin:0;height:46px}
+#main.fa-page .fa-grid input[aria-invalid=true]{border-color:#a83629}
+#main.fa-page .fa-answer{background:#eff4f5;padding:25px;border-radius:7px;font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#main.fa-page .fa-answer p{margin:13px 0 0}
+.fa-answer small{display:block;margin-bottom:13px;color:var(--mute)}
+.fa-answer dl{margin:14px 0 0}
+.fa-answer dl div{border-top:1px solid #ccdadd;padding:7px 0;gap:4px;font-size:14px}
+.fa-answer dd{margin:0;font-weight:600}
+.fa-answer .fa-big{font-size:35px!important}
+.fa-bar{margin-top:10px;font-size:14px}
+.fa-track{height:7px;background:#d9e2e6;margin-top:5px}
+.fa-track i{background:#1c5062;display:block;height:100%}
+.fa-track:first-of-type i{background:#a87327}
+#main.fa-page .fa-answer table{display:table!important;width:100%;margin:12px 0 16px;font:400 14px/1.45 Inter,sans-serif;border-collapse:collapse}
+#main.fa-page .fa-answer :is(th,td){font-size:inherit;padding:7px 2px;text-align:right;background:none;color:var(--ink);border:0;border-bottom:1px solid #c9d6da;white-space:normal}
+#main.fa-page .fa-answer th:first-child{text-align:left}
+#main.fa-page .fa-answer caption{caption-side:bottom;text-align:left;font-size:12px;line-height:1.5;padding:8px 0;color:var(--mute)}
+#main.fa-page .fa-answer .fa-error{color:#98351b}
+#main.fa-page .fa-wrap .fa-note-small,#main.fa-page .fa-source,.fa-utility{font-size:14px!important;line-height:1.6!important;color:var(--mute)!important}
+.fa-utility{padding:10px 34px;border-top:1px solid var(--rule)}
+.fa-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:clamp(25px,5vw,78px);border-top:2px solid var(--ink);padding-top:28px}
+.fa-index{position:sticky;top:120px;align-self:start}
+.fa-index a{display:block;font-size:14px;border-bottom:1px solid var(--rule);padding:12px 0;text-decoration:none!important}
+.fa-index a:hover{text-decoration:underline!important}
+.fa-pages{max-width:74ch}
+.fa-pages article{padding:0 0 27px;margin-bottom:32px;border-bottom:1px solid var(--rule)}
+.fa-note{padding:19px 23px;background:var(--sand);border-left:3px solid #bc974c;margin:21px 0}
+#main.fa-page .fa-wrap .fa-note p{margin:6px 0}
+#main.fa-page .fa-wrap .fa-note ul{list-style:disc;padding-left:20px;margin:8px 0}
+#main.fa-page .fa-wrap .fa-note li{margin:3px 0}
+.fa-pages details{border-top:1px solid var(--rule);background:none;text-align:left}
+.fa-pages summary{font-weight:600;cursor:pointer;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;text-align:left}
+.fa-pages summary::-webkit-details-marker{display:none}
+.fa-pages summary:after{content:'+';color:var(--gold)}
+.fa-pages details[open] summary:after{content:'−'}
+.fa-pages .fa-source{margin-top:16px!important}
+.fa-stories{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+#main.fa-page .fa-stories a{display:flex;flex-direction:column;border-top:2px solid #bd9d61;text-decoration:none;color:var(--mute);font-weight:400}
+.fa-stories strong{font-size:14px;margin-top:auto;padding-top:12px;text-decoration:underline;color:#174f68}
+.fa-contact{padding:30px 0 50px!important}
+#main.fa-page .fa-contact details{max-width:none;margin:10px 0 18px}
+.fa-contact .pro-form-card{max-width:850px;margin:auto}
+.fa-contact .pro-actions{display:none}
+.fa-contact-info .pro-license-note{font-size:13px;line-height:1.55;margin-top:10px}
+.fa-paper{display:none}
+@media(max-width:900px){
+ #main.fa-page .pro-hero-grid{grid-template-columns:1fr;gap:30px}
+ #main.fa-page .fa-cover{justify-self:start;max-width:none;position:relative;padding:21px 24px}
+ #main.fa-page .fa-house{position:absolute;right:0;top:56px;width:46%;margin:0}
+ #main.fa-page .fa-download{width:auto;margin:18px 18px 0 0}
+ #main.fa-page .fa-read{display:inline-block}
+ .fa-split,.fa-layout{grid-template-columns:minmax(0,1fr);gap:22px}
+ .fa-index{position:static;display:flex;flex-wrap:wrap;gap:4px 18px}
+ .fa-index .fa-label{display:none}
+ .fa-index a{padding:9px 0}
+ .fa-stories{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ #main.fa-page .pro-hero-grid,.fa-page .fa-wrap,.fa-page .fa-contact{width:90%}
+ #main.fa-page .pro-hero h1{font-size:clamp(33px,9vw,44px)!important}
+ #main.fa-page .fa-actions{gap:15px}
+ #main.fa-page .fa-actions a{font-size:14px}
+ #main.fa-page .fa-cover{padding:18px 20px}
+ #main.fa-page .fa-house{display:none}
+ #main.fa-page .fa-book-title br{display:none}
+ #main.fa-page .fa-book-title{font-size:27px;margin:12px 0 6px}
+ #main.fa-page .fa-book-title br:after{content:' '}
+ #main.fa-page .fa-download{font-size:14px;padding:12px;margin:12px 10px 0 0}
+ #main.fa-page .fa-cover-heading{padding-bottom:7px}
+ #main.fa-page .fa-wrap{padding:34px 0 5px}
+ #main.fa-page .fa-tabs{grid-template-columns:repeat(2,1fr)}
+ #main.fa-page .fa-tabs button{font-size:14px;min-height:48px}
+ #fa-work{padding:20px 15px 0}
+ .fa-grid{gap:12px}
+ #main.fa-page .fa-grid label{font-size:13px}
+ #main.fa-page .fa-answer{padding:15px}
+ #main.fa-page .fa-answer table{font-size:12px}
+ .fa-utility{padding:12px 15px;gap:0}
+ .fa-layout{padding-top:12px}
+ .fa-note{padding:15px}
+}
+@media print{
+ @page{margin:14mm}
+ body[data-fa-print] :is(header,footer,.fa-tabs,.fa-controls,.fa-utility,.fa-index,.fa-intro a,.fa-answer small+br,body>div:not(:has(main)),body>aside,body>button,iframe){display:none!important}
+ body[data-fa-print="advisor-tools"] #main.fa-page>:not(#advisor-tools),body[data-fa-print="advisor-guide"] #main.fa-page>:not(#advisor-guide){display:none!important}
+ body[data-fa-print] #main.fa-page .fa-wrap{padding:0!important;width:100%!important;font-size:10pt!important}
+ body[data-fa-print] #main.fa-page .fa-split{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:10px 0}
+ body[data-fa-print] #main.fa-page .fa-answer{padding:12px;font-size:9pt}
+ body[data-fa-print] #main.fa-page .fa-grid{gap:7px}
+ body[data-fa-print] #main.fa-page .fa-grid :is(label,input){font-size:9pt;height:auto;padding:3px}
+ body[data-fa-print] #main.fa-page .fa-grid em{top:4px}
+ body[data-fa-print] #fa-work{padding:10px 14px}
+ body[data-fa-print] .fa-paper{display:block;border-top:1px solid #333;margin-top:12px;padding:8px;font-size:9pt}
+ body[data-fa-print] .fa-layout{display:block}
+ body[data-fa-print] .fa-pages article{break-before:page}
+ body[data-fa-print] .fa-pages article:first-child{break-before:auto}
+ body[data-fa-print] .fa-pages details{break-inside:avoid}
+ body[data-fa-print] .fa-pages{max-width:none}
+ body[data-fa-print] #main.fa-page .fa-wrap :is(h2,h3){font-size:18pt!important}
+ body[data-fa-print] #main.fa-page a[href]:after{content:none}
+ body[data-fa-print] #main.fa-page .fa-answer :is(table,dl div,caption){font-size:9pt;padding:3px 0}
+}
