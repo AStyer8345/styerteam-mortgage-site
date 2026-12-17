@@ -1,3 +1,8 @@
+## 2026-12-17 — Texas homepage navigation and regional coverage
+
+- Restored the full desktop header and visible borrower and closing cards. Updated the inquiry introduction for bonus and stock compensation. Retained one inquiry form.
+- Consolidated regional links into one statewide row. Austin area links to the directory with all 25 communities. Updated only the homepage content baseline.
+
 ## 2026-12-17 — Professional partner resources
 
 - Published the approved redesign with high-contrast typography, a six-page fillable guide, professional questions through the existing LoanOS intake and receipt checks. Updated this page’s baseline and sitemap date.
