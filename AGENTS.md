@@ -14,6 +14,7 @@ Improve borrower understanding, trust, usability, qualified inquiries or search 
    - Compliant: no guarantees, no new Reg Z trigger terms, no performance claims, NMLS and Equal Housing on every page.
 2. Read `CLAUDE.md` for the brand, NMLS and contact contract, and `CONTEXT.md` for current status.
 3. Read [DESIGN-STANDARDS.md](DESIGN-STANDARDS.md), [MARKETING-STANDARDS.md](MARKETING-STANDARDS.md), [SEO-AEO-STANDARDS.md](SEO-AEO-STANDARDS.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before editing. Apply them to the requested scope. COPY-RULES.md controls financial wording and compliance.
+4. For specialty mortgage guides, follow [SPECIALTY-GUIDE-WORKFLOW.md](SPECIALTY-GUIDE-WORKFLOW.md) and update [SPECIALTY-GUIDE-TRACKER.md](SPECIALTY-GUIDE-TRACKER.md). Keep lender comparisons private.
 
 ## Edit in place. Preserve unrelated work.
 

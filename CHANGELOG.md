@@ -1,3 +1,9 @@
+## 2026-12-17 — Five specialty mortgage guides
+
+- Expanded the DSCR and self-employed income articles at their existing URLs. Added asset utilization, 1099 payer and P&L deposit guides. The three new guides each have one product-page link.
+- Checked the December 14 program revisions and agency guidance. Updated lease and vacancy conditions, asset documentation, 1099 support and P&L timing.
+- Added the guide review workflow, tracking dates and AGENTS.md reference. Updated the article archive, canonical redirects and sitemap.
+
 ## 2026-12-17 — Texas bank statement mortgage guide
 
 - Expanded the existing guide with income calculations, deposit and expense examples, business ownership and documentation questions. Kept the article URL and matched the FAQ schema to the visible answers.
