@@ -12,6 +12,7 @@
   var endpoint = '/api/mortgage-assistant';
   var STORAGE_KEY = 'mortgageAssistantConversationV1';
   var state = {
+    previewDemo: demo,
     conversationId: createId(),
     turns: [],
     // Total messages ever shown in this conversation. Unlike state.turns this
@@ -649,7 +650,7 @@
   }
 
   function trackAssistant(eventName, extra) {
-    if (demo) return;
+    if (state.previewDemo) return;
     var allowedEvents = ['assistant_impression', 'assistant_opened', 'conversation_started', 'opening_choice_selected', 'useful_answer_delivered', 'estimate_started', 'estimate_completed', 'pricing_range_viewed', 'complex_scenario_started', 'scenario_assessment_completed', 'contact_form_opened', 'contact_submitted', 'preapproval_clicked', 'application_clicked', 'scheduling_clicked', 'rate_review_clicked', 'assistant_error', 'conversation_storage_saved', 'conversation_storage_queued', 'conversation_storage_unavailable', 'conversation_abandoned'];
     if (allowedEvents.indexOf(eventName) < 0) return;
     var oncePerConversation = ['conversation_started', 'opening_choice_selected', 'estimate_started', 'estimate_completed', 'pricing_range_viewed', 'complex_scenario_started', 'scenario_assessment_completed', 'contact_submitted', 'preapproval_clicked', 'application_clicked', 'scheduling_clicked', 'rate_review_clicked', 'conversation_abandoned'];
