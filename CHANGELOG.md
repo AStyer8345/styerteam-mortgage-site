@@ -1,3 +1,8 @@
+## 2026-12-17 — Private homepage inquiry flow
+
+- Restored an explicit pre-approval entry, added a price-range path and put borrower questions before optional calculators. Kept the existing contact form and made the generated summary editable.
+- Replaced flip interactions with visible guide text and links. Checked phone and desktop behavior and draft recovery locally. Preview submissions stay disabled. No production changes.
+
 ## 2026-12-16 — Private Texas homepage preview
 
 - Added responsive Texas imagery, a compact menu and four local planning tools before the existing contact section. The original form, FAQ, headings, program links and analytics remain in place.
