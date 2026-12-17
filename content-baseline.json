@@ -1,6 +1,6 @@
 {
  "1099-only-mortgage-texas.html": {
-  "words": 829,
+  "words": 845,
   "headings": [
    "h1: 1099 income mortgages in Austin, TX",
    "h2: What changed when you switched clients?",
@@ -30,6 +30,7 @@
    "/bank-statement-calculator.html",
    "/bank-statement-loans.html",
    "/blog.html",
+   "/blog/1099-mortgage-income-by-payer-texas.html",
    "/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html",
    "/buda-mortgage-lender.html",
    "/buy-before-you-sell-austin.html",
@@ -360,7 +361,7 @@
   ]
  },
  "asset-depletion-mortgage-texas.html": {
-  "words": 818,
+  "words": 835,
   "headings": [
    "h1: Asset utilization mortgages in Austin, TX",
    "h2: Before you move money",
@@ -390,6 +391,7 @@
    "/bank-statement-calculator.html",
    "/bank-statement-loans.html",
    "/blog.html",
+   "/blog/asset-utilization-income-calculation-texas.html",
    "/buda-mortgage-lender.html",
    "/buy-before-you-sell-austin.html",
    "/calculator-payment.html",
@@ -8487,7 +8489,7 @@
   ]
  },
  "dscr-loans-texas.html": {
-  "words": 793,
+  "words": 795,
   "headings": [
    "h1: DSCR loans in Texas",
    "h2: One rental, two calculations",
@@ -12533,7 +12535,7 @@
   ]
  },
  "p-and-l-mortgage-texas.html": {
-  "words": 784,
+  "words": 800,
   "headings": [
    "h1: P&L mortgages in Austin, TX",
    "h2: Why sales and deposits can disagree",
@@ -12563,6 +12565,7 @@
    "/bank-statement-calculator.html",
    "/bank-statement-loans.html",
    "/blog.html",
+   "/blog/profit-and-loss-mortgage-deposit-review-texas.html",
    "/buda-mortgage-lender.html",
    "/buy-before-you-sell-austin.html",
    "/calculator-payment.html",
@@ -19911,7 +19914,7 @@
   "links": []
  },
  "self-employed-mortgage-austin.html": {
-  "words": 842,
+  "words": 841,
   "headings": [
    "h1: Self-employed mortgages in Austin, TX",
    "h2: One business, two different numbers",

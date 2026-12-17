@@ -1396,6 +1396,21 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/asset-utilization-income-calculation-texas",
+      "destination": "https://styerteam.com/blog/asset-utilization-income-calculation-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/1099-mortgage-income-by-payer-texas",
+      "destination": "https://styerteam.com/blog/1099-mortgage-income-by-payer-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/profit-and-loss-mortgage-deposit-review-texas",
+      "destination": "https://styerteam.com/blog/profit-and-loss-mortgage-deposit-review-texas.html",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/bank-statement-cash-out-refinance-texas-barndominium",
       "destination": "https://styerteam.com/blog/bank-statement-cash-out-refinance-texas-barndominium.html",
       "statusCode": 301
