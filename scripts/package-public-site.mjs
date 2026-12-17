@@ -67,16 +67,24 @@ function redactAnalyticsLocation() {
 const analyticsPrivacyTags = `<meta name="referrer" content="strict-origin"><script>(${redactAnalyticsLocation.toString()})();</script>`;
 const analyticsTags = `${analyticsPrivacyTags}<script defer src="/${analyticsAsset}"></script>`;
 
-function addHeaderContactLink(html) {
-  return html.replace(/<header\b[^>]*>[\s\S]*?<\/header>/i, header => {
-    const openingTag = header.slice(0, header.indexOf('>'));
-    if (/\blp-header\b/i.test(openingTag)) return header;
-
-    return header.replace(/<ul class="nav-links"[^>]*>[\s\S]*?<\/nav>/i, navigation => {
-      if (/<li>\s*<a href="\/contact\.html"[^>]*>Contact<\/a>\s*<\/li>/i.test(navigation)) return navigation;
-      return navigation.replace('<li class="nav-phone-li">', '<li><a href="/contact.html">Contact</a></li>\n<li class="nav-phone-li">');
-    });
-  });
+// Use the reviewed homepage header on every page with standard navigation.
+// Preserve standalone confirmation, saved reports and verification documents.
+const headerPattern = /<header\b[^>]*>[\s\S]*?<\/header>/i;
+const primaryHeader = fs.readFileSync(path.join(root, 'index.html'), 'utf8').match(headerPattern)?.[0];
+if (!primaryHeader?.includes('id="tx-directory"')) throw new Error('Shared navigation source missing');
+const navigationAssets = '<link rel="stylesheet" href="/assets/site-navigation.css"/>\n<script defer src="/assets/site-navigation.js"></script>';
+function withNavigation(html, file) {
+  if (!html.includes('class="nav-links"')) return html;
+  if (!html.match(headerPattern)?.[0].includes('class="nav-links"')) throw new Error('Unexpected navigation in ' + file);
+  if (file !== 'index.html') {
+    html = html.replace(headerPattern, () => primaryHeader)
+      .replace(/<body\b/i, '<body data-styer-nav')
+      .replace(/<\/head>/i, () => navigationAssets + '\n</head>');
+  }
+  for (const asset of ['assets/site-navigation.css', 'assets/site-navigation.js']) {
+    if (!published.has(asset) || html.split('/' + asset).length !== 2) throw new Error('Navigation asset mismatch on ' + file);
+  }
+  return html;
 }
 
 for (const file of files.filter(file => file.endsWith('.html'))) {
@@ -96,13 +104,7 @@ for (const file of files) {
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const source = path.join(root, file);
   if (file.endsWith('.html')) {
-    let html = addHeaderContactLink(fs.readFileSync(source, 'utf8'));
-    if (/\bhref=["'](?:[^"']*\/)?simple\.css(?:\?[^"']*)?["']/i.test(html)) {
-      html = html.replace(
-        /<li>\s*<a class="nav-prominent-link" href="\/blog\.html">Blog &amp; Market Updates<\/a>\s*<\/li>/,
-        '<li><a href="/blog.html">Blog</a></li>\n<li><a href="/resources">Resources</a></li>',
-      );
-    }
+    let html = withNavigation(fs.readFileSync(source, 'utf8'), file);
     // Instrument public pages with a canonical URL and the shared Google tag.
     // Private pages, exports, and the 404 must not send visitor URLs to analytics.
     if (vercelBuild && html.includes(googleTag)) {
