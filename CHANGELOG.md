@@ -3749,3 +3749,7 @@ Fix for the GSC desktop-vs-mobile ranking gap (desktop avg 9.25 vs mobile 36.47)
 ## 2026-12-16
 
 Added the Texas barndominium cash-out refinance article, three matching FAQs, blog listings and sitemap entry.
+
+## 2026-12-17 — Financial advisor mortgage planning
+
+Added four browser-based mortgage worksheets, a fillable five-page advisor guide, Texas client examples and planning references. Updated FAQ text and schema together. Retained all referral fields and attribution.
