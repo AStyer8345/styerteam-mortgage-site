@@ -83,6 +83,10 @@
   let attempted = false;
   form.addEventListener('input', () => {
     question.setCustomValidity('');
+    // Shared field validation clears individual errors on input. Clear its
+    // previous submit summary as well so a corrected field isn't flagged.
+    const summary = form.querySelector('.form-error-summary');
+    if (summary) { summary.hidden = true; summary.textContent = ''; }
     if (attempted) {
       form.elements.inquiry_id.value = '';
       attempted = false;

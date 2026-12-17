@@ -130,3 +130,6 @@
  #main.rg .rg-actions a.rg-link{font-size:14px}
  #main.rg #agent-question{grid-template-columns:minmax(0,1fr)}
 }
+#main.rg #agent-question .form-error-summary{grid-column:1/-1;margin:0}
+#main.rg #agent-question .field-error{color:#8b2525;font:500 14px/1.5 var(--sans);margin:8px 0 0}
+#main.rg #agent-question .field-error:empty{display:none}
