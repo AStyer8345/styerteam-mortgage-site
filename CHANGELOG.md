@@ -1,3 +1,7 @@
+## 2026-12-17 — Texas coverage preview
+
+- Updated homepage positioning and added three regional guides with local planning tools, official resources and links from the homepage, product directory and sitemap. Kept Austin pages, contact routing and redirects intact.
+
 ## 2026-12-17 — Broader Texas homepage preview
 
 - Updated the hero and two comparison headings, including their three matching homepage baseline entries. Added borrower examples and a family budget perspective. Kept Adam as the face of the team, with support described in the copy.
