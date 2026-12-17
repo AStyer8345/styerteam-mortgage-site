@@ -6,11 +6,13 @@ The Texas guide to CPA mortgage letters and self-employed income includes ten sh
 
 ## Read this first
 
+* Start with AGENTS.md. Read [DESIGN-STANDARDS.md](DESIGN-STANDARDS.md), [MARKETING-STANDARDS.md](MARKETING-STANDARDS.md), [SEO-AEO-STANDARDS.md](SEO-AEO-STANDARDS.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before editing. Apply them to the requested scope. COPY-RULES.md controls financial wording and compliance.
+
 * **Read `COPY-RULES.md` before writing any copy.** No "some lenders," "varies by lender," "wholesale" or "independent broker." Answer-first natural language for AEO and SEO. `npm run audit:copy` runs inside the build and fails on a banned phrase in any FAQ answer.
 * **Edit pages in place; never rewrite a whole page.** `npm run audit:content` (in the build) blocks any deploy where a page loses >20% of its words, a heading, an FAQ question or an internal link. Removals need Adam's approval, then `npm run baseline:content` and commit `content-baseline.json`.
 * Do NOT read or use GOALS.md, or anything in `_archive/`. Outdated.
-* Do not push to production, merge into the production branch, or submit live test leads without Adam's approval.
-* This checkout's open work is the Week 1 DSCR hub refresh on branch `cursor/dscr-week1-hub-refresh-74bc`. It is a pull request against `main`. Do not merge it.
+* Do not push to production or merge into the production branch without Adam's approval. Keep QA out of production lead intake.
+* Preserve unrelated work, including the separate DSCR hub branch. Check GitHub for current status before integrating.
 
 ## What the site is
 
@@ -32,7 +34,7 @@ Mortgage website for Adam Styer, Senior Loan Officer, NMLS #513013, licensed in 
 ## FAQ rewrite (December 10, 2026, live)
 
 * All 906 FAQ answers on 155 pages audited. 355 rewritten answer-first, with lender-variance language and hedging removed; the rest were already clean. Visible text and FAQPage JSON-LD match. Every internal link, wrapper class and bold lead sentence was kept. Question wording (headings) unchanged.
-* Live: production dpl_4vFMuS1c6hFx7vuCXV8opZFA9XFE, commit ecce092. Previous production: dpl_9BieQ7mBaSUvn2gn1n4BXXx9YXjx (8786607).
+* Check Vercel’s production domain and commit at release time. Historical deployment IDs do not establish what is live.
 * Body copy (Dec 10, evening, live): 353 text blocks on 107 pages rewritten to remove "some lenders," "varies by lender," "wholesale," "independent broker" and "correspondent lender." The only matches left are verbatim client testimonials and "Costco Wholesale." `npm run audit:copy:body` now reports 9.
 * Conforming limit updated to 2027 FHFA values: $855,400 one-unit; $1,095,250 / $1,323,900 / $1,645,350 for 2–4 units; high-cost ceiling $1,283,100. Bee Cave math recomputed. The Travis County FHA limit ($571,550) was left as is because sources conflict on 2027; confirm with HUD's lookup.
 * Needs Adam: verify that the Lakeway testimonial ("David & Christine") is a real review. Down-payment % and payment examples on FHA, conventional, suburb and blog pages need Go Rascal compliance review.

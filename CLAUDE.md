@@ -13,6 +13,8 @@ Sister projects in the network:
 
 ## Read First
 
+Read AGENTS.md first. Read [DESIGN-STANDARDS.md](DESIGN-STANDARDS.md), [MARKETING-STANDARDS.md](MARKETING-STANDARDS.md), [SEO-AEO-STANDARDS.md](SEO-AEO-STANDARDS.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before editing. Apply them to the requested scope. COPY-RULES.md controls financial wording and compliance.
+
 0. **`COPY-RULES.md` — mandatory before writing or editing ANY copy, FAQ, blog post, meta or schema text.** No "some lenders" / "varies by lender" / "wholesale", no vague hedging, answer-first natural language for AEO + SEO. `npm run audit:copy` enforces it in the build. State what the guidelines require and what underwriting checks. Reserve first person for actual service.
 0b. **Edit in place. Never rewrite a page.** `npm run audit:content` fails the build if a page loses >20% of its words, any H1–H3, FAQ question or internal link. Removals need Adam's approval, then `npm run baseline:content` committed with the change. See AGENTS.md.
 1. `CONTEXT.md` — current site status, blockers, session rules
@@ -50,12 +52,12 @@ Sister projects in the network:
 
 1. Inspect Vercel’s production deployment, connected repository and commit; do not assume the default branch is live.
 2. Run `CONTEXT=deploy-preview npm run build` and relevant routing, affiliation and form tests.
-3. Deploy the reviewed commit to Vercel and verify READY, `/api/version`, live pages and redirects.
+3. Show a working preview for material website changes. Only after Adam approves publication, deploy the reviewed commit to Vercel and verify READY, `/api/version`, live pages and redirects.
 4. Never submit real or fake production leads during QA. Use mocked local form tests.
 
 ## End-of-Session
 
 1. Update `CONTEXT.md` — replace, don't append. Keep under 100 lines.
 2. Update `CHANGELOG.md` — append new dated entry
-3. `git add`, `git commit`, `git push`
-4. Verify Vercel production deploy and live contracts
+3. Review the diff and push to a feature branch for preview. Keep production changes within Adam’s approved scope.
+4. For approved releases, verify the Vercel production deployment and live contracts. Otherwise report the preview only.

@@ -1,18 +1,143 @@
-const fs=require('fs'),path=require('path'),assert=require('assert/strict');
-const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
-const root=process.cwd(), out='/tmp/modern-homepage-review';fs.mkdirSync(out,{recursive:true});
-(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});
-for(const width of [320,390,540,1440])for(const mode of ['both','primary','backup','failure','nojs']){
- const ctx=await browser.newContext({viewport:{width,height:1000},javaScriptEnabled:mode!=='nojs',reducedMotion:'reduce'}),page=await ctx.newPage();let calls=[],errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.route('**/*',async route=>{const r=route.request(),u=new URL(r.url());if(u.hostname!=='thestyerteam.com')return route.abort();if(r.method()==='POST'){calls.push({path:u.pathname,body:r.postData()});const ok=mode==='both'||mode==='nojs'||(mode==='primary'&&u.pathname.includes('lead-intake'))||(mode==='backup'&&u.pathname==='/');return route.fulfill({status:ok?200:502,contentType:mode==='nojs'?'text/html':'application/json',body:mode==='nojs'?'<h1>Preview received</h1>':JSON.stringify({captured:ok})});}const local=root+(u.pathname==='/'?'/index.html':u.pathname);if(fs.existsSync(local)&&fs.statSync(local).isFile())return route.fulfill({path:local});return route.abort();});
- await page.goto('https://thestyerteam.com/?utm_source=local-check');
- assert.equal(await page.locator('h1').innerText(),'Complex mortgage.\nClear path forward.');
- await page.locator('#message').fill('I want to build a home.');await page.locator('#name').fill('Local Test');await page.locator('#email').fill('local@example.invalid');
- await page.locator('#form-homepage-contact [type=submit]').evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));await page.locator('#form-homepage-contact [type=submit]').click();
- if(mode==='nojs'){assert(calls.some(c=>c.path==='/contact-thank-you.html'));assert.equal(new URLSearchParams(calls[0].body).get('message'),'I want to build a home.');}
- else {await page.waitForFunction(()=>{const s=document.querySelector('.journey-status');return !s.hidden&&s.dataset.tone!=='sending'},null,{timeout:15000});
- const text=await page.locator('.journey-status').innerText();if(mode==='failure'){assert.match(text,/could not confirm/);assert.equal(await page.locator('#message').inputValue(),'I want to build a home.');assert.equal(await page.locator('#name').inputValue(),'Local Test');const id=await page.locator('[name=inquiry_id]').inputValue();await page.locator('#form-homepage-contact [type=submit]').evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));await page.locator('#form-homepage-contact [type=submit]').click();await page.waitForTimeout(100);assert.equal(await page.locator('[name=inquiry_id]').inputValue(),id);}
- else {assert.match(text,mode==='backup'?/has been saved/:mode==='primary'?/has been received/:/has been (saved|received)/);assert.equal(calls.length,2);const primary=JSON.parse(calls.find(c=>c.path.includes('lead-intake')).body),backup=new URLSearchParams(calls.find(c=>c.path==='/').body);assert.equal(primary.intent,'general');assert.match(primary.situation,/I want to build a home/);assert.equal(primary.inquiry_id,backup.get('inquiry_id'));assert.equal(primary.utm_source,'local-check');assert.equal(backup.get('situation'),primary.situation);assert.equal(await page.locator('.journey-application').count(),0);assert(await page.locator('.journey-confirmed h2').evaluate(h=>h.scrollWidth<=h.clientWidth));await page.screenshot({path:out+`/confirmation-${width}-${mode}.png`});await page.reload();assert(await page.locator('.journey-status').isVisible());assert.equal(calls.length,2);}
- assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(errors,[]);}
- console.log('PASS',width,mode);await ctx.close();}
- await browser.close();})();
+// Offline only. Intercept every request before navigation, including both lead routes.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const origin = 'https://styerteam.com';
+const root = process.cwd();
+const note = 'Looking in Texas this spring.';
+const primary = '/.netlify/functions/lead-intake';
+
+async function check(browser, width, mode) {
+  const context = await browser.newContext({
+    viewport: { width, height: 900 }, reducedMotion: 'reduce',
+    javaScriptEnabled: mode !== 'nojs', serviceWorkers: 'block'
+  });
+  const calls = [], errors = [];
+  try {
+    await context.route('**/*', route => {
+      const req = route.request(), url = new URL(req.url());
+      if (url.origin !== origin) return route.abort();
+      if (req.method() === 'POST') {
+        calls.push({ path: url.pathname, body: req.postData() });
+        if (mode === 'nojs') return route.fulfill({ contentType: 'text/html', body: '<h1>Mock receipt</h1>' });
+        const ok = mode === 'both' || (mode === 'primary' && url.pathname === primary) ||
+          (mode === 'backup' && url.pathname === '/');
+        return route.fulfill({ status: ok ? 200 : 502, json: { captured: ok } });
+      }
+      const local = path.resolve(root, url.pathname.slice(1) || 'index.html');
+      if (!local.startsWith(root + path.sep) || !fs.existsSync(local) || !fs.statSync(local).isFile()) return route.abort();
+      return route.fulfill({ path: local });
+    });
+    const page = await context.newPage();
+    page.setDefaultTimeout(8000);
+    page.on('pageerror', e => errors.push(e.message));
+    await page.goto(origin + '/?utm_source=local-check');
+    const form = page.locator('#form-homepage-contact');
+    const message = form.locator('#message');
+    const submit = form.locator('button[type=submit]');
+    const checkbox = form.locator('input[type=checkbox][name=tcpa_consent]');
+    const fit = async () => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Horizontal overflow');
+    await fit();
+    assert.ok(await page.locator('h1').isVisible());
+    assert.ok(await page.locator('.tx-talk').isVisible());
+    assert.equal(await message.inputValue(), '');
+    assert.equal(await checkbox.isChecked(), false);
+    if (mode !== 'nojs') {
+      if (mode === 'both') {
+        await page.locator('.tx-bio summary').click();
+        assert.ok(await page.locator('.tx-bio p').last().isVisible());
+        assert.equal(await page.locator('#about-adam .m-more-btn:visible').count(), 0);
+        await fit();
+        await page.locator('.tx-bio summary').click();
+        await page.locator('.tx-talk').click();
+        await message.fill(note);
+        await page.locator('.tx-primary').first().click();
+        assert.equal(await message.inputValue(), note);
+        assert.equal(await message.evaluate(e => e.required), false);
+        await message.fill('');
+      }
+      if (mode !== 'backup') await page.locator('.tx-talk').click();
+      else await page.locator('.tx-primary').first().click();
+      await page.waitForFunction(() => document.querySelector('#form-homepage-contact').noValidate);
+      assert.equal(await message.inputValue(), '');
+      assert.equal(await message.evaluate(e => e.required), mode !== 'backup');
+    }
+    await form.locator('[name=first_name]').fill('Local');
+    await form.locator('[name=last_name]').fill('Test');
+    await form.locator('[name=email]').fill('local@example.invalid');
+    await message.fill(note);
+    if (mode === 'both') {
+      await submit.click();
+      assert.equal(await checkbox.evaluate(el => el.checkValidity()), false);
+      assert.deepEqual(await form.evaluate(el => new FormData(el).getAll('tcpa_consent')), ['false']);
+      assert.equal(calls.length, 0);
+    }
+    await checkbox.check();
+    if (mode === 'both') {
+      for (const blank of ['', '   ']) {
+        await message.fill(blank);
+        await submit.click();
+        assert.equal(await message.evaluate(el => el.checkValidity()), false);
+        assert.equal(calls.length, 0);
+      }
+      await message.fill(note);
+    }
+    await submit.click();
+    if (mode === 'nojs') {
+      await page.waitForURL('**/contact-thank-you.html');
+      assert.equal(calls[0].path, '/contact-thank-you.html');
+      assert.equal(new URLSearchParams(calls[0].body).get('message'), note);
+    } else {
+      const status = page.locator('.journey-status');
+      await page.waitForFunction(() => {
+        const s = document.querySelector('.journey-status');
+        return !s.hidden && /has been (received|saved)|could not confirm/.test(s.innerText);
+      });
+      await page.waitForLoadState('networkidle');
+      assert.equal(calls.length, 2);
+      const a = JSON.parse(calls.find(c => c.path === primary).body);
+      const b = new URLSearchParams(calls.find(c => c.path === '/').body);
+      assert.ok(a.inquiry_id && a.inquiry_id === b.get('inquiry_id'));
+      assert.equal(a.utm_source, 'local-check');
+      assert.equal(a.source, mode === 'backup' ? 'homepage_question' : 'homepage_preapproval');
+      assert.equal(a.intent, mode === 'backup' ? 'general' : 'purchase');
+      assert.ok(a.situation.includes(note));
+      assert.equal(b.get('situation'), a.situation);
+      assert.equal(a.tcpa_consent, true);
+      assert.equal(a.sms_opt_in, false);
+      assert.deepEqual(b.getAll('tcpa_consent'), ['on']);
+      if (mode === 'failure') {
+        assert.match(await status.innerText(), /could not confirm/);
+        assert.equal(await message.inputValue(), note);
+        assert.equal(await form.locator('[name=first_name]').inputValue(), 'Local');
+        await submit.click();
+        await page.waitForLoadState('networkidle');
+        assert.equal(calls.length, 4);
+        assert.equal(JSON.parse(calls.filter(c => c.path === primary)[1].body).inquiry_id, a.inquiry_id);
+      } else {
+        assert.match(await status.innerText(), mode === 'backup' ? /has been saved/ : mode === 'primary' ? /has been received/ : /has been (saved|received)/);
+        assert.equal(await page.locator('.journey-application').count(), 0);
+        assert.ok(await page.locator('.journey-confirmed h2').evaluate(h => h.scrollWidth <= h.clientWidth));
+        await fit();
+        await page.reload();
+        await page.waitForFunction(() => !document.querySelector('.journey-status').hidden, null, {timeout: 12000});
+        assert.equal(calls.length, 2);
+      }
+    }
+    await fit();
+    assert.deepEqual(errors, []);
+    console.log('PASS', width, mode);
+  } catch (e) {
+    throw new Error(width + 'px ' + mode + ' — ' + e.message, { cause: e });
+  } finally { await context.close(); }
+}
+
+(async () => {
+  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' });
+  try {
+    for (const width of [320, 390, 540, 768, 1440]) {
+      for (const mode of ['both','primary','backup','failure','nojs']) await check(browser, width, mode);
+    }
+  } finally { await browser.close(); }
+})().catch(e => { console.error(e); process.exitCode = 1; });

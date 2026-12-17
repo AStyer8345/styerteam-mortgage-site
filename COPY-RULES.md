@@ -66,6 +66,8 @@ The goal is to be **quoted by AI answer engines** (ChatGPT, Perplexity, Google A
 
 ## 6. Page copy: PAS (Problem → Agitate → Solution)
 
+Apply MARKETING-STANDARDS.md and SEO-AEO-STANDARDS.md. Explain consequences factually without amplifying anxiety. Keep the statewide homepage opening neutral and welcoming.
+
 Use PAS for heroes, section intros and CTAs. Not for FAQs.
 
 - **Problem:** the borrower's situation in their words. One sentence.
@@ -87,7 +89,7 @@ Use PAS for heroes, section intros and CTAs. Not for FAQs.
 
 - Do not change URLs, page topics, H1/H2/H3 headings, internal links, form names or fields, or the GTM snippet unless Adam asks.
 - **Never delete content.** Rewrite it in place. If something is too technical for the main page, move it into a click-to-expand block.
-- Preserve existing HTML structure and classes (for example `accordion-body`). Change text, not wrappers.
+- For copy-only edits preserve existing structure and classes (for example `accordion-body`). When Adam authorizes structural work, follow DESIGN-STANDARDS.md and RELEASE-CHECKLIST.md. Preserve existing functionality and shared hooks.
 - Facts that go stale (conforming limits, rates, tax rates, market stats) must name their year or date.
 
 ## 9. Before you hand anything back

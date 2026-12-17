@@ -3770,3 +3770,8 @@ Included financing, contract, deadline and property details in the agent scenari
 ## 2026-12-17 — Texas homepage and city guides
 
 Updated the homepage heading and biography, retained the Austin links, and added three regional guides and calculators. The pre-approval prompt starts blank. Both intake paths now use the visible contact consent value. The biography has one disclosure on mobile.
+
+
+## 2026-12-17 — Website editing and release standards
+
+Linked design, marketing, search and release instructions from the agent entry points. Added a homepage contract check to the build and updated the separate local browser tests for the current Texas homepage. No public page changes.

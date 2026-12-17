@@ -2,6 +2,8 @@
 
 Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, Claude) working in this repo.
 
+Improve borrower understanding, trust, usability, qualified inquiries or search visibility. Preserve what works. Keep the page as simple as the decision allows.
+
 ## Before you write anything
 
 1. **Read `COPY-RULES.md` in full.** It is mandatory for every page, FAQ, blog post, scenario, meta description and schema text. Short version:
@@ -11,8 +13,9 @@ Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, C
    - Natural, conversational language written to be quoted by AI answer engines (AEO) and to rank in search (SEO).
    - Compliant: no guarantees, no new Reg Z trigger terms, no performance claims, NMLS and Equal Housing on every page.
 2. Read `CLAUDE.md` for the brand, NMLS and contact contract, and `CONTEXT.md` for current status.
+3. Read [DESIGN-STANDARDS.md](DESIGN-STANDARDS.md), [MARKETING-STANDARDS.md](MARKETING-STANDARDS.md), [SEO-AEO-STANDARDS.md](SEO-AEO-STANDARDS.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before editing. Apply them to the requested scope. COPY-RULES.md controls financial wording and compliance.
 
-## Edit in place. Never rewrite a page.
+## Edit in place. Preserve unrelated work.
 
 - Change the specific sentences, sections or elements you were asked to change. Never regenerate, replace or paste over a whole page or file.
 - `npm run audit:content` runs in every build. It blocks the deploy if any page loses more than 20% of its words, or any heading, FAQ question or internal link, or is deleted without a redirect in `scripts/retired-pages.json`.
@@ -21,10 +24,10 @@ Instructions for any AI coding or writing agent (Codex, ChatGPT, Grok, Cursor, C
 
 ## Don't break the site
 
-- Never delete content, change URLs or headings, remove internal links, or change form fields or the GTM snippet.
-- Change text, not HTML structure or classes.
+- Preserve content, URLs, headings, internal links, fields, attribution, consent and GTM by default. Only change protected elements within Adam’s explicit scope. Preserve working behavior and recheck shared components.
+- For copy edits preserve structure and classes. For approved design changes, update only the required markup, styles and interactions. Follow the preview and testing steps in RELEASE-CHECKLIST.md.
 - FAQ visible text and FAQPage JSON-LD must match word for word.
 
 ## Before you hand back work
 
-Run `npm run audit:copy`, `npm run audit:content` and `npm run build`. All three must pass.
+Run `CONTEXT=deploy-preview npm run build` including the copy, content and homepage audits. Run `npm run test:homepage` for homepage or shared UI changes. Record actual results. Show a working preview for material website changes and obtain Adam’s approval before publication.
