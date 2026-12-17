@@ -85,3 +85,5 @@
  #main.rg .rg-wrap .rg-label{font-size:11px!important}
  #main.rg .rg-fields{grid-template-columns:1fr}
 }
+#main.rg .rg-fields span:focus-within input:focus{outline:none!important;box-shadow:none!important}
+#main.rg .accordion-body a[href="#partner-form"]{display:inline-block}
