@@ -37,7 +37,11 @@ function refineAdvisoryDesign(html) {
   // The display serif is self-hosted (advisory-design.css). Google Fonts serves Inter only.
   html = html.replace(/(&amp;|&)family=Playfair\+Display:[^&"']*/g, '');
   html = html.replace(/Awards &amp; Recognition|Awards & Recognition/g, 'Client Reviews');
-  html = html.replace(/<footer\b[\s\S]*?<\/footer>/, () => SITE_FOOTER);
+  // The statewide homepage has its own regional navigation above the footer.
+  const footer = /<body\b[^>]*\bid="tx-home"/.test(html)
+    ? SITE_FOOTER.replace(/^[ \t]*<nav class="site-footer-areas"[\s\S]*?<\/nav>\r?\n?/m, '')
+    : SITE_FOOTER;
+  html = html.replace(/<footer\b[\s\S]*?<\/footer>/, () => footer);
   html = html.replace(/<section aria-label="Office and licensing details"><footer class="site-footer" id="site-footer-details">[\s\S]*?<\/footer><\/section>\s*/g, '');
   if (/<link href="https:\/\/styerteam\.com\/resources\/mortgage-options-for-business-owners\.html" rel="canonical"\/>/.test(html) && !html.includes('page-license-note')) {
     html = html.replace('</footer>', `${BUSINESS_LICENSE_NOTE}</footer>`);

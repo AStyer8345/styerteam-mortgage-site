@@ -1,3 +1,8 @@
+## 2026-12-17 — Texas homepage navigation and regional coverage
+
+- Restored the full desktop header and visible borrower and closing cards. Updated the inquiry introduction for bonus and stock compensation. Retained one inquiry form.
+- Consolidated regional links into one statewide row. Austin area links to the directory with all 25 communities. Updated only the homepage content baseline.
+
 ## 2026-12-17 — Partner page and planning guide refinements
 
 - Shortened the opening and made the mobile question form expandable. Brought the case evidence forward, linked the pending sale rule and revised the six-page guide with two QR codes, worksheet fields and direct calculator links. Preserved the professional-client-scenario contract and updated only the partner page baseline.
