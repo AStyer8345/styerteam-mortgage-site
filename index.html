@@ -31,10 +31,10 @@
 <!-- Canonical URL -->
 <link href="https://styerteam.com/" rel="canonical"/>
 
-<link rel="preload" as="image" href="/assets/austin-skyline-hero-960.avif" imagesrcset="/assets/austin-skyline-hero-960.avif 960w, /assets/austin-skyline-hero.avif 1400w" imagesizes="100vw" media="(min-width: 769px)" type="image/avif" fetchpriority="high"/>
+
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-roman-latin.woff2" media="(min-width: 769px)" crossorigin/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-normal-6.woff2" media="(min-width: 769px)" crossorigin/>
-<link rel="preload" as="image" href="/assets/adam-hero-mobile.avif" media="(max-width: 768px)" type="image/avif" fetchpriority="high"/>
+
 <style>
 body{margin:0}
 :root{--pwe-serif:'Source Serif 4',Georgia,'Times New Roman',serif;--pwe-sans:'Inter','Inter Fallback',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--pwe-alabaster:#f6f4ef}
@@ -1187,8 +1187,11 @@ body.homepage-bab main #programs .bab-section-intro { margin-bottom: 24px !impor
 body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 
 </style>
+<link rel="preload" as="image" href="/assets/hill-country-sunset.webp" imagesrcset="/assets/hill-country-sunset-sm.webp 1050w, /assets/hill-country-sunset.webp 1962w" imagesizes="100vw"/>
+<link rel="stylesheet" href="/assets/texas-home.css"/>
+<script defer src="/assets/texas-home.js"></script>
 </head>
-<body class="homepage-bab editorial-page home-pilot advisory-site premium-homepage private-wealth-editorial simple-home">
+<body id="tx-home" class="homepage-bab editorial-page home-pilot advisory-site premium-homepage private-wealth-editorial simple-home">
 <!-- Google Tag Manager (noscript) -->
 <noscript></noscript>
 <!-- End Google Tag Manager (noscript) -->
@@ -1198,14 +1201,17 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 <div class="container">
 <nav aria-label="Primary">
 <a class="nav-brand" href="/">
+<svg viewBox="0 0 74 40" width="64" height="36" aria-hidden="true" class="tx-roof"><path d="M1 36 36 7l37 29h-7L36 13 8 36zm55-17V6h4v16z" fill="currentColor"/></svg>
 <span aria-hidden="true" class="nav-wordmark">The Styer Team</span><span aria-hidden="true" class="nav-powered-mark"><span class="nav-powered-label">Powered by</span><span class="gorascal-wordmark-chip"><img src="/assets/brand/gorascal/gorascal-wordmark-display.png" alt="Go Rascal Inc." height="26"></span></span><span class="gorascal-visually-hidden">The Styer Team, Powered by Go Rascal Inc.</span>
 </a>
+<div class="tx-toplinks"><a href="/products.html">Loans</a><a href="/calculators.html">Calculators</a><a href="/scenarios.html">Borrower stories</a><a href="/about.html">About Adam</a></div>
+<a href="#contact-form" data-track="scenario_review_click" data-source="homepage_nav" class="tx-talk">Talk to Adam <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button aria-label="Toggle navigation menu" class="mobile-menu-toggle" aria-expanded="false">
 <span></span>
 <span></span>
 <span></span>
 </button>
-<ul class="nav-links">
+<ul class="nav-links" id="tx-directory">
 <li class="nav-has-dropdown nav-mega-item"><a href="/products.html">Mortgage Options</a>
 <div class="nav-dropdown nav-dropdown-mega">
 <div class="nav-mega-grid">
@@ -1298,11 +1304,22 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 </header>
 <main id="main">
 <!-- SECTION 1: HERO — Architectural Private Wealth Opening -->
-<section aria-label="Non-QM lending from Adam Styer" class="hero pwe-hero pwe-dark">
-<picture class="pwe-hero-skyline">
-<source media="(min-width: 769px)" sizes="100vw" srcset="/assets/austin-skyline-hero-960.avif 960w, /assets/austin-skyline-hero.avif 1400w" type="image/avif"/>
-<img alt="" decoding="async" height="700" width="1400" sizes="(max-width: 768px) 8px, 100vw" src="/assets/austin-skyline-hero.webp" srcset="/assets/hero-mobile-solid.webp 8w, /assets/austin-skyline-hero-960.webp 960w, /assets/austin-skyline-hero.webp 1400w"/>
-</picture>
+<section id="tx-hero" aria-label="Non-QM lending from Adam Styer">
+<picture><img src="/assets/hill-country-sunset.webp" srcset="/assets/hill-country-sunset-sm.webp 1050w, /assets/hill-country-sunset.webp 1962w" sizes="100vw" width="1962" height="802" alt="" fetchpriority="high"/></picture>
+<div class="tx-inner">
+<div class="tx-tag">Texas mortgages</div>
+<h1><span class="pwe-hero-line">Your Income Is Complicated.</span> <span class="modern-hero-accent">Getting a Mortgage Doesn't Have to Be.</span></h1>
+<a href="#loan-options" class="tx-primary">Find my loan options <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+</div>
+</section>
+<section id="loan-options" tabindex="-1" aria-labelledby="tx-question">
+<div class="tx-inner">
+<div class="tx-question-row"><h2 id="tx-question">What brings you here?</h2><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> No contact info needed</span></div>
+<div class="tx-paths"><button type="button" data-path="0" aria-expanded="false" aria-controls="tx-panel"><svg aria-hidden="true" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4q0-1 1-1h6q1 0 1 1v3M2 12q10 4 20 0M12 13v3"/></svg><span>I work for myself</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button type="button" data-path="1" aria-expanded="false" aria-controls="tx-panel"><svg aria-hidden="true" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V3h10v18m0-13h6v13M7 7h.5m3 0h.5M7 11h.5m3 0h.5M7 15h.5m3 0h.5m6-3H17m0 4h.5M8 21v-2h2v2"/></svg><span>I own rentals</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button type="button" data-path="2" aria-expanded="false" aria-controls="tx-panel"><svg aria-hidden="true" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg><span>I’m buying a home</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button type="button" data-path="3" aria-expanded="false" aria-controls="tx-panel"><svg aria-hidden="true" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l4 4v12H8zM15 3v5h5M4 6v16h12m-5-10h6m-6 3h4"/></svg><span>I want a second opinion</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+<div id="tx-panel" hidden></div>
+<noscript><p><a href="/products.html">Browse loans</a> or <a href="/calculators.html">open the mortgage calculators</a>.</p></noscript>
+</div></section>
+<section id="tx-adam" class="pwe-hero pwe-dark" aria-label="Contact Adam Styer">
 <div class="container">
 <div class="pwe-hero-grid">
 <div class="pwe-hero-editorial">
@@ -1312,9 +1329,9 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 <picture class="pwe-hero-mobile-portrait">
 <source media="(max-width: 768px)" srcset="/assets/adam-hero-mobile.avif" type="image/avif"/>
 <source media="(max-width: 768px)" srcset="/assets/adam-hero-mobile.webp" type="image/webp"/>
-<img alt="Adam Styer, Senior Loan Officer and Mortgage Advisor in Austin, Texas" decoding="async" fetchpriority="high" height="119" src="/assets/hero-mobile-solid.webp" width="112"/>
+<img alt="Adam Styer, Senior Loan Officer and Mortgage Advisor in Austin, Texas" decoding="async" loading="lazy" height="119" src="/assets/adam-cutout-480.webp" width="112"/>
 </picture>
-<h1><span class="pwe-hero-line">Your Income Is Complicated.</span> <span class="modern-hero-accent">Getting a Mortgage Doesn't Have to Be.</span></h1>
+<h2 class="tx-intro">Let’s talk through your options.</h2>
 <p class="pwe-hero-lead">Self-employed and complex-income loans are my specialty. I also help W-2 buyers, veterans, and first-time buyers every day with Conventional, FHA, VA, and Jumbo loans.</p>
 <p class="pwe-hero-also">I review your file upfront and find the loan that fits. You get clear estimates in writing and my direct cell number.</p>
 <p class="pwe-hero-credentials"><span>Adam Styer, Senior Loan Officer</span><span>NMLS #513013</span><span>Licensed in Texas</span></p>
@@ -1379,7 +1396,7 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 </div>
 </section>
 <!-- SECTION 1B: PILL ROW -->
-<section aria-label="Quick ways to start" class="v3-pills">
+<details id="tx-shortcuts"><summary>More ways to get started</summary><section aria-label="Quick ways to start" class="v3-pills">
 <div class="v3-pill-wrap">
 <div class="v3-pill-track">
 <div class="v3-pill-set">
@@ -1407,6 +1424,7 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
 </div>
 </div>
 </section>
+</details>
 <!-- SECTION 2: WHO I HELP -->
 <section aria-labelledby="modern-goals-title" class="modern-goals home-index pwe-serve" id="who-i-help">
 <div class="container" id="mortgage-programs">
@@ -1830,7 +1848,7 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
         bar.removeAttribute('inert');
         shown = true;
       }
-      var heroCta = document.querySelector('.pwe-hero-actions .pwe-btn-primary');
+      var heroCta = document.querySelector('#tx-hero .tx-primary');
       function heroInView() {
         if (!heroCta) return false;
         var rect = heroCta.getBoundingClientRect();
@@ -1843,7 +1861,7 @@ body.homepage-bab main .bab-cta-note { margin-bottom: 16px !important; }
       function update() {
         document.body.classList.toggle('hero-cta-in-view', heroInView());
         document.body.classList.toggle('nav-open', menuOpen());
-        if (heroInView() || menuOpen()) {
+        if (heroInView() || menuOpen() || document.querySelector("#tx-panel:not([hidden]), #contact-form:focus-within")) {
           if (shown) {
             shown = false;
             bar.classList.remove('is-visible');

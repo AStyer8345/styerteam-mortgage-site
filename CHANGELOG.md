@@ -1,3 +1,8 @@
+## 2026-12-16 — Private Texas homepage preview
+
+- Added responsive Texas imagery, a compact menu and four local planning tools before the existing contact section. The original form, FAQ, headings, program links and analytics remain in place.
+- The homepage form stays disabled on preview hosts. No production release or indexing request.
+
 ## 2026-12-16 — Texas CPA mortgage resources
 
 - Updated the approved CPA headline, search and sharing descriptions, byline and matching article metadata. Added four answers on CPA mortgage documentation and a direct link from the bank statement guide. Refreshed the content baseline only for the CPA page.
