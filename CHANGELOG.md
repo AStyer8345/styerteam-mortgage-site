@@ -1,3 +1,8 @@
+## 2026-12-17 — Broader Texas homepage preview
+
+- Updated the hero and two comparison headings, including their three matching homepage baseline entries. Added borrower examples and a family budget perspective. Kept Adam as the face of the team, with support described in the copy.
+- Preserved the inquiry form, disabled preview submissions and kept the production branch unchanged.
+
 ## 2026-12-17 — Private homepage inquiry flow
 
 - Restored an explicit pre-approval entry, added a price-range path and put borrower questions before optional calculators. Kept the existing contact form and made the generated summary editable.
