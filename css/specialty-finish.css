@@ -1,5 +1,5 @@
-/* Presentation only. Loaded by the 13 existing specialty pages. */
-main.statewide-loan-guide.self-employed-layout {
+/* Presentation only. Shared by loan program pages. */
+main:is(.statewide-loan-guide,.investment-layout).self-employed-layout {
  --st-photo:url("/assets/austin-move-up-estate-card.webp");
  --st-serif:"Source Serif 4",Georgia,serif;
 }
@@ -8,7 +8,12 @@ html:has(link[rel=canonical][href$="/loans/jumbo.html"],link[rel=canonical][href
 html:has(link[rel=canonical][href$="/1099-only-mortgage-texas.html"],link[rel=canonical][href$="/home-equity-loans-texas.html"]) main.statewide-loan-guide.self-employed-layout{--st-photo:url("/assets/austin-craftsman-homebuyer-card.webp")}
 html:has(link[rel=canonical][href$="/investor-loans.html"],link[rel=canonical][href$="/dscr-cash-out-refinance-texas.html"]) main.statewide-loan-guide.self-employed-layout{--st-photo:url("/assets/austin-dscr-hill-country-retreat-card.webp")}
 html:has(link[rel=canonical][href$="/one-time-close-construction-loan-texas.html"]) main.statewide-loan-guide.self-employed-layout{--st-photo:url("/assets/austin-texas-hill-country-ranch-card.webp")}
-main:is(#main,#main-content).statewide-loan-guide.self-employed-layout {
+html:has(link[rel=canonical][href$="/loans/conventional.html"]) main.self-employed-layout.loan-program-layout{--st-photo:url("/assets/austin-hill-country-studio-card.webp")}
+html:has(link[rel=canonical][href$="/loans/va.html"]) main.self-employed-layout.loan-program-layout{--st-photo:url("/assets/austin-texas-hill-country-ranch-card.webp")}
+html:has(link[rel=canonical][href$="/first-time-home-buyer.html"],link[rel=canonical][href$="/loans/fha.html"]) main.self-employed-layout.loan-program-layout{--st-photo:url("/assets/austin-craftsman-homebuyer-card.webp")}
+html:has(link[rel=canonical][href$="/loans/refinance.html"]) main.self-employed-layout.loan-program-layout{--st-photo:url("/assets/austin-jumbo-westlake-estate-card.webp")}
+main.investment-layout.self-employed-layout.loan-program-layout{--st-photo:url("/assets/austin-dscr-hill-country-retreat-card.webp")}
+main:is(#main,#main-content):is(.statewide-loan-guide,.investment-layout).self-employed-layout {
  & .se-hero{position:relative;isolation:isolate;background:#112532!important;border:0!important;padding:clamp(48px,5vw,82px) 0!important;margin:0!important;color:white!important}
  & .se-hero>.se-shell{display:block!important;width:min(90%,1200px)!important;max-width:none!important;margin:auto!important;padding:0!important;position:static!important}
  & .se-hero:not(:has(.dscr-hero-photo))::after,& .se-hero .dscr-hero-photo{content:"";display:block!important;position:absolute!important;inset:0 0 0 auto!important;width:47%!important;max-width:none!important;height:100%!important;max-height:none!important;object-fit:cover;background:var(--st-photo) center/cover;mask-image:linear-gradient(90deg,transparent,#000 44%);z-index:-1;border:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;pointer-events:none}
@@ -41,7 +46,7 @@ main:is(#main,#main-content).statewide-loan-guide.self-employed-layout {
   & .se-hero .se-actions a.se-button{flex:1 1 150px!important;padding:12px!important;font-size:14px!important}
  }
 }
-main:is(#main,#main-content).statewide-loan-guide.self-employed-layout {
+main:is(#main,#main-content):is(.statewide-loan-guide,.investment-layout).self-employed-layout {
  & .se-path-grid .se-path{border-radius:15px!important;box-shadow:0 5px 16px #12263807!important;padding:clamp(21px,2.15vw,34px)!important}
  & .se-path-grid .se-path h3{font:550 clamp(22px,1.8vw,28px)/1.18 var(--st-serif)!important;letter-spacing:-.022em!important;margin-bottom:12px!important}
  & .se-path-grid .se-path p{line-height:1.62!important}
@@ -51,7 +56,7 @@ main:is(#main,#main-content).statewide-loan-guide.self-employed-layout {
 }
 
 /* One optional guide after the worked example. The entire block is a single link. */
-main.statewide-loan-guide a.st-guide:is(#bank-statement-guide-link,#specialty-guide-link) {
+main:is(.statewide-loan-guide,.investment-layout) a.st-guide:is(#bank-statement-guide-link,#specialty-guide-link) {
  display:flex!important;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px;grid-column:1/-1;
  width:100%!important;box-sizing:border-box;margin:24px 0!important;padding:clamp(18px,2.4vw,30px)!important;
  border:1px solid #dcd5c4!important;border-inline-start:4px solid #ab8136!important;border-radius:12px;
