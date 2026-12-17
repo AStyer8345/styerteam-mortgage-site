@@ -16,25 +16,14 @@
   if (programsLink) programsLink.textContent = "Loan Programs";
   // Build both menus from the same list of program links.
   const programs = document.querySelector('.tx-bar .tx-programs');
-  const source = directory?.querySelector?.('.nav-mega-grid');
+  const source = directory?.querySelector?.('.nav-dropdown-mega');
   if (programs && source) {
     const trigger = programs.querySelector('a');
-    const panel = document.createElement('div');
-    panel.className = 'tx-program-panel';
+    // Keep the shared classes, grouped lists, separators and footer intact.
+    const panel = source.cloneNode(true);
+    panel.classList.add('tx-program-panel');
     panel.id = 'tx-program-panel';
     panel.hidden = true;
-    for (const col of source.children) {
-      const group = document.createElement('div');
-      for (const item of col.querySelectorAll('.nav-mega-title, a')) {
-        const copy = item.cloneNode(true);
-        copy.removeAttribute('class');
-        copy.removeAttribute('style');
-        group.append(copy);
-      }
-      panel.append(group);
-    }
-    panel.append(directory.querySelector('.nav-mega-all').cloneNode(true));
-    panel.lastChild.className = 'tx-all-programs';
     programs.append(panel);
     trigger.setAttribute('aria-controls', panel.id);
     function expand(open) {
