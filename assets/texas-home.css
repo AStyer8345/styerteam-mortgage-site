@@ -403,3 +403,35 @@
   #tx-home header .tx-bar .tx-program-panel a { display:flex!important; justify-content:start; white-space:normal; min-height:35px; padding:5px 0 }
   #tx-home .tx-all-programs { grid-column:1/-1; margin-top:14px; border-top:1px solid #ddd5c6; font-weight:bold!important }
 }
+
+/* Homepage advice and credentials */
+#tx-home #tx-hero{min-height:0!important;padding:clamp(34px,4vw,70px) 0!important}
+#tx-home #tx-hero h1 span,#tx-home #tx-hero h1 span.modern-hero-accent{max-width:100%!important}
+#tx-home #tx-hero .tx-phone-line{display:inline-block;margin-top:16px;color:#fff!important;font:500 14px/1.5 var(--sans);text-shadow:0 1px 4px #101e2e}
+#tx-home .tx-credentials{background:#faf6ec;border-bottom:1px solid #ded8cb}
+#tx-home .tx-credentials .tx-inner{display:grid;grid-template-columns:1.65fr repeat(4,1fr);align-items:center;padding:17px 0}
+#tx-home .tx-credentials .tx-inner>*{text-align:center;color:var(--ink)!important;font:500 clamp(21px,1.7vw,30px)/1.12 var(--serif);text-decoration:none}
+#tx-home .tx-credentials .tx-inner>*+*{border-left:1px solid #d7cebb}
+#tx-home .tx-credentials a:first-child{display:flex;align-items:center;gap:12px;text-align:left}
+#tx-home .tx-credentials img{border-radius:50%;background:#e6dcc7;object-fit:cover;object-position:top}
+#tx-home .tx-credentials small{display:block;font:500 clamp(12px,.92vw,15px)/1.4 var(--sans);margin-top:4px}
+#tx-home .tx-credentials a:hover small{text-decoration:underline;text-underline-offset:3px}
+#tx-home .tx-stars{color:#a96d04;font:16px/1 var(--sans);vertical-align:2px}
+#tx-home main>.v2-blog-link{text-align:center;margin:20px auto}
+#tx-home #tx-directory.active>li:has(>.nav-options){display:none!important}
+@media(max-width:1050px){
+ #tx-home .tx-credentials .tx-inner{grid-template-columns:repeat(4,1fr)}
+ #tx-home .tx-credentials a:first-child{display:none}
+ #tx-home .tx-credentials .tx-inner>a:nth-child(2){border:0}
+}
+@media(max-width:600px){
+ #tx-home #tx-hero{padding:26px 0 26vw!important}
+ #tx-home #tx-hero h1 span{font-size:10.1vw!important}
+ #tx-home #tx-hero h1 span.modern-hero-accent{font-size:7.65vw!important}
+ #tx-home #tx-hero .tx-lede{line-height:1.42!important;margin-bottom:18px!important}
+ #tx-home #tx-hero .tx-actions{gap:12px}
+ #tx-home #tx-hero .tx-primary{gap:5px;padding:14px 12px!important}
+ #tx-home .tx-credentials .tx-inner{grid-template-columns:repeat(2,1fr);row-gap:14px}
+ #tx-home .tx-credentials .tx-inner>span:nth-child(4){border:0}
+ #tx-home .tx-tag{letter-spacing:.13em}
+}

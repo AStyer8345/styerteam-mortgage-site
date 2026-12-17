@@ -50,15 +50,15 @@ async function check(browser, width, mode) {
         assert.equal(await page.locator('#about-adam .m-more-btn:visible').count(), 0);
         await fit();
         await page.locator('.tx-bio summary').click();
-        await page.locator('.tx-talk').click();
+        await page.locator('[data-source="homepage_preapproval"]').click();
         await message.fill(note);
-        await page.locator('.tx-primary').first().click();
+        await page.locator('[data-source="homepage_question"]').click();
         assert.equal(await message.inputValue(), note);
         assert.equal(await message.evaluate(e => e.required), false);
         await message.fill('');
       }
-      if (mode !== 'backup') await page.locator('.tx-talk').click();
-      else await page.locator('.tx-primary').first().click();
+      if (mode !== 'backup') await page.locator('[data-source="homepage_preapproval"]').click();
+      else await page.locator('[data-source="homepage_question"]').click();
       await page.waitForFunction(() => document.querySelector('#form-homepage-contact').noValidate);
       assert.equal(await message.inputValue(), '');
       assert.equal(await message.evaluate(e => e.required), mode !== 'backup');
