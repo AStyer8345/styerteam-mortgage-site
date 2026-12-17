@@ -370,6 +370,18 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 #lp :is(input:not([type=checkbox]),textarea){padding:10px;width:100%;min-height:44px;min-width:0;border:1px solid #abb3bc;border-radius:6px;background:#fff;color:var(--ink);font:16px Inter,sans-serif;margin:4px 0 0}
 #lp .journey-consent{display:flex;align-items:start;gap:9px;font:13px/1.5 Inter,sans-serif}
 #lp input[type=checkbox]{flex:none;width:18px;height:18px;margin:1px 0}
+/* Keep the contact copy legible against navy and the form on white. */
+#lp #quick-options > div:first-child{min-width:0;align-self:center}
+#lp #quick-options > div:first-child h2{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;margin:0!important;line-height:1.16!important}
+#lp #quick-options > div:first-child a{color:#fff!important;text-decoration:underline;text-decoration-color:#ffcd59;text-underline-offset:4px}
+#lp #quick-options .journey-card,#lp #quick-options form,#lp #quick-options fieldset{min-width:0;max-width:100%;width:100%}
+#lp #quick-options .journey-field label{font:600 14px/1.4 Inter,sans-serif!important;text-transform:none!important;letter-spacing:normal!important}
+#lp #quick-options select{width:100%;max-width:100%;min-width:0;padding:9px 10px;border:1px solid #abb3bc;border-radius:6px;font:16px Inter,sans-serif;color:var(--ink);background:white}
+#lp #quick-options .journey-consent{min-height:44px;align-items:flex-start;cursor:pointer;gap:10px!important;margin:6px 0!important;padding:5px 0!important}
+#lp #quick-options .journey-consent input[type=checkbox]{flex:0 0 19px!important;min-width:19px!important;min-height:19px!important;width:19px!important;height:19px!important;margin:1px 0 0!important;padding:0!important;accent-color:var(--ink)}
+#lp #quick-options .journey-consent span{font:14px/1.45 Inter,sans-serif!important;color:var(--ink)!important}
+#lp #quick-options .journey-submit{background:#ffcd59!important;color:#101e2e!important}
+#lp #quick-options .journey-submit:hover{background:#ffda83!important}
 #lp .back{display:block;text-align:center;padding:20px 0 36px}
 #lp :focus-visible{outline:3px solid #ac7621;outline-offset:3px}
 @media(max-width:1000px){
