@@ -33,8 +33,13 @@
       }
       panel.append(group);
     }
-    panel.append(directory.querySelector('.nav-mega-all').cloneNode(true));
-    panel.lastChild.className = 'tx-all-programs';
+    const footer = document.createElement('div');
+    footer.className = 'tx-program-footer';
+    const note = document.createElement('small');
+    note.textContent = directory.querySelector('.nav-mega-note').textContent;
+    footer.append(note, directory.querySelector('.nav-mega-all').cloneNode(true));
+    footer.lastChild.className = 'tx-all-programs';
+    panel.append(footer);
     programs.append(panel);
     trigger.setAttribute('aria-controls', panel.id);
     function expand(open) {
