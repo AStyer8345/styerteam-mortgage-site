@@ -6,7 +6,12 @@
       "description": "See how a Texas mortgage review treats brokerage balances, retirement assets, closing funds and reserves, with examples of three monthly income calculations.",
       "date": "2026-12-17",
       "category": "Mortgage Education",
-      "url": "/blog/asset-utilization-income-calculation-texas.html"
+      "url": "/blog/asset-utilization-income-calculation-texas.html",
+      "topics": [
+        "assets"
+      ],
+      "answer": "The usable balance and the calculation period determine monthly income. Set aside closing funds and reserves before comparing the three examples.",
+      "featured": 3
     },
     {
       "slug": "1099-mortgage-income-by-payer-texas",
@@ -14,7 +19,11 @@
       "description": "Work through a Texas 1099 mortgage example with three clients, an expired contract, current deposits, business expenses and a comparison with Schedule C income.",
       "date": "2026-12-17",
       "category": "Mortgage Education",
-      "url": "/blog/1099-mortgage-income-by-payer-texas.html"
+      "url": "/blog/1099-mortgage-income-by-payer-texas.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Review each client separately. A contract that ended last year can make your 1099 total overstate today’s income, even if your other clients still pay on time."
     },
     {
       "slug": "profit-and-loss-mortgage-deposit-review-texas",
@@ -22,7 +31,11 @@
       "description": "Compare gross sales with eligible deposits on a Texas P&L mortgage. Work through transfers, processor fees, minimum expenses and the owner’s share of profit.",
       "date": "2026-12-17",
       "category": "Mortgage Education",
-      "url": "/blog/profit-and-loss-mortgage-deposit-review-texas.html"
+      "url": "/blog/profit-and-loss-mortgage-deposit-review-texas.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Transfers, timing and expenses can explain the gap. Match deposits to reported sales first, then check how the mortgage worksheet treats business expenses."
     },
     {
       "slug": "bank-statement-cash-out-refinance-texas-barndominium",
@@ -30,7 +43,13 @@
       "description": "Can you use bank statements for a Texas barndominium cash-out refinance? Here’s what to ask before you pay for a second appraisal.",
       "date": "2026-12-16",
       "category": "Mortgage Education",
-      "url": "/blog/bank-statement-cash-out-refinance-texas-barndominium.html"
+      "url": "/blog/bank-statement-cash-out-refinance-texas-barndominium.html",
+      "topics": [
+        "refi",
+        "self",
+        "stories"
+      ],
+      "answer": "Yes, if the program accepts both the barndominium and bank statements. This homeowner had already paid for an appraisal, so the first question was whether it could transfer."
     },
     {
       "slug": "bank-statement-loan-buy-before-selling-austin",
@@ -38,7 +57,14 @@
       "description": "How Austin business owners used bank statement financing and a bridge loan to pursue their dream home next door to their best friends while keeping cash in reserve.",
       "date": "2026-12-15",
       "category": "Mortgage Education",
-      "url": "/blog/bank-statement-loan-buy-before-selling-austin.html"
+      "url": "/blog/bank-statement-loan-buy-before-selling-austin.html",
+      "topics": [
+        "bridge",
+        "self",
+        "stories"
+      ],
+      "answer": "Yes. An Austin couple used business deposits to document income and a bridge loan to access home equity while keeping cash available for their business.",
+      "featured": 1
     },
     {
       "slug": "mortgage-qualifying-income-multiple-sources-texas",
@@ -46,7 +72,12 @@
       "description": "How Texas mortgage lenders review salary, commissions, 1099 income and business deposits, and what to gather before you make an offer.",
       "date": "2026-12-10",
       "category": "Mortgage Education",
-      "url": "/blog/mortgage-qualifying-income-multiple-sources-texas.html"
+      "url": "/blog/mortgage-qualifying-income-multiple-sources-texas.html",
+      "topics": [
+        "self",
+        "buying"
+      ],
+      "answer": "Separate base pay, commissions and contract work. Match each income stream to its records so a deposit and a pay statement never count as two paychecks."
     },
     {
       "slug": "austin-housing-outlook-2027",
@@ -54,7 +85,12 @@
       "description": "What two forecasts say about 2027 mortgage rates and Austin home prices, and how to compare a lower offer with a seller credit.",
       "date": "2026-12-03",
       "category": "Austin Market",
-      "url": "/blog/austin-housing-outlook-2027.html"
+      "url": "/blog/austin-housing-outlook-2027.html",
+      "topics": [
+        "market",
+        "buying"
+      ],
+      "answer": "A forecast alone can’t settle the decision. Compare a lower offer with a seller credit on the same Austin home and check what each leaves in savings."
     },
     {
       "slug": "mortgage-denied-second-opinion",
@@ -62,7 +98,12 @@
       "description": "Turned down for a mortgage in Texas? Learn why different lenders have different guidelines and how a second opinion could uncover more options.",
       "date": "2026-11-18",
       "category": "Mortgage Education",
-      "url": "/blog/mortgage-denied-second-opinion.html"
+      "url": "/blog/mortgage-denied-second-opinion.html",
+      "topics": [
+        "buying",
+        "self"
+      ],
+      "answer": "A denial tells you which part of the application fell short. Start with the written reason before paying for another appraisal or submitting another file."
     },
     {
       "slug": "2026-11-15-15-vs-20-percent-down-payment",
@@ -70,7 +111,11 @@
       "description": "Compare 3%, 5%, 10%, 15%, 20%, and 25% down on a $650,000 home. See how down payment, estimated PMI, monthly payment and cash to close change.",
       "date": "2026-11-15",
       "category": "Home Buying",
-      "url": "/blog/2026-11-15-15-vs-20-percent-down-payment.html"
+      "url": "/blog/2026-11-15-15-vs-20-percent-down-payment.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "A larger down payment reduces the amount borrowed but leaves less cash for repairs. Compare the payment, mortgage insurance and cash remaining after closing together."
     },
     {
       "slug": "2026-11-09-mortgage-low-taxable-income-self-employed-texas",
@@ -78,7 +123,11 @@
       "description": "Write-offs can shrink the income a lender counts. Here's how conventional loans read your tax returns, and how bank statement, P&L, 1099 and asset-based loans differ.",
       "date": "2026-11-09",
       "category": "Self-Employed",
-      "url": "/blog/2026-11-09-mortgage-low-taxable-income-self-employed-texas.html"
+      "url": "/blog/2026-11-09-mortgage-low-taxable-income-self-employed-texas.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Yes. Low taxable income alone doesn’t rule out a mortgage. Check eligible tax adjustments first, then compare business deposits with documented profit."
     },
     {
       "slug": "2026-11-05-austin-housing-market-after-midterms",
@@ -86,7 +135,11 @@
       "description": "Mortgage rates eased after Election Day. Adam Styer breaks down the November rate move, September Austin housing data, and what buyers and Realtors can do with it.",
       "date": "2026-11-05",
       "category": "Market Update",
-      "url": "/blog/2026-11-05-austin-housing-market-after-midterms.html"
+      "url": "/blog/2026-11-05-austin-housing-market-after-midterms.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "Local inventory and the time a listing has spent on the market give Austin buyers more useful negotiating evidence than an election result alone."
     },
     {
       "slug": "2026-11-02-refinance-out-of-non-qm-loan-texas",
@@ -94,7 +147,13 @@
       "description": "Yes, a non-QM loan doesn't have to be permanent. What it takes to refinance a bank statement or DSCR loan into a conventional loan, and what can get in the way.",
       "date": "2026-11-02",
       "category": "Refinance",
-      "url": "/blog/2026-11-02-refinance-out-of-non-qm-loan-texas.html"
+      "url": "/blog/2026-11-02-refinance-out-of-non-qm-loan-texas.html",
+      "topics": [
+        "refi",
+        "self",
+        "investor"
+      ],
+      "answer": "Yes, if the new application meets the replacement program’s rules. Check income documentation, equity and any prepayment charge before estimating savings."
     },
     {
       "slug": "2026-10-01-why-mortgage-rates-are-rising",
@@ -102,7 +161,11 @@
       "description": "Why mortgage rates are rising, how the 10-year Treasury affects them, and what could bring relief. Adam Styer shares a practical plan for Texas Realtors.",
       "date": "2026-10-01",
       "category": "Market Update",
-      "url": "/blog/2026-10-01-why-mortgage-rates-are-rising.html"
+      "url": "/blog/2026-10-01-why-mortgage-rates-are-rising.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "Bond yields and inflation expectations help explain mortgage rate changes. A central bank announcement alone won’t tell you how a particular loan quote will move."
     },
     {
       "slug": "2026-09-10-the-conversation-behind-a-lower-mortgage-rate",
@@ -110,7 +173,12 @@
       "description": "A buyer wanted 6%. The payment difference was $87 a month. Adam Styer explains rate expectations and how to find the financing goal behind the requested rate.",
       "date": "2026-09-10",
       "category": "Market Update",
-      "url": "/blog/2026-09-10-the-conversation-behind-a-lower-mortgage-rate.html"
+      "url": "/blog/2026-09-10-the-conversation-behind-a-lower-mortgage-rate.html",
+      "topics": [
+        "offers",
+        "personal"
+      ],
+      "answer": "A lower rate can cost more upfront. Decide whether you want a smaller payment, less cash due at closing or more money left in savings."
     },
     {
       "slug": "2026-09-09-buy-house-you-rent-from-landlord-texas",
@@ -118,7 +186,11 @@
       "description": "Buying your rental home in Texas? Review representation, price, inspections, title, closing costs, seller credits, lease handling, and financing.",
       "date": "2026-09-09",
       "category": "Home Buying",
-      "url": "/blog/2026-09-09-buy-house-you-rent-from-landlord-texas.html"
+      "url": "/blog/2026-09-09-buy-house-you-rent-from-landlord-texas.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Yes. Start by agreeing on price and timing with the owner. Document any credits separately and compare the purchase terms with your current lease."
     },
     {
       "slug": "2026-09-04-what-is-a-non-qm-loan-texas",
@@ -126,7 +198,12 @@
       "description": "Non-QM doesn't mean bad credit — it means your income gets documented differently. A plain-English breakdown of bank statement, DSCR, asset depletion, 1099/ITIN, and jumbo non-QM loans for Texas borrowers.",
       "date": "2026-09-04",
       "category": "Loan Programs",
-      "url": "/blog/2026-09-04-what-is-a-non-qm-loan-texas.html"
+      "url": "/blog/2026-09-04-what-is-a-non-qm-loan-texas.html",
+      "topics": [
+        "self",
+        "assets"
+      ],
+      "answer": "A non-QM mortgage can use alternative records to document income. The useful starting point is identifying what a standard application missed."
     },
     {
       "slug": "2026-08-21-veteran-asset-depletion-mortgage-case-study",
@@ -134,7 +211,13 @@
       "description": "A veteran and experienced real estate investor had no current employment income, but military income and substantial retirement assets created another path to mortgage qualification.",
       "date": "2026-08-21",
       "category": "Loan Programs",
-      "url": "/blog/2026-08-21-veteran-asset-depletion-mortgage-case-study.html"
+      "url": "/blog/2026-08-21-veteran-asset-depletion-mortgage-case-study.html",
+      "topics": [
+        "assets",
+        "va",
+        "stories"
+      ],
+      "answer": "Military income and retirement savings gave this veteran a way to document income between jobs. The calculation separated funds for closing from assets available for income."
     },
     {
       "slug": "2026-08-18-jumbo-loan-requirements-texas-2026",
@@ -142,7 +225,12 @@
       "description": "Travis County sits at the 2026 baseline conforming limit of $832,750 — Austin has no high-balance tier, so it's a cliff, not a ramp. What changes above the line, what every jumbo lender must verify under the ability-to-repay rule, and where self-employed files stall.",
       "date": "2026-08-18",
       "category": "Loan Programs",
-      "url": "/blog/2026-08-18-jumbo-loan-requirements-texas-2026.html"
+      "url": "/blog/2026-08-18-jumbo-loan-requirements-texas-2026.html",
+      "topics": [
+        "assets",
+        "buying"
+      ],
+      "answer": "The loan amount determines whether you cross the county’s conforming limit. Check the property location, number of units and loan year before comparing jumbo options."
     },
     {
       "slug": "2026-08-10-austin-housing-market-report-august-2026",
@@ -150,7 +238,11 @@
       "description": "Austin housing market August 2026: $450K median, 13,245 active listings, and 6.69% mortgage rates. See what the latest data means.",
       "date": "2026-08-10",
       "category": "Market Update",
-      "url": "/blog/2026-08-10-austin-housing-market-report-august-2026.html"
+      "url": "/blog/2026-08-10-austin-housing-market-report-august-2026.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The August report separates Austin asking prices from completed sales. Look at comparable homes in the same price range before applying a citywide trend to an offer."
     },
     {
       "slug": "2026-08-06-asset-depletion-loan-case-study-former-cfo",
@@ -158,7 +250,12 @@
       "description": "A former CFO on sabbatical after a company liquidity event had zero W-2 income but significant retirement assets. How an asset depletion loan converted those assets into qualifying income and got the file to closing.",
       "date": "2026-08-06",
       "category": "Loan Programs",
-      "url": "/blog/2026-08-06-asset-depletion-loan-case-study-former-cfo.html"
+      "url": "/blog/2026-08-06-asset-depletion-loan-case-study-former-cfo.html",
+      "topics": [
+        "assets",
+        "stories"
+      ],
+      "answer": "A former CFO on sabbatical used documented retirement assets to qualify without current wages. The key was identifying which funds remained available after closing."
     },
     {
       "slug": "2026-07-21-itin-mortgage-loans-texas",
@@ -166,7 +263,11 @@
       "description": "An ITIN by itself doesn't disqualify you — Fannie Mae accepts a valid SSN or an ITIN, and non-permanent residents get the same terms as citizens. What actually gates the file, when a portfolio ITIN program fits, and the expiration trap that stalls closings.",
       "date": "2026-07-21",
       "category": "Loan Programs",
-      "url": "/blog/2026-07-21-itin-mortgage-loans-texas.html"
+      "url": "/blog/2026-07-21-itin-mortgage-loans-texas.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "An ITIN can support a mortgage application without a Social Security number. Check the program’s identity, credit and income documentation before shopping."
     },
     {
       "slug": "2026-07-16-self-employed-income-calculation-underwriting-texas",
@@ -174,7 +275,11 @@
       "description": "Compare Schedule K-1 profit, cash distributions, S corporation wages and business losses. See how ownership, liquidity and Schedule C adjustments affect a Texas mortgage.",
       "date": "2026-07-16",
       "category": "Loan Programs",
-      "url": "/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html"
+      "url": "/blog/2026-07-16-self-employed-income-calculation-underwriting-texas.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Net profit is the starting point. Eligible adjustments, ownership share and changes in earnings can all affect how much income the tax returns support."
     },
     {
       "slug": "2026-06-30-bank-statement-loans-texas",
@@ -182,7 +287,11 @@
       "description": "A bank statement loan qualifies self-employed Texas borrowers on business deposits instead of tax-return net income. How the deposit math works, what it costs, the documentation involved, and when a conventional loan is still the better choice.",
       "date": "2026-06-30",
       "category": "Loan Programs",
-      "url": "/blog/2026-06-30-bank-statement-loans-texas.html"
+      "url": "/blog/2026-06-30-bank-statement-loans-texas.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Qualifying income starts with eligible deposits. Transfers between accounts can inflate totals, so separate those from customer payments before applying expenses and ownership share."
     },
     {
       "slug": "2026-06-23-no-ratio-low-dscr-loans-texas",
@@ -190,7 +299,12 @@
       "description": "How to finance a Texas rental that cash-flows under 1.0: low-DSCR programs down to about 0.75, no-ratio loans that skip the ratio, what you trade in rate and down payment, and when a sub-1.0 deal actually pencils.",
       "date": "2026-06-23",
       "category": "Investment",
-      "url": "/blog/2026-06-23-no-ratio-low-dscr-loans-texas.html"
+      "url": "/blog/2026-06-23-no-ratio-low-dscr-loans-texas.html",
+      "topics": [
+        "investor"
+      ],
+      "answer": "Yes, a rental can qualify even when rent falls short of the payment. Compare low-DSCR and no-ratio options for differences in upfront cash, reserves and pricing.",
+      "featured": 2
     },
     {
       "slug": "2026-06-22-buyers-who-dont-fit-conventional-mortgage-austin",
@@ -198,7 +312,13 @@
       "description": "Strong buyers get stuck when conventional guidelines weren't built for how they manage money. Six scenarios — buy before you sell, bridge, DSCR, asset depletion, bank statement loans — and how we structure around each.",
       "date": "2026-06-22",
       "category": "Loan Programs",
-      "url": "/realtor-updates/2026-06-22-buyers-who-dont-fit-conventional-mortgage-austin.html"
+      "url": "/realtor-updates/2026-06-22-buyers-who-dont-fit-conventional-mortgage-austin.html",
+      "topics": [
+        "self",
+        "assets",
+        "investor"
+      ],
+      "answer": "Start with the reason the standard calculation failed. These six examples separate income documentation problems from property, timing and reserve constraints."
     },
     {
       "slug": "2026-06-16-dscr-loan-requirements-texas",
@@ -206,7 +326,11 @@
       "description": "See how a Texas DSCR mortgage treats lease income, appraised rent, insurance, taxes and reserves. Compare a purchase with a refinance on the same property.",
       "date": "2026-06-16",
       "category": "Investment",
-      "url": "/blog/2026-06-16-dscr-loan-requirements-texas.html"
+      "url": "/blog/2026-06-16-dscr-loan-requirements-texas.html",
+      "topics": [
+        "investor"
+      ],
+      "answer": "The rent and proposed housing expense determine the coverage ratio. Include property taxes, insurance and applicable association dues when testing a rental purchase."
     },
     {
       "slug": "2026-06-15-mortgage-rates-inflation-iran-peace-deal",
@@ -214,7 +338,11 @@
       "description": "Mortgage rates climbed back into the mid-6% range on an energy-driven inflation shock. Here's what the new U.S.-Iran peace deal means for rates and homebuyers through 2026.",
       "date": "2026-06-15",
       "category": "Market Update",
-      "url": "/blog/2026-06-15-mortgage-rates-inflation-iran-peace-deal.html"
+      "url": "/blog/2026-06-15-mortgage-rates-inflation-iran-peace-deal.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "A change in oil prices can shift inflation expectations and bond yields. This June update traces the connection to mortgage pricing at the time."
     },
     {
       "slug": "2026-06-14-buy-before-you-sell-austin-tx",
@@ -222,7 +350,12 @@
       "description": "Buying a new home before your current one sells is a timing and DTI problem with real solutions: the pending-sale rule, bridge financing, and home-sale contingency strategy — and how an Austin mover picks the right one in 2026.",
       "date": "2026-06-14",
       "category": "Home Buying",
-      "url": "/blog/2026-06-14-buy-before-you-sell-austin-tx.html"
+      "url": "/blog/2026-06-14-buy-before-you-sell-austin-tx.html",
+      "topics": [
+        "bridge",
+        "buying"
+      ],
+      "answer": "Compare the cash you need before the sale with the payments you could carry during the overlap. Those are separate problems with different solutions."
     },
     {
       "slug": "2026-06-14-dscr-vs-conventional-investment-property-loan-texas",
@@ -230,15 +363,25 @@
       "description": "DSCR qualifies on the property's rent; conventional qualifies on your personal income and DTI. How a Texas investor picks between them in 2026 — cost, down payment, the 10-property cap, and LLC titling.",
       "date": "2026-06-14",
       "category": "Investment",
-      "url": "/blog/2026-06-14-dscr-vs-conventional-investment-property-loan-texas.html"
+      "url": "/blog/2026-06-14-dscr-vs-conventional-investment-property-loan-texas.html",
+      "topics": [
+        "investor"
+      ],
+      "answer": "A DSCR review focuses on rent relative to the property payment. Compare that result with a conventional review of personal income, debts and rental history."
     },
     {
       "slug": "2026-06-08-when-other-lenders-say-no",
-      "title": "When Other Lenders Say No, That's Usually When I Get Interested",
+      "title": "When a Bank Says No, That's Usually When I Get Interested",
       "description": "When a buyer gets declined, the deal usually isn't dead. The loan options that exist for self-employed, investor, and high-net-worth clients who don't fit conventional guidelines.",
       "date": "2026-06-08",
       "category": "Loan Programs",
-      "url": "/realtor-updates/2026-06-08-when-other-lenders-say-no.html"
+      "url": "/realtor-updates/2026-06-08-when-other-lenders-say-no.html",
+      "topics": [
+        "personal",
+        "self",
+        "investor"
+      ],
+      "answer": "A second review starts with the denial reason. Tax returns, bank deposits and rental agreements each answer a different question about the buyer’s finances."
     },
     {
       "slug": "2026-06-05-dscr-cash-out-refinance-texas-brrrr",
@@ -246,7 +389,12 @@
       "description": "How a Texas DSCR loan fits a BRRRR strategy: refinance the rental and recycle equity. Cash-out up to 75% LTV. Adam Styer, NMLS #513013. Texas only.",
       "date": "2026-06-05",
       "category": "Investment",
-      "url": "/blog/2026-06-05-dscr-cash-out-refinance-texas-brrrr.html"
+      "url": "/blog/2026-06-05-dscr-cash-out-refinance-texas-brrrr.html",
+      "topics": [
+        "investor",
+        "refi"
+      ],
+      "answer": "A cash-out refinance can release equity after renovations. Estimate proceeds using the completed value, documented rent, existing payoff and closing expenses."
     },
     {
       "slug": "2026-06-05-dscr-airbnb-str-loan-texas",
@@ -254,7 +402,11 @@
       "description": "How DSCR lenders calculate income on a Texas short-term rental, which non-QM programs accept STR income, and how city STR ordinances change the deal.",
       "date": "2026-06-05",
       "category": "Investment",
-      "url": "/blog/2026-06-05-dscr-airbnb-str-loan-texas.html"
+      "url": "/blog/2026-06-05-dscr-airbnb-str-loan-texas.html",
+      "topics": [
+        "investor"
+      ],
+      "answer": "Short-term rental income can support a DSCR application when the program accepts it. Confirm the rent evidence and local rental restrictions before relying on projected bookings."
     },
     {
       "slug": "2026-05-30-physician-mortgage-texas",
@@ -262,7 +414,11 @@
       "description": "How Texas doctors qualify with an employment contract instead of paystubs, how deferred student debt is handled, and when a physician loan beats conventional financing.",
       "date": "2026-05-30",
       "category": "Physician",
-      "url": "/blog/2026-05-30-physician-mortgage-texas.html"
+      "url": "/blog/2026-05-30-physician-mortgage-texas.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "An employment contract can help document a physician’s upcoming income. Compare the start date, student loan payment and cash needed at closing across options."
     },
     {
       "slug": "2026-04-27-why-home-prices-arent-crashing",
@@ -270,7 +426,11 @@
       "description": "I pulled the actual data — the lock-in effect, equity levels, why this isn't 2008, and what it really means if you're thinking about buying.",
       "date": "2026-04-27",
       "category": "Market Update",
-      "url": "/blog/2026-04-27-why-home-prices-arent-crashing.html"
+      "url": "/blog/2026-04-27-why-home-prices-arent-crashing.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "More listings give buyers choices. To assess price pressure, compare completed sales, inventory and time on market for similar homes in the same area."
     },
     {
       "slug": "2026-04-27-the-crash-that-isnt-coming-data-for-your-buyers",
@@ -278,7 +438,11 @@
       "description": "Real data to walk fence-sitters through — the lock-in effect, equity, why this isn't 2008, and the negotiating window your buyers have right now.",
       "date": "2026-04-27",
       "category": "Market Intel",
-      "url": "/realtor-updates/2026-04-27-the-crash-that-isnt-coming-data-for-your-buyers.html"
+      "url": "/realtor-updates/2026-04-27-the-crash-that-isnt-coming-data-for-your-buyers.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "A price reduction on a listing measures a change in asking price. Compare actual sales from similar properties before drawing conclusions about neighborhood values."
     },
     {
       "slug": "2026-04-17-should-i-refinance-austin-tx-2026",
@@ -286,7 +450,11 @@
       "description": "Refinance only if your break-even is shorter than the time you'll stay. Break-even math, rate thresholds, and when to wait — the honest refi guide for Austin homeowners.",
       "date": "2026-04-17",
       "category": "Refinance",
-      "url": "/blog/2026-04-17-should-i-refinance-austin-tx-2026.html"
+      "url": "/blog/2026-04-17-should-i-refinance-austin-tx-2026.html",
+      "topics": [
+        "refi"
+      ],
+      "answer": "Divide the upfront cost by monthly savings to estimate break-even. Then compare remaining balances on the date you expect to sell or refinance again."
     },
     {
       "slug": "can-i-switch-lenders-after-going-under-contract-texas",
@@ -294,7 +462,12 @@
       "description": "Yes — Texas buyers can switch lenders after going under contract. Here's how the timeline works, what delays to expect, and when it's worth it.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/can-i-switch-lenders-after-going-under-contract-texas.html"
+      "url": "/blog/can-i-switch-lenders-after-going-under-contract-texas.html",
+      "topics": [
+        "offers",
+        "buying"
+      ],
+      "answer": "Yes, but the contract deadline still matters. Confirm how much work must be repeated and whether the appraisal can transfer before changing course."
     },
     {
       "slug": "how-to-compare-two-mortgage-offers",
@@ -302,7 +475,11 @@
       "description": "A step-by-step guide to comparing Loan Estimates — rates, fees, APR, and total cost — so you can see the rate and the fees together.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/how-to-compare-two-mortgage-offers.html"
+      "url": "/blog/how-to-compare-two-mortgage-offers.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Line up the same loan amount, term and lock period. Compare points, credits and origination charges separately from taxes and insurance."
     },
     {
       "slug": "apr-vs-interest-rate-what-actually-matters",
@@ -310,7 +487,11 @@
       "description": "APR includes fees, interest rate doesn't. But APR can be misleading. Here's how to use both numbers to compare mortgage offers.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/apr-vs-interest-rate-what-actually-matters.html"
+      "url": "/blog/apr-vs-interest-rate-what-actually-matters.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "The interest rate drives principal and interest payments. APR includes certain financing costs, so the two figures answer different questions."
     },
     {
       "slug": "are-mortgage-lender-fees-negotiable",
@@ -318,7 +499,11 @@
       "description": "Some mortgage fees are negotiable, others aren't. Here's which ones to push back on and how to ask without killing your deal.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/are-mortgage-lender-fees-negotiable.html"
+      "url": "/blog/are-mortgage-lender-fees-negotiable.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "You can ask for revised pricing. Compare the new fees alongside any change in rate or credit to see what the concession actually saves."
     },
     {
       "slug": "how-many-mortgage-quotes-should-i-get",
@@ -326,7 +511,11 @@
       "description": "A few written Loan Estimates beat one advertised rate. Here's how to shop efficiently without tanking your credit score.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/how-many-mortgage-quotes-should-i-get.html"
+      "url": "/blog/how-many-mortgage-quotes-should-i-get.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Get enough written quotes to compare the same structure on the same day. A quote with different points or a shorter lock can distort the comparison."
     },
     {
       "slug": "local-lender-vs-online-lender-austin-central-texas",
@@ -334,7 +523,11 @@
       "description": "Big bank rate vs. local broker service? Here's how to decide between online lenders and local mortgage brokers in the Austin market.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/local-lender-vs-online-lender-austin-central-texas.html"
+      "url": "/blog/local-lender-vs-online-lender-austin-central-texas.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Compare written costs and ask who will handle the appraisal and closing timeline. Location alone tells you little about how a difficult file will be handled."
     },
     {
       "slug": "what-delays-closing-when-you-switch-lenders",
@@ -342,7 +535,11 @@
       "description": "Switching lenders mid-transaction can add 1–3 weeks. Here's what causes delays, how to minimize them, and when it's still worth it.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/what-delays-closing-when-you-switch-lenders.html"
+      "url": "/blog/what-delays-closing-when-you-switch-lenders.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "A replacement appraisal, a new underwriting review and disclosure timing can delay closing. Identify which steps must restart before switching."
     },
     {
       "slug": "how-to-read-a-loan-estimate",
@@ -350,7 +547,11 @@
       "description": "Page-by-page breakdown of the 3-page Loan Estimate form — what each number means and which ones actually matter when comparing offers.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/how-to-read-a-loan-estimate.html"
+      "url": "/blog/how-to-read-a-loan-estimate.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Start with the loan terms and projected payment on page one. Then separate loan costs, prepaid expenses and credits on page two."
     },
     {
       "slug": "what-to-compare-besides-mortgage-rate",
@@ -358,7 +559,11 @@
       "description": "Rate isn't everything. Lender fees, closing speed, lock terms, and servicing all affect your real cost. Here's what else to compare.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/what-to-compare-besides-mortgage-rate.html"
+      "url": "/blog/what-to-compare-besides-mortgage-rate.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Compare the cash due at closing, rate lock, loan features and balance remaining when you plan to move. Each can change the cost of the offer."
     },
     {
       "slug": "is-the-lowest-rate-the-cheapest-loan",
@@ -366,7 +571,11 @@
       "description": "A lower rate with high points can cost more than a slightly higher rate with no points. Here's how to calculate the real cost.",
       "date": "2026-04-12",
       "category": "Rate Shopping",
-      "url": "/blog/is-the-lowest-rate-the-cheapest-loan.html"
+      "url": "/blog/is-the-lowest-rate-the-cheapest-loan.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "No. Paying more upfront for a lower rate only saves money if the payment savings recover the extra cost within your expected holding period."
     },
     {
       "slug": "2026-04-10-fha-loan-requirements-texas-2026",
@@ -374,7 +583,11 @@
       "description": "FHA loan minimum credit score, down payment, loan limits, and appraisal requirements for Texas buyers in 2026. NMLS #513013.",
       "date": "2026-04-10",
       "category": "Home Buying",
-      "url": "/blog/2026-04-10-fha-loan-requirements-texas-2026.html"
+      "url": "/blog/2026-04-10-fha-loan-requirements-texas-2026.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "An FHA review covers both the buyer and the home. Check county loan limits, mortgage insurance and property condition alongside credit and documented income."
     },
     {
       "slug": "2026-04-06-mortgage-document-checklist-austin-tx",
@@ -382,7 +595,11 @@
       "description": "What documents do you need for a mortgage in Austin TX? W-2s, tax returns, bank statements, and more — organized by loan type. NMLS #513013.",
       "date": "2026-04-06",
       "category": "Home Buying",
-      "url": "/blog/2026-04-06-mortgage-document-checklist-austin-tx.html"
+      "url": "/blog/2026-04-06-mortgage-document-checklist-austin-tx.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Gather records for each income source and every account supplying closing funds. Include statements that show both sides of large transfers."
     },
     {
       "slug": "2026-04-04-austin-housing-market-report-april-2026",
@@ -390,7 +607,11 @@
       "description": "Austin home prices, inventory, rates, and what the April 2026 tariff bond rally means for buyers right now. Adam Styer, NMLS #513013.",
       "date": "2026-04-04",
       "category": "Market Update",
-      "url": "/blog/2026-04-04-austin-housing-market-report-april-2026.html"
+      "url": "/blog/2026-04-04-austin-housing-market-report-april-2026.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The April snapshot compares inventory, pricing and negotiating conditions. Use the report as historical context when reviewing newer neighborhood sales."
     },
     {
       "slug": "2026-04-03-condo-mortgage-austin-tx",
@@ -398,7 +619,11 @@
       "description": "Warrantable vs. non-warrantable condos, HOA questionnaire process, FHA and VA condo approval, and how to get a condo mortgage in Austin TX.",
       "date": "2026-04-03",
       "category": "Homebuying",
-      "url": "/blog/2026-04-03-condo-mortgage-austin-tx.html"
+      "url": "/blog/2026-04-03-condo-mortgage-austin-tx.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Condo financing includes a project review. Ask early for the association’s insurance, budget and repair information so project issues surface before closing."
     },
     {
       "slug": "2026-04-02-self-employed-mortgage-austin-tx",
@@ -406,7 +631,11 @@
       "description": "What lenders look at, why tax write-offs hurt your qualifying income, and which loan programs actually work for business owners in Austin.",
       "date": "2026-04-02",
       "category": "Homebuying",
-      "url": "/blog/2026-04-02-self-employed-mortgage-austin-tx.html"
+      "url": "/blog/2026-04-02-self-employed-mortgage-austin-tx.html",
+      "topics": [
+        "self"
+      ],
+      "answer": "Start with business ownership and recent tax returns. Compare adjusted profit with current earnings before deciding whether another documentation method fits."
     },
     {
       "slug": "2026-04-01-spring-market-update",
@@ -414,7 +643,11 @@
       "description": "Austin housing market spring 2026 — pending sales up 13.9%, 10K+ active listings, median $412K. What it means if you're buying now.",
       "date": "2026-04-01",
       "category": "Market Update",
-      "url": "/blog/2026-04-01-spring-market-update.html"
+      "url": "/blog/2026-04-01-spring-market-update.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The spring update connects local listing activity with borrowing costs. A change in rates and a change in sale price affect the payment differently."
     },
     {
       "slug": "2026-04-01-how-to-choose-a-mortgage-lender-austin-tx",
@@ -422,7 +655,11 @@
       "description": "Five questions every Austin buyer should ask before choosing a mortgage lender — and why the answer matters more than the rate.",
       "date": "2026-04-01",
       "category": "Homebuying",
-      "url": "/blog/2026-04-01-how-to-choose-a-mortgage-lender-austin-tx.html"
+      "url": "/blog/2026-04-01-how-to-choose-a-mortgage-lender-austin-tx.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "Ask who reviews your income, who owns the closing timeline and what the written estimate includes. Use one purchase scenario for every comparison."
     },
     {
       "slug": "2026-03-30-why-rates-improved-today-bond-rally",
@@ -430,7 +667,11 @@
       "description": "Rates improved this morning thanks to a bond rally driven by technical factors — Fed futures correction, month-end positioning, and hedging unwinds. Not fundamentals. Here's what moved us and what to tell clients about timing.",
       "date": "2026-03-30",
       "category": "Market Update",
-      "url": "/blog/2026-03-30-why-rates-improved-today-bond-rally.html"
+      "url": "/blog/2026-03-30-why-rates-improved-today-bond-rally.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The March bond rally helped mortgage pricing. The article explains why a daily market move can show up differently across individual quotes."
     },
     {
       "slug": "2026-03-30-first-time-home-buyer-programs-austin-tx-2026",
@@ -438,7 +679,11 @@
       "description": "TSAHC grants, TDHCA down payment assistance, MCC tax credits, and how to combine programs to minimize your out-of-pocket costs in Austin in 2026.",
       "date": "2026-03-30",
       "category": "Homebuying",
-      "url": "/blog/2026-03-30-first-time-home-buyer-programs-austin-tx-2026.html"
+      "url": "/blog/2026-03-30-first-time-home-buyer-programs-austin-tx-2026.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Austin assistance options differ in eligible locations and household rules. Check repayment terms alongside the amount available at closing."
     },
     {
       "slug": "2026-03-29-va-loan-eligibility-texas",
@@ -446,7 +691,12 @@
       "description": "Service requirements, surviving spouse eligibility, the Certificate of Eligibility, and how to use your VA benefit to buy a home in Texas with no down payment.",
       "date": "2026-03-29",
       "category": "Veterans & Military",
-      "url": "/blog/2026-03-29-va-loan-eligibility-texas.html"
+      "url": "/blog/2026-03-29-va-loan-eligibility-texas.html",
+      "topics": [
+        "va",
+        "buying"
+      ],
+      "answer": "Service history helps establish VA eligibility. A Certificate of Eligibility documents entitlement, while income, credit and the property still need review."
     },
     {
       "slug": "2026-03-28-fha-vs-conventional-loan-austin-tx",
@@ -454,7 +704,11 @@
       "description": "The real-world breakdown: credit scores, down payments, mortgage insurance, and how to know which loan wins for your situation.",
       "date": "2026-03-28",
       "category": "Homebuying",
-      "url": "/blog/2026-03-28-fha-vs-conventional-loan-austin-tx.html"
+      "url": "/blog/2026-03-28-fha-vs-conventional-loan-austin-tx.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Compare mortgage insurance, cash at closing and ongoing payment under both options. Credit history and expected time in the home can shift the result."
     },
     {
       "slug": "2026-03-28-how-long-does-mortgage-pre-approval-take",
@@ -462,7 +716,11 @@
       "description": "Once your documents are in, we review them and issue a pre-approval letter, and what slows a letter down in Austin.",
       "date": "2026-03-28",
       "category": "Homebuying",
-      "url": "/blog/2026-03-28-how-long-does-mortgage-pre-approval-take.html"
+      "url": "/blog/2026-03-28-how-long-does-mortgage-pre-approval-take.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Timing depends on how quickly income, assets and credit can be reviewed. Multiple businesses or unexplained transfers can require additional records."
     },
     {
       "slug": "2026-03-27-down-payment-assistance-texas-2026",
@@ -470,7 +728,11 @@
       "description": "Texas down payment assistance programs still available in 2026 — grants, forgivable loans, and DPA options for first-time buyers in Austin and beyond.",
       "date": "2026-03-27",
       "category": "Homebuying",
-      "url": "/blog/2026-03-27-down-payment-assistance-texas-2026.html"
+      "url": "/blog/2026-03-27-down-payment-assistance-texas-2026.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Texas assistance programs use different income and location criteria. Check whether funds must be repaid when you sell or refinance."
     },
     {
       "slug": "2026-03-24-cash-out-refinance-austin-tx",
@@ -478,7 +740,11 @@
       "description": "How cash-out refinance works in Austin TX, current requirements, real costs, and when tapping your equity actually makes sense.",
       "date": "2026-03-24",
       "category": "Tips & Guides",
-      "url": "/blog/2026-03-24-cash-out-refinance-austin-tx.html"
+      "url": "/blog/2026-03-24-cash-out-refinance-austin-tx.html",
+      "topics": [
+        "refi"
+      ],
+      "answer": "A cash-out refinance replaces the existing mortgage. Compare the cost on the entire new balance against keeping the first loan and borrowing separately."
     },
     {
       "slug": "2026-03-20-austin-mortgage-rates-march-2026",
@@ -486,7 +752,11 @@
       "description": "Where Austin mortgage rates stand in March 2026, what's driving them, and how to decide whether to lock now or wait.",
       "date": "2026-03-20",
       "category": "Market Update",
-      "url": "/blog/2026-03-20-austin-mortgage-rates-march-2026.html"
+      "url": "/blog/2026-03-20-austin-mortgage-rates-march-2026.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The March update explains what moved Austin mortgage quotes that month. Compare dated examples with the same loan structure before drawing conclusions."
     },
     {
       "slug": "2026-03-18-the-ai-trap-i-walked-right-into",
@@ -494,7 +764,11 @@
       "description": "I built a full CRM with AI. Then my business started slipping. Here's what I figured out about the line between using AI as a tool and letting it replace your thinking.",
       "date": "2026-03-18",
       "category": "Market Update",
-      "url": "/blog/2026-03-18-the-ai-trap-i-walked-right-into.html"
+      "url": "/blog/2026-03-18-the-ai-trap-i-walked-right-into.html",
+      "topics": [
+        "personal"
+      ],
+      "answer": "A working AI-generated tool still needs independent checks. Building a mortgage CRM exposed the gap between producing software and understanding how it works."
     },
     {
       "slug": "2026-03-10-when-you-cant-control-it-surrender-it",
@@ -502,7 +776,11 @@
       "description": "My car got stolen at 2:47am. I wasn't stressed about the car. Here's what that taught me about financial pressure — and why it might help you too.",
       "date": "2026-03-10",
       "category": "Mindset",
-      "url": "/blog/2026-03-10-when-you-cant-control-it-surrender-it.html"
+      "url": "/blog/2026-03-10-when-you-cant-control-it-surrender-it.html",
+      "topics": [
+        "personal"
+      ],
+      "answer": "A stolen car forced a choice about which problems needed action that day. Adam shares how that experience changed his response to financial stress."
     },
     {
       "slug": "2026-03-06-oil-prices-jobs-report-rate-volatility",
@@ -510,7 +788,11 @@
       "description": "Oil prices spiked, the jobs report came in soft, and rates whipsawed. Here's what it means for your buyers this week. Austin mortgage update.",
       "date": "2026-03-06",
       "category": "Market Update",
-      "url": "/blog/2026-03-06-oil-prices-jobs-report-rate-volatility.html"
+      "url": "/blog/2026-03-06-oil-prices-jobs-report-rate-volatility.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "Oil prices and employment data can move bond yields in different directions. This March update explains why quotes changed during a volatile week."
     },
     {
       "slug": "2026-03-04-wait-for-rates",
@@ -518,7 +800,12 @@
       "description": "Most people think waiting for rates is the safe play. The math says otherwise. Here's the framework I use with every client facing this exact decision.",
       "date": "2026-03-04",
       "category": "Market Updates",
-      "url": "/resources/blog/2026-03-04-wait-for-rates.html"
+      "url": "/resources/blog/2026-03-04-wait-for-rates.html",
+      "topics": [
+        "market",
+        "buying"
+      ],
+      "answer": "Waiting helps only if future savings exceed the cost of waiting. Compare rent, likely purchase price and the payment you can comfortably carry today."
     },
     {
       "slug": "2026-03-04-wait-for-rates-realtor",
@@ -526,15 +813,23 @@
       "description": "The single biggest friction point in the move-up market. Here's the framework that turns fence-sitters into closings, plus an AI Playbook to save you time.",
       "date": "2026-03-04",
       "category": "Market Intel",
-      "url": "/resources/blog/2026-03-04-wait-for-rates-realtor.html"
+      "url": "/resources/blog/2026-03-04-wait-for-rates-realtor.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "Show buyers what changes if both prices and rates move. Comparing two purchase dates makes the tradeoff clearer than predicting a single future rate."
     },
     {
       "slug": "2026-02-27-ai-for-realtors-rates-drop-below-6",
-      "title": "AI Tools & Rate Cuts Below 6% for Austin Realtors",
-      "description": "Mortgage rates dropped below 6%. Plus: how AI automation is changing realtor workflows. Read what's happening this week in Austin.",
+      "title": "AI Tools & Mortgage Market Updates for Austin Realtors",
+      "description": "The February briefing pairs a dated mortgage market update with examples of how real estate agents can use AI for routine work.",
       "date": "2026-02-27",
       "category": "Tech & Tools",
-      "url": "/realtor-updates/2026-02-27-ai-for-realtors-rates-drop-below-6.html"
+      "url": "/realtor-updates/2026-02-27-ai-for-realtors-rates-drop-below-6.html",
+      "topics": [
+        "market"
+      ],
+      "answer": "The February briefing pairs a dated mortgage market update with examples of how real estate agents can use AI for routine work."
     },
     {
       "slug": "mortgage-broker-vs-bank",
@@ -542,7 +837,11 @@
       "description": "Should you use a mortgage broker or go directly to a bank? Honest comparison of rates, options, service, and closing speed.",
       "date": "2026-02-26",
       "category": "Tips & Guides",
-      "url": "/mortgage-broker-vs-bank.html"
+      "url": "/mortgage-broker-vs-bank.html",
+      "topics": [
+        "offers"
+      ],
+      "answer": "A bank offers its own loan menu. A mortgage broker can compare options from multiple capital partners. Ask for written terms on the same scenario."
     },
     {
       "slug": "how-much-house-can-i-afford-austin",
@@ -550,7 +849,11 @@
       "description": "Calculate your real home buying budget with Austin-specific costs, taxes, and practical budgeting tips from a local mortgage expert.",
       "date": "2026-02-25",
       "category": "Homebuying",
-      "url": "/how-much-house-can-i-afford-austin.html"
+      "url": "/how-much-house-can-i-afford-austin.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Start with a comfortable total housing payment. Subtract estimated taxes, insurance and association dues before converting the rest into a purchase budget."
     },
     {
       "slug": "austin-down-payment-assistance",
@@ -558,7 +861,11 @@
       "description": "Grants, forgivable loans, and DPA options for first-time home buyers in Travis County, Williamson County, and beyond.",
       "date": "2026-02-25",
       "category": "Homebuying",
-      "url": "/resources/detailed-guides/austin-down-payment-assistance.html"
+      "url": "/resources/detailed-guides/austin-down-payment-assistance.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "The property address and household income help narrow Austin assistance options. Check program availability and repayment conditions before counting funds toward closing."
     },
     {
       "slug": "mortgage-pre-approval-austin",
@@ -566,7 +873,11 @@
       "description": "Why pre-qualification is essential in Austin's market, what documents you need, and how to get started fast.",
       "date": "2026-02-25",
       "category": "Homebuying",
-      "url": "/mortgage-pre-approval-austin.html"
+      "url": "/mortgage-pre-approval-austin.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Pre-qualification gives you an initial budget based on your finances. Ask which records have been reviewed and what remains before making an offer."
     },
     {
       "slug": "closing-costs-texas",
@@ -574,7 +885,12 @@
       "description": "Complete breakdown of buyer and seller closing costs in Texas with real numbers and strategies to reduce fees.",
       "date": "2026-02-25",
       "category": "Tips & Guides",
-      "url": "/resources/detailed-guides/closing-costs-texas.html"
+      "url": "/resources/detailed-guides/closing-costs-texas.html",
+      "topics": [
+        "buying",
+        "offers"
+      ],
+      "answer": "Closing cash includes more than loan fees. Separate title costs, prepaid insurance, taxes and escrow deposits from the money going toward your purchase."
     },
     {
       "slug": "fixed-vs-adjustable",
@@ -582,7 +898,12 @@
       "description": "Understanding the key differences between fixed-rate and adjustable-rate mortgages is worth the twenty minutes.",
       "date": "2026-02-19",
       "category": "Tips & Guides",
-      "url": "/resources/detailed-guides/fixed-vs-adjustable.html"
+      "url": "/resources/detailed-guides/fixed-vs-adjustable.html",
+      "topics": [
+        "buying",
+        "offers"
+      ],
+      "answer": "A fixed rate keeps the interest rate steady. For an adjustable loan, compare the first reset date, adjustment limits and possible payment changes."
     },
     {
       "slug": "improve-credit-score",
@@ -590,7 +911,11 @@
       "description": "Your credit score directly impacts your mortgage rate and buying power. Discover proven strategies to strengthen your score.",
       "date": "2026-02-19",
       "category": "Tips & Guides",
-      "url": "/resources/detailed-guides/improve-credit-score.html"
+      "url": "/resources/detailed-guides/improve-credit-score.html",
+      "topics": [
+        "buying"
+      ],
+      "answer": "Check the report for errors, pay on time and review reported card balances before applying. Document disputed items and avoid unnecessary new accounts."
     }
   ]
 }
