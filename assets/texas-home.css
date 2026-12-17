@@ -386,20 +386,33 @@
  #tx-home .tx-regions strong{flex-basis:100%;text-align:center}
 }
 
-/* Desktop program directory. Keep the pointer path continuous from link to panel. */
+/* One hero action. The compact header keeps click-to-call. */
+#tx-home header nav .tx-bar .tx-call {display:inline-flex!important;min-height:40px;min-width:40px}
+#tx-home #tx-adam .tx-apply-link {margin:14px 0 0!important;font:400 15px/1.55 var(--sans)!important;color:var(--ink)!important}
+#tx-home .tx-apply-link a,#tx-home .tx-faq-contact a {color:#274d65!important;text-decoration:underline!important;text-underline-offset:3px}
+#tx-home .tx-faq-contact {margin:12px 0 22px!important}
+@media(max-width:1099px){
+  #tx-home header nav .tx-bar .tx-call {background:#f7f0e5!important;color:#101e2e!important}
+  #tx-home header nav .tx-call svg {width:20px}
+}
+/* Keep the pointer path continuous between trigger and menu. */
 #tx-home .tx-programs { position:relative }
 #tx-home .tx-programs > a::after { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); margin:-3px 0 0 7px }
 #tx-home .tx-program-panel { display:none }
 @media(min-width:1100px){
   #tx-home .tx-program-panel:not([hidden]) {
-    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:22px;
-    position:absolute; top:100%; left:-28px; z-index:10; width:min(760px,68vw);
+    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:clamp(18px,2vw,34px);
+    position:absolute; top:100%; left:-32px; z-index:10; width:min(940px,70vw);
     max-height:calc(100dvh - var(--top) - 12px); overflow:auto;
-    padding:22px 26px 8px; background:#fff; border-radius:16px;
-    box-shadow:0 12px 36px #101e2e30; font:500 15px/1.35 var(--sans);
+    padding:28px clamp(22px,2vw,34px) 0; background:#0b151e; border:1px solid #32404a;
+    border-top:2px solid #ac8b50; border-radius:14px;
+    box-shadow:0 18px 42px #06111d55; font:400 clamp(14px,1.1vw,17px)/1.35 var(--sans);
   }
-  #tx-home .tx-program-panel span { display:block; color:#78602a; font:bold 18px Georgia,serif; margin-bottom:6px }
-  #tx-home .tx-program-panel a + span { margin-top:14px }
-  #tx-home header .tx-bar .tx-program-panel a { display:flex!important; justify-content:start; white-space:normal; min-height:35px; padding:5px 0 }
-  #tx-home .tx-all-programs { grid-column:1/-1; margin-top:14px; border-top:1px solid #ddd5c6; font-weight:bold!important }
+  #tx-home .tx-program-panel span {display:block;color:#c6a66e;font:700 .88em/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #514735;padding-bottom:8px;margin-bottom:9px}
+  #tx-home .tx-program-panel a + span {margin-top:18px}
+  #tx-home header .tx-bar .tx-program-panel a {display:flex!important;justify-content:start;white-space:normal;min-height:clamp(36px,4.9vh,46px);padding:7px .8em;color:#f7f8f8!important;border-radius:6px}
+  #tx-home header .tx-bar .tx-program-panel a:is(:hover,:focus-visible) {background:#1d2b37!important;color:#ffdf9b!important;text-decoration:none!important}
+  #tx-home .tx-program-footer {grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:12px 0;border-top:1px solid #34414b;color:#b2bbc0}
+  #tx-home .tx-program-footer small {font-size:.9em}
+  #tx-home header .tx-bar .tx-program-footer a {font-weight:600!important}
 }
