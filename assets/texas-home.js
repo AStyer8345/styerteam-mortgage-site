@@ -12,6 +12,8 @@
   }
   const menu = document.querySelector('#tx-home .mobile-menu-toggle');
   const directory = document.getElementById('tx-directory');
+  const programsLink = directory?.querySelector?.(':scope > li > a[href="/products.html"]');
+  if (programsLink) programsLink.textContent = "Loan Programs";
   const inquiry = document.getElementById('form-homepage-contact');
   // Send one value on both capture paths, based only on the visible checkbox.
   inquiry.addEventListener('formdata', event => {
