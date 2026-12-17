@@ -14,6 +14,55 @@
   const directory = document.getElementById('tx-directory');
   const programsLink = directory?.querySelector?.(':scope > li > a[href="/products.html"]');
   if (programsLink) programsLink.textContent = "Loan Programs";
+  // Build both menus from the same list of program links.
+  const programs = document.querySelector('.tx-bar .tx-programs');
+  const source = directory?.querySelector?.('.nav-mega-grid');
+  if (programs && source) {
+    const trigger = programs.querySelector('a');
+    const panel = document.createElement('div');
+    panel.className = 'tx-program-panel';
+    panel.id = 'tx-program-panel';
+    panel.hidden = true;
+    for (const col of source.children) {
+      const group = document.createElement('div');
+      for (const item of col.querySelectorAll('.nav-mega-title, a')) {
+        const copy = item.cloneNode(true);
+        copy.removeAttribute('class');
+        copy.removeAttribute('style');
+        group.append(copy);
+      }
+      panel.append(group);
+    }
+    panel.append(directory.querySelector('.nav-mega-all').cloneNode(true));
+    panel.lastChild.className = 'tx-all-programs';
+    programs.append(panel);
+    trigger.setAttribute('aria-controls', panel.id);
+    function expand(open) {
+      panel.hidden = !open;
+      trigger.setAttribute('aria-expanded', String(open));
+    }
+    expand(false);
+    programs.addEventListener('pointerenter', e => {
+      if (e.pointerType === 'mouse') expand(true);
+    });
+    programs.addEventListener('pointerleave', () => {
+      if (!programs.matches(':focus-within')) expand(false);
+    });
+    programs.addEventListener('focusin', () => expand(true));
+    programs.addEventListener('focusout', e => {
+      if (!programs.contains(e.relatedTarget)) expand(false);
+    });
+    programs.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        trigger.focus();
+        expand(false);
+      } else if (e.key === 'ArrowDown' && e.target === trigger) {
+        e.preventDefault();
+        expand(true);
+        panel.querySelector('a').focus();
+      }
+    });
+  }
   const inquiry = document.getElementById('form-homepage-contact');
   // Send one value on both capture paths, based only on the visible checkbox.
   inquiry.addEventListener('formdata', event => {

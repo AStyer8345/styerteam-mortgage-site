@@ -264,6 +264,26 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 }
 </script>
 <link href="/local-buying-guide.css" rel="stylesheet"/>
+<style>
+#main .u-hero { padding-block:clamp(28px,4vw,54px)!important; min-height:0!important }
+#main :is(#borrower-situations,#program-directory) { padding-block:36px!important }
+#main :is(#borrower-situations,#program-directory) .u-section-header { margin-bottom:24px!important }
+#borrower-situations .program-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:12px; max-width:1120px; margin:auto }
+#borrower-situations .program-choice { background:white; border:1px solid #dbd8cf; border-radius:12px; margin:0; padding:0; color:#101e2e }
+#borrower-situations .program-choice:is([open],:hover) { border-color:#a0874c }
+#borrower-situations summary { list-style:none; position:relative; padding:18px 60px 18px 22px; cursor:pointer }
+#borrower-situations summary::-webkit-details-marker { display:none }
+#borrower-situations summary::after { content:"+"; position:absolute; right:18px; top:50%; transform:translateY(-50%); text-align:center; font:400 23px/32px Inter,sans-serif; width:32px; background:#f6f1e6; border-radius:50% }
+#borrower-situations [open] summary::after { content:"−"; background:#ffcd59 }
+#borrower-situations summary h3 { font:600 clamp(19px,1.6vw,23px)/1.2 'Source Serif 4',Georgia,serif!important; margin:0 0 5px!important; color:#101e2e!important }
+#borrower-situations summary span { display:block; font:400 15px/1.45 Inter,sans-serif; color:#455766 }
+#borrower-situations details > div { padding:0 22px 16px }
+#borrower-situations details p { margin:0 0 6px!important; font-size:16px!important }
+#borrower-situations .program-links { list-style:none; margin:12px 0 0; padding:0 }
+#borrower-situations .program-links li { margin:0; padding:0; border-top:1px solid #eee9df }
+#borrower-situations .program-links a { display:block; padding:10px 0; color:#214864!important; font-weight:600 }
+@media(max-width:800px){ #borrower-situations .program-choices { grid-template-columns:1fr } }
+</style>
 </head>
 <body class="premium-interior advisory-site private-wealth-editorial simple">
 <!-- Google Tag Manager (noscript) -->
@@ -397,16 +417,41 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <div class="u-section-header" style="text-align: center; margin-bottom: 40px;">
 <p class="u-eyebrow">Find Your Starting Point</p>
 <h2 style="font-family: var(--pwe-serif); font-size: clamp(26px, 3vw, 36px); color: var(--pwe-obsidian); margin: 0 0 12px;">Which Situation Sounds Like Yours?</h2>
-<p style="font-size: 16.5px; color: var(--pwe-slate); max-width: 720px; margin: 0 auto; line-height: 1.6;">Browse tailored mortgage solutions organized around your life, income structure, and property goals.</p>
+<p style="font-size: 16.5px; color: var(--pwe-slate); max-width: 720px; margin: 0 auto; line-height: 1.6;">Choose a situation to see the loan options and guides that go with it.</p>
 </div>
-<div class="u-grid-4 simple-flip-grid situation-flip-grid">
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Business owners · 1099s</span><h3>Self-Employed &amp; Alternative Income</h3><p class="situation-flip-teaser">Qualify on real cash flow instead of net taxable profit.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Compare 12–24 month bank statements, 1099s, and P&amp;L loans without amending tax returns.</p><ul class="situation-flip-links"><li><a href="/self-employed-mortgage-austin.html">Self-Employed Mortgages Overview →</a></li><li><a href="/bank-statement-loans.html">Bank Statement Loans →</a></li><li><a href="/1099-only-mortgage-texas.html">1099 Mortgages →</a></li><div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Cash from your equity</span><h3>Home Equity Loans (HELOAN)</h3><p class="situation-flip-teaser">Take cash out of your home without touching your first mortgage.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Texas Section 50(a)(6) rules apply.</p><ul class="situation-flip-links"><li><a href="/home-equity-loans-texas.html">Texas Home Equity Loans →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Rental portfolios · Texas DSCR</span><h3>Investment Property &amp; DSCR</h3><p class="situation-flip-teaser">Qualify based on rental property cash flow with zero personal income verification.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Texas DSCR lending through Go Rascal Inc.</p><ul class="situation-flip-links"><li><a href="/investor-loans.html">Investor Property Financing →</a></li><li><a href="/dscr-loans-texas.html">DSCR Investor Loans →</a></li><li><a href="/dscr-calculator.html">DSCR Calculator →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Above conforming loan limits</span><h3>Jumbo Mortgages</h3><p class="situation-flip-teaser">Explore loans above conforming limits and compare ways to document income or assets.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Structure loans using public tech RSUs, asset utilization, or 10% down to $1.5M with no PMI.</p><ul class="situation-flip-links"><li><a href="/loans/jumbo.html">Jumbo Loans Austin →</a></li><li><a href="/asset-depletion-mortgage-texas.html#complex-assets">High-Net-Worth Mortgages →</a></li><li><a href="/asset-depletion-mortgage-texas.html">Asset Utilization →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Moving up · Equity transition</span><h3>Buy Before You Sell</h3><p class="situation-flip-teaser">Make a non-contingent cash-like offer on your next home before selling your current one.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Avoid double moves, temporary rentals, and contingent offer rejections.</p><ul class="situation-flip-links"><li><a href="/buy-before-you-sell-austin.html">Buy Before You Sell Strategy →</a></li><li><a href="/contact.html">Submit Your Move Scenario →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Rate optimization · Cash-out</span><h3>Refinance</h3><p class="situation-flip-teaser">Lower the rate, change the term, or pull cash out with a new first mortgage.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>Older homeowners can compare a reverse mortgage.</p><ul class="situation-flip-links"><li><a href="/loans/refinance.html">Refinance Options →</a></li><li><a href="/reverse-mortgage-texas.html">Reverse Mortgages →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">First-time &amp; move-up buyers</span><h3>Home Buying &amp; Pre-Qualification</h3><p class="situation-flip-teaser">Conventional, FHA, and VA loans, with down payments from 3% to 5%.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><p>My team and I send the conditions list before you write the offer.</p><ul class="situation-flip-links"><li><a href="/first-time-home-buyer.html">First-Time Homebuyer Guide →</a></li><li><a href="/loans/conventional.html">Conventional Loans →</a></li><li><a href="/loans/fha.html">FHA →</a></li><li><a href="/loans/va.html">VA Loans →</a></li></ul></div></div></div>
-<div class="u-card simple-flip situation-flip" tabindex="0"><div class="simple-flip-inner"><div class="simple-flip-front"><span class="situation-flip-label">Land · Custom builds</span><h3>Construction Loans</h3><p class="situation-flip-teaser">One-Time Close (OTC) construction financing combining land purchase, construction, and permanent mortgage into a single closing with one set of fees.</p><span aria-hidden="true" class="simple-flip-hint">See options</span></div><div class="simple-flip-back"><ul class="situation-flip-links"><li><a href="/one-time-close-construction-loan-texas.html">Construction Loans →</a></li><li><a href="/one-time-close-construction-loan-texas.html">One-Time Close Texas →</a></li><li><a href="/construction-loan-scenario-review.html">Review Build Project →</a></li></ul></div></div></div>
+<div class="program-choices">
+<details class="program-choice">
+<summary><h3>Self-Employed &amp; Alternative Income</h3><span>I own a business or earn 1099 income.</span></summary>
+<div><p>If write-offs reduce your taxable income, compare ways to document business cash flow.</p><p>Start with bank statements, 1099 forms or a profit and loss statement.</p><ul class="program-links"><li><a href="/self-employed-mortgage-austin.html">Self-Employed Mortgages Overview →</a></li><li><a href="/bank-statement-loans.html">Bank Statement Loans →</a></li><li><a href="/1099-only-mortgage-texas.html">1099 Mortgages →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Home Equity Loans (HELOAN)</h3><span>I want to keep my first mortgage.</span></summary>
+<div><p>Take cash out of your home without touching your first mortgage.</p><p>Texas Section 50(a)(6) rules apply.</p><ul class="program-links"><li><a href="/home-equity-loans-texas.html">Texas Home Equity Loans →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Investment Property &amp; DSCR</h3><span>I’m buying or refinancing a rental.</span></summary>
+<div><p>Compare the rent with the property’s monthly housing costs using the DSCR calculator.</p><p>Texas DSCR lending through Go Rascal Inc.</p><ul class="program-links"><li><a href="/investor-loans.html">Investor Property Financing →</a></li><li><a href="/dscr-loans-texas.html">DSCR Investor Loans →</a></li><li><a href="/dscr-calculator.html">DSCR Calculator →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Jumbo Mortgages</h3><span>I need to borrow above the conforming limit.</span></summary>
+<div><p>Explore loans above conforming limits and compare ways to document income or assets.</p><p>If your compensation includes restricted stock, bring your vesting schedule.</p><ul class="program-links"><li><a href="/loans/jumbo.html">Jumbo Loans Austin →</a></li><li><a href="/asset-depletion-mortgage-texas.html#complex-assets">High-Net-Worth Mortgages →</a></li><li><a href="/asset-depletion-mortgage-texas.html">Asset Utilization →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Buy Before You Sell</h3><span>I found my next home before selling mine.</span></summary>
+<div><p>Make a non-contingent cash-like offer on your next home before selling your current one.</p><p>Avoid double moves, temporary rentals, and contingent offer rejections.</p><ul class="program-links"><li><a href="/buy-before-you-sell-austin.html">Buy Before You Sell Strategy →</a></li><li><a href="/contact.html">Submit Your Move Scenario →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Refinance</h3><span>I want to change my rate or loan term.</span></summary>
+<div><p>Lower the rate, change the term, or pull cash out with a new first mortgage.</p><p>Older homeowners can compare a reverse mortgage.</p><ul class="program-links"><li><a href="/loans/refinance.html">Refinance Options →</a></li><li><a href="/reverse-mortgage-texas.html">Reverse Mortgages →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Home Buying &amp; Pre-Qualification</h3><span>I’m getting ready to make an offer.</span></summary>
+<div><p>Compare conventional, FHA and VA options before choosing a down payment.</p><p>My team and I send the conditions list before you write the offer.</p><ul class="program-links"><li><a href="/first-time-home-buyer.html">First-Time Homebuyer Guide →</a></li><li><a href="/loans/conventional.html">Conventional Loans →</a></li><li><a href="/loans/fha.html">FHA →</a></li><li><a href="/loans/va.html">VA Loans →</a></li></ul></div>
+</details>
+<details class="program-choice">
+<summary><h3>Construction Loans</h3><span>I’m buying land or building a home.</span></summary>
+<div><p>Explore a single closing for the land purchase, construction and permanent mortgage.</p><ul class="program-links"><li><a href="/one-time-close-construction-loan-texas.html">Construction Loans →</a></li><li><a href="/one-time-close-construction-loan-texas.html">One-Time Close Texas →</a></li><li><a href="/construction-loan-scenario-review.html">Review Build Project →</a></li></ul></div>
+</details>
 </div>
 </div>
 </section>
