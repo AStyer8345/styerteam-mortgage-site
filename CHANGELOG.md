@@ -1,3 +1,15 @@
+## 2026-12-17 — Direct answers and specialty-first homepage (preview, awaiting Adam's approval)
+
+- Adam's direction after the December 17 QA audit: bring the specialty back to the homepage and stop answering questions with "underwriting can review" or "the program."
+- Homepage: restored the H1 "Your Income Is Complicated. Getting a Mortgage Doesn't Have to Be." in the current design, with a subhead, title and description that name self-employed, 1099, investor, bank statement, DSCR and asset utilization and still welcome W-2, FHA, VA and first-time buyers. FAQs now follow the borrower types: self-employed, rental (replaces "What is a DSCR loan?"), assets, buy before you sell (new), conventional/FHA/VA, and how to start. All internal links kept; one added to the buy-before-you-sell page.
+- DSCR requirements guide: restored direct answers with the ranges Adam confirmed (usually 660 to 680, 620 with more equity; up to 75% on cash-out; 1.0 ratio).
+- Self-employed income guide and bank statement guide: restored direct first answers (Form 1084 / Form 91, two-year average, 12 or 24 months). Bank statement credit answer now states 680, confirmed by Adam.
+- Loan Programs page: three FAQ answers rewritten to lead with the loan instead of underwriting.
+- Six specialty "Want to get into the weeds?" buttons now say what the reader gets instead of "Explore the underwriting guide."
+- COPY-RULES.md section 3 and the hand-back checklist now ban deflecting to underwriting or "the program." Seventeen older answers on 15 pages still match that pattern and need review; the audit script does not enforce it yet.
+- content-baseline.json refreshed for the two removals Adam approved (previous homepage H1, "What is a DSCR loan?" question).
+- Checks: `CONTEXT=deploy-preview npm run build` passed, including copy, content, schema, navigation, design and homepage audits. `node --test tests/*.test.js`: 35 failing before and after, same set. Browser suite not run locally.
+
 ## 2026-12-17 — Shared site navigation
 
 - Applied the approved homepage header to all 152 standard pages during packaging. Shared desktop and mobile navigation now use the complete mortgage menu, including all five headings, dividers and footer. Kept the confirmation, saved analysis and Google verification documents separate.

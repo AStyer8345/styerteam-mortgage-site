@@ -40,6 +40,7 @@ Every sentence has to tell the reader something they can use. Delete or replace 
 
 - Hedge stacks: "may," "might," "generally," "typically," "subject to," "depending on," "eligibility varies," piled two or more into one answer.
 - Non-answers: "It depends on the program and lender review." Say *what* it depends on and what the usual answer is.
+- **Deflecting to underwriting or "the program" (banned by Adam, December 17, 2026).** Never answer a borrower's question with "underwriting can review…", "underwriting reviews…", "underwriting checks…", "the minimum comes from the program", "the qualifying threshold comes from the program" or "check the program's requirements." Those describe a process and answer nothing. Make the loan or the borrower the subject and give the number: "A bank statement loan uses 12 or 24 months of deposits." "Usually 660 to 680, and 620 works with more equity." "You'll need your operating agreement, articles and EIN." Section 2 still applies: don't write "I can qualify you" or "I count." The fix is a direct fact, not a claim that Adam decides.
 - Filler: "navigate," "leverage," "seamless," "tailored solutions," "unlock," "journey."
 
 Keep a caveat only when it's legally required or it changes the reader's decision. Then say it once, plainly.
@@ -97,6 +98,7 @@ Use PAS for heroes, section intros and CTAs. Not for FAQs.
 - [ ] Zero banned phrases from section 2. Run `npm run audit:copy`.
 - [ ] Guidelines set the terms, underwriting applies them, and the loan officer helps explain and document the file. The copy audit flags common violations in new wording. Never add exemptions to `scripts/legacy-decision-copy.json`. Retire its entries as those existing pages are revised.
 - [ ] Every FAQ answer opens with the direct answer.
+- [ ] No answer hides behind "underwriting reviews" or "the program." If a number exists, it is in the answer.
 - [ ] Natural language, short sentences, no filler.
 - [ ] No content, headings, URLs or links lost.
 - [ ] No guarantees, no new trigger terms, no performance claims.
