@@ -74,3 +74,42 @@ test('an internal check label on a landing page is not kept for the visit', () =
   landing('?utm_source=migration-test', session);
   assert.equal(session['styer:session-touch:v1'], undefined);
 });
+
+// An untagged arrival from an outside site keeps that source for the visit.
+function landingFrom(referrer, session, file = 'analytics.js') {
+  const window = {
+    location: { href: 'https://styerteam.com/blog/post.html', search: '', origin: 'https://styerteam.com', pathname: '/blog/post.html', hostname: 'styerteam.com' },
+    localStorage: store({}), sessionStorage: store(session), dataLayer: [],
+  };
+  const document = { referrer, readyState: file === 'analytics.js' ? 'loading' : 'complete', addEventListener() {}, querySelectorAll: () => [], dispatchEvent() {} };
+  vm.runInNewContext(fs.readFileSync(file, 'utf8'), { window, document, URL, URLSearchParams, Date, JSON, CustomEvent: function () {} });
+}
+
+function formPage(referrer, session) {
+  const inputs = { source: { value: '' }, utm_source: { value: '' } };
+  const window = {
+    location: { href: 'https://styerteam.com/contact.html', search: '', origin: 'https://styerteam.com', pathname: '/contact.html', hostname: 'styerteam.com' },
+    localStorage: store({}), sessionStorage: store(session),
+  };
+  const document = {
+    referrer, readyState: 'complete', dispatchEvent() {},
+    querySelectorAll: selector => { const name = selector.match(/name="([^"]+)"/)?.[1]; return inputs[name] ? [inputs[name]] : []; },
+  };
+  vm.runInNewContext(script, { window, document, URL, URLSearchParams, Date, JSON, CustomEvent: function () {} });
+  return inputs;
+}
+
+for (const file of ['analytics.js', 'assets/utm.js']) {
+  test('a Google arrival is still google on the next page (' + file + ')', () => {
+    const session = {};
+    landingFrom('https://www.google.com/', session, file);
+    const fields = formPage('https://styerteam.com/blog/post.html', session);
+    assert.equal(fields.source.value, 'google');
+    assert.equal(fields.utm_source.value, '');
+  });
+}
+
+test('a visit that starts on this site with no tag stays site_navigation or direct', () => {
+  const fields = formPage('https://styerteam.com/blog/post.html', {});
+  assert.equal(fields.source.value, 'site_navigation');
+});

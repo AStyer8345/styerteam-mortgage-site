@@ -100,6 +100,7 @@
   // Most pages load this file but not assets/utm.js. Save this visit's campaign
   // tags here so a form on a later page can still report them.
   function recordSessionTouch() {
+    var storage = getStorage('sessionStorage');
     var params = new URLSearchParams(window.location.search);
     var touch = {};
     var tagged = false;
@@ -107,8 +108,16 @@
       touch[name] = (params.get(name) || '').trim().slice(0, 200);
       if (touch[name]) tagged = true;
     });
-    if (!tagged || TEST_SOURCE.test(touch.utm_source)) return;
-    safeWrite(getStorage('sessionStorage'), SESSION_TOUCH_KEY, touch);
+    var arrival = (params.get('source') || '').trim().slice(0, 200);
+    if (TEST_SOURCE.test(touch.utm_source) || TEST_SOURCE.test(arrival)) return;
+    var saved = safeRead(storage, SESSION_TOUCH_KEY);
+    // How this visit arrived: a tagged link, or the outside site it came from.
+    arrival = arrival || touch.utm_source;
+    var from = sourceFromReferrer(document.referrer);
+    if (!arrival && !saved && from !== 'site_navigation') arrival = from;
+    if (!tagged && (saved || !arrival)) return;
+    touch.source = arrival;
+    safeWrite(storage, SESSION_TOUCH_KEY, touch);
   }
 
   function rememberQualificationCta(link) {

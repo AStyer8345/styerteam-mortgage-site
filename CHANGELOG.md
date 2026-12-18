@@ -1,5 +1,6 @@
 ## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (preview, awaiting Adam's approval)
 
+- The visit's arrival source (Google, ChatGPT, a tagged link) is now recorded once per visit, so a form on a second page reports it instead of `site_navigation`.
 - Campaign tags are now saved for the visit on every page (analytics.js), so a tagged visit that lands on a blog or guide page still reports its campaign on a later form. Homepage loader versions for analytics.js and utm.js bumped so returning visitors get the update.
 - Desktop header: Calculators, Resources and About Adam open dropdown menus again at 1100px and wider. assets/site-navigation.js builds each panel from the same directory links the mobile menu uses; Resources carries the partner pages (Realtors, CPAs, Financial Advisors, case studies) and Borrower Stories. No header markup changed.
 - Lead source: assets/utm.js no longer copies an older visit's campaign tags into today's `utm_*` and `source` fields. Tags from the landing URL carry for the browser session only; first touch stays in `first_touch_*`. Internal check labels (migration-test, internal_verification, qa, test, local-check) are never stored or submitted. script.js hero-quote and quick-contact payloads follow the same rule.

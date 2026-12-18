@@ -150,12 +150,19 @@
     });
     if (TEST_SOURCE.test(current.utm_source || '')) { current = {}; tagged = false; }
     try {
-      if (tagged) {
+      var saved = storage ? JSON.parse(storage.getItem(SESSION_KEY) || 'null') : null;
+      if (!saved || typeof saved !== 'object') saved = null;
+      // How this visit arrived: a tagged link, or the outside site it came from.
+      // Recorded once, so a later page on this site cannot relabel it site_navigation.
+      var arrival = getParam('source') || current.utm_source || '';
+      var from = referrerSource(document.referrer);
+      if (!arrival && !saved && from !== 'site_navigation') arrival = from;
+      if (tagged || (arrival && !saved)) {
+        current.source = arrival;
         if (storage) storage.setItem(SESSION_KEY, JSON.stringify(current));
         return current;
       }
-      var saved = storage ? JSON.parse(storage.getItem(SESSION_KEY) || 'null') : null;
-      return saved && typeof saved === 'object' ? saved : {};
+      return saved || {};
     } catch (_) {
       return tagged ? current : {};
     }
@@ -195,7 +202,7 @@
     var lastCta = readLastCta();
     var intent = getParam('intent') || cleanText(lastCta && lastCta.intent, 100);
     var entryReferrer = cleanUrl(document.referrer);
-    var source = getParam('source') || cleanText(lastCta && lastCta.source, 300) || getParam('utm_source') || cleanText(sessionTouch.utm_source, 200) || referrerSource(document.referrer);
+    var source = getParam('source') || cleanText(lastCta && lastCta.source, 300) || getParam('utm_source') || cleanText(sessionTouch.utm_source, 200) || cleanText(sessionTouch.source, 200) || referrerSource(document.referrer);
     // `source` is a campaign label such as `homepage_hero`, not a URL. Keep it
     // out of cta_source_page so reports never invent paths like
     // /homepage_hero when the CTA click record is unavailable.
