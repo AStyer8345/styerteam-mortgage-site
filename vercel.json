@@ -201,6 +201,41 @@
       "statusCode": 301
     },
     {
+      "source": "/guaranteed-backup-contract-texas",
+      "destination": "https://styerteam.com/guaranteed-backup-contract-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dallas-fort-worth-mortgages",
+      "destination": "https://styerteam.com/dallas-fort-worth-mortgages.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/houston-mortgages",
+      "destination": "https://styerteam.com/houston-mortgages.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-antonio-mortgages",
+      "destination": "https://styerteam.com/san-antonio-mortgages.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/asset-utilization-income-calculation-texas",
+      "destination": "https://styerteam.com/blog/asset-utilization-income-calculation-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/1099-mortgage-income-by-payer-texas",
+      "destination": "https://styerteam.com/blog/1099-mortgage-income-by-payer-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/profit-and-loss-mortgage-deposit-review-texas",
+      "destination": "https://styerteam.com/blog/profit-and-loss-mortgage-deposit-review-texas.html",
+      "statusCode": 301
+    },
+    {
       "source": "/about",
       "destination": "https://styerteam.com/about.html",
       "statusCode": 301
@@ -1396,21 +1431,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/asset-utilization-income-calculation-texas",
-      "destination": "https://styerteam.com/blog/asset-utilization-income-calculation-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/1099-mortgage-income-by-payer-texas",
-      "destination": "https://styerteam.com/blog/1099-mortgage-income-by-payer-texas.html",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/profit-and-loss-mortgage-deposit-review-texas",
-      "destination": "https://styerteam.com/blog/profit-and-loss-mortgage-deposit-review-texas.html",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/bank-statement-cash-out-refinance-texas-barndominium",
       "destination": "https://styerteam.com/blog/bank-statement-cash-out-refinance-texas-barndominium.html",
       "statusCode": 301
@@ -2437,22 +2457,22 @@
     },
     {
       "source": "/dallas-mortgage-lender.html",
-      "destination": "https://styerteam.com/products.html#dallas",
+      "destination": "https://styerteam.com/dallas-fort-worth-mortgages.html",
       "statusCode": 301
     },
     {
       "source": "/dallas-mortgage-lender",
-      "destination": "https://styerteam.com/products.html#dallas",
+      "destination": "https://styerteam.com/dallas-fort-worth-mortgages.html",
       "statusCode": 301
     },
     {
       "source": "/san-antonio-mortgage-lender.html",
-      "destination": "https://styerteam.com/products.html#san-antonio",
+      "destination": "https://styerteam.com/san-antonio-mortgages.html",
       "statusCode": 301
     },
     {
       "source": "/san-antonio-mortgage-lender",
-      "destination": "https://styerteam.com/products.html#san-antonio",
+      "destination": "https://styerteam.com/san-antonio-mortgages.html",
       "statusCode": 301
     },
     {

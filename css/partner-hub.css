@@ -165,3 +165,6 @@
 #main.rp #roles{padding-top:26px}
 #main.rp .grid{margin-top:16px}
 }
+
+/* Profession choice in the question form matches the other fields. */
+#main.rp #ask select{display:block;border:1px solid #adbdc5;border-radius:4px;font:16px Inter,Arial,sans-serif;min-height:44px;padding:9px;width:100%;margin-top:4px;background:#fff;color:inherit}

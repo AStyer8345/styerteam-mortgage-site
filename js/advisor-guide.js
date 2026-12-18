@@ -13,6 +13,9 @@
       el('a-callback').style.display=needed?'':'none';
       phone.disabled=!needed;
       phone.required=needed;
+      // A phone or text follow-up needs the same contact consent as every other form.
+      const consent=el('a-consent');
+      if(consent){el('a-consent-row').style.display=needed?'':'none';consent.required=needed;consent.disabled=!needed;if(!needed)consent.checked=false;}
       const number=phone.value.trim();
       const valid=/^\+?[0-9(). \-]+$/.test(number) && /^1?\d{10}$/.test(number.replace(/\D/g,''));
       phone.setCustomValidity(needed && number && !valid?'Enter a 10-digit phone number, with area code.':'');

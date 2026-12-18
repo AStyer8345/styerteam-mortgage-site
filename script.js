@@ -766,8 +766,9 @@ async function submitForm(form) {
   appendSelfReportedSource(formData);
   const fullName = (formData.get('name') || '').trim();
   const nameParts = fullName.split(' ');
-  const fname = nameParts[0] || '';
-  const lname = nameParts.slice(1).join(' ') || '';
+  // Forms with separate first and last name fields leave the combined field empty.
+  const fname = nameParts[0] || (formData.get('first_name') || '').trim();
+  const lname = nameParts.slice(1).join(' ') || (formData.get('last_name') || '').trim();
   const email = formData.get('email') || '';
   const phone = formData.get('phone') || '';
   const loanGoal = formData.get('loanGoal') || '';
@@ -802,10 +803,15 @@ async function submitForm(form) {
         situation: formData.get('situation') || formData.get('notes') || formData.get('message') || '',
         tcpa_consent: formData.get('tcpa_consent') === 'on',
         sms_opt_in: formData.get('sms_opt_in') === 'on',
-        page_url: window.location.href,
-        utm_source: params.get('utm_source') || '',
-        utm_medium: params.get('utm_medium') || '',
-        utm_campaign: params.get('utm_campaign') || '',
+        page_url: window.location.origin + window.location.pathname,
+        source: formData.get('source') || '',
+        utm_source: formData.get('utm_source') || params.get('utm_source') || '',
+        utm_medium: formData.get('utm_medium') || params.get('utm_medium') || '',
+        utm_campaign: formData.get('utm_campaign') || params.get('utm_campaign') || '',
+        first_touch_page: formData.get('first_touch_page') || '',
+        first_touch_at: formData.get('first_touch_at') || '',
+        first_touch_source: formData.get('first_touch_source') || '',
+        first_touch_utm_source: formData.get('first_touch_utm_source') || '',
       }),
     }),
   ]);
@@ -951,6 +957,13 @@ function initHeroQuickForm() {
     } catch (_) {
       firstTouch = {};
     }
+    // Tags from this visit only (see assets/utm.js). An older visit's campaign is not today's source.
+    let sessionTouch = {};
+    try {
+      sessionTouch = JSON.parse(sessionStorage.getItem('styer:session-touch:v1') || '{}') || {};
+    } catch (_) {
+      sessionTouch = {};
+    }
 
     const quoteCaptureResults = await Promise.allSettled([
       fetch('/', {
@@ -996,11 +1009,11 @@ function initHeroQuickForm() {
           source: params.get('source') || window.location.pathname,
           cta_source_page: window.location.origin + window.location.pathname,
           cta_label: (form.querySelector('button[type="submit"]')?.textContent || 'Quick Quote').trim(),
-          utm_source: params.get('utm_source') || firstTouch.first_touch_utm_source || '',
-          utm_medium: params.get('utm_medium') || firstTouch.first_touch_utm_medium || '',
-          utm_campaign: params.get('utm_campaign') || firstTouch.first_touch_utm_campaign || '',
-          utm_term: params.get('utm_term') || firstTouch.first_touch_utm_term || '',
-          utm_content: params.get('utm_content') || firstTouch.first_touch_utm_content || '',
+          utm_source: params.get('utm_source') || sessionTouch.utm_source || '',
+          utm_medium: params.get('utm_medium') || sessionTouch.utm_medium || '',
+          utm_campaign: params.get('utm_campaign') || sessionTouch.utm_campaign || '',
+          utm_term: params.get('utm_term') || sessionTouch.utm_term || '',
+          utm_content: params.get('utm_content') || sessionTouch.utm_content || '',
         }),
       }),
     ]);

@@ -1,3 +1,17 @@
+## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (preview, awaiting Adam's approval)
+
+- Desktop header: Calculators, Resources and About Adam open dropdown menus again at 1100px and wider. assets/site-navigation.js builds each panel from the same directory links the mobile menu uses; Resources carries the partner pages (Realtors, CPAs, Financial Advisors, case studies) and Borrower Stories. No header markup changed.
+- Lead source: assets/utm.js no longer copies an older visit's campaign tags into today's `utm_*` and `source` fields. Tags from the landing URL carry for the browser session only; first touch stays in `first_touch_*`. Internal check labels (migration-test, internal_verification, qa, test, local-check) are never stored or submitted. script.js hero-quote and quick-contact payloads follow the same rule.
+- Realtor forms now send page, source and first-touch fields, and agent names reach the JSON copy. Loan Programs form reports `source=loan_programs` with its own page as the CTA page. Partner hub form has a profession choice and a category again.
+- Advisor form: contact consent checkbox, required when Phone or Text follow-up is chosen.
+- Redirects: extensionless URLs for the backup-contract page and the three city guides; old Dallas and San Antonio URLs go to the new city guides; three blog rules moved into `_redirects` so vercel.json matches its generator again.
+- Loan Programs: VA row id renamed to `loan-va` (the old `va` id collided with Vercel Analytics and threw on every load).
+- Copy: three remaining non-answers rewritten (DSCR cash-out equity, Texas refinance equity, self-employed credit score now 680 for bank statement loans per Adam).
+- Advisor PDF: Equal Housing Opportunity added to every page footer; 32 fillable fields preserved.
+- Guardrails: audit:content now also fails when a page's title or meta description changes or an existing FAQ answer loses a number; baseline refreshed to record them. Packaging tests repaired and the obsolete header test replaced. New tests/session-attribution.test.js.
+- Checks: `CONTEXT=deploy-preview npm run build` passed. `node --test tests/*.test.js`: 30 failing (35 before), five fixed, none new. Menus, forms and the consent toggle exercised in headless Chrome against the built site at 1440, 1100, 1099 and 390px; no page errors.
+- Not changed: `/api/subscribe-lead` (needs a decision), `FORM_NOTIFICATION_WEBHOOK_URL` is not among the Vercel variables returned, n8n could not be inspected (connector sign-in).
+
 ## 2026-12-17 — Direct answers and specialty-first homepage (preview, awaiting Adam's approval)
 
 - Adam's direction after the December 17 QA audit: bring the specialty back to the homepage and stop answering questions with "underwriting can review" or "the program."

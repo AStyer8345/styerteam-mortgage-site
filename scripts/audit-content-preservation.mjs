@@ -7,6 +7,8 @@
 //   - loses any H1/H2/H3 heading (exact text)
 //   - loses any FAQ question (FAQPage JSON-LD)
 //   - loses any internal link
+//   - changes its <title> or meta description
+//   - drops a number (a score, ratio, percentage, month count) from an existing FAQ answer
 // New pages and added content always pass.
 //
 // Usage:
@@ -51,11 +53,17 @@ function snapshot(html) {
   const words = text(body).split(' ').filter(Boolean).length;
   const headings = [...body.matchAll(/<h([1-3])[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => `h${m[1]}: ${text(m[2])}`).filter(h => h.length > 4);
   const faqs = [];
+  // Numbers are what answer engines quote. Record them per question so a rewrite cannot quietly remove them.
+  const facts = {};
   const walk = v => {
     if (!v || typeof v !== 'object') return;
     if (Array.isArray(v)) return v.forEach(walk);
     // Only FAQs a visitor can actually read count: the question must be in the JSON-LD AND on the page.
-    if (v['@type'] === 'Question' && v.name && visible.includes(norm(text(v.name)))) faqs.push(text(v.name));
+    if (v['@type'] === 'Question' && v.name && visible.includes(norm(text(v.name)))) {
+      faqs.push(text(v.name));
+      const numbers = text(v.acceptedAnswer?.text).match(/\d[\d,.]*%?/g) || [];
+      facts[text(v.name)] = [...new Set(numbers.map(n => n.replace(/[.,]$/, '')))].sort();
+    }
     Object.values(v).forEach(walk);
   };
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
@@ -68,7 +76,10 @@ function snapshot(html) {
     .filter(h => !/^(mailto:|tel:|javascript:|sms:)/i.test(h))
     .filter(h => !/^https?:\/\//i.test(h) || /^https?:\/\/(www\.)?styerteam\.com/i.test(h))
     .map(h => h.replace(/^https?:\/\/(www\.)?styerteam\.com/i, '') || '/');
-  return { words, headings: [...new Set(headings)], faqs: [...new Set(faqs)], links: [...new Set(links)].sort() };
+  const title = text((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]);
+  const metaTag = (html.match(/<meta\b[^>]*name=["']description["'][^>]*>/i) || [''])[0];
+  const description = text((metaTag.match(/content="([^"]*)"/i) || metaTag.match(/content='([^']*)'/i) || [])[1]);
+  return { words, title, description, headings: [...new Set(headings)], faqs: [...new Set(faqs)], facts, links: [...new Set(links)].sort() };
 }
 
 const current = {};
@@ -108,12 +119,21 @@ for (const [page, before] of Object.entries(baseline)) {
     gone.slice(0, 8).forEach(x => issues.push(`removed ${label}: ${x}`));
     if (gone.length > 8) issues.push(`...and ${gone.length - 8} more ${label}s removed`);
   }
+  // Baselines written before these checks existed have no title, description or facts yet.
+  for (const key of ['title', 'description']) {
+    if (before[key] && now[key] !== before[key]) issues.push(`changed ${key}: "${before[key]}" -> "${now[key]}"`);
+  }
+  for (const [question, numbers] of Object.entries(before.facts || {})) {
+    if (!now.facts[question]) continue; // a removed question is already reported above
+    const dropped = numbers.filter(n => !now.facts[question].includes(n));
+    if (dropped.length) issues.push(`FAQ answer lost ${dropped.join(', ')}: ${question}`);
+  }
   if (issues.length) problems.push(`${page}\n    ${issues.join('\n    ')}`);
 }
 
 const added = Object.keys(current).filter(p => !baseline[p]);
 if (problems.length) {
-  console.error(`\naudit:content FAILED — ${problems.length} page(s) lost content. Nothing deploys until this is resolved.\n`);
+  console.error(`\naudit:content FAILED — ${problems.length} page(s) lost or changed protected content. Nothing deploys until this is resolved.\n`);
   console.error(problems.join('\n\n'));
   console.error('\nEdit pages in place instead of rewriting them. If Adam approved these removals, run');
   console.error('  node scripts/audit-content-preservation.mjs --update');
