@@ -7,6 +7,11 @@
 
   var STORAGE_KEY = 'styer:first-touch:v1';
   var LAST_CTA_KEY = 'styer:last-cta:v1';
+  // This visit's campaign tags. Kept for the browser session only, so a tag from an
+  // older visit can never be reported as how the visitor arrived today.
+  var SESSION_KEY = 'styer:session-touch:v1';
+  // Internal check labels must never be stored or submitted as a lead source.
+  var TEST_SOURCE = /^(migration-test|internal_verification|local-check|qa|test)$/i;
   var MAX_AGE_MS = 90 * 24 * 60 * 60 * 1000;
   var LAST_CTA_MAX_AGE_MS = 30 * 60 * 1000;
   var UTM_NAMES = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
@@ -29,7 +34,9 @@
   }
 
   function getParam(name) {
-    return cleanText(new URLSearchParams(window.location.search).get(name) || '', 200);
+    var value = cleanText(new URLSearchParams(window.location.search).get(name) || '', 200);
+    // An internal check label is never a lead source, wherever it appears.
+    return (name === 'source' || name === 'utm_source') && TEST_SOURCE.test(value) ? '' : value;
   }
 
   function getStorage(name) {
@@ -47,6 +54,7 @@
       if (!value || typeof value !== 'object') return null;
       var recordedAt = Date.parse(value.first_touch_at || '');
       if (!recordedAt || Date.now() - recordedAt > MAX_AGE_MS) return null;
+      if (TEST_SOURCE.test(value.first_touch_source || '') || TEST_SOURCE.test(value.first_touch_utm_source || '')) return null;
       return value;
     } catch (_) {
       return null;
@@ -116,16 +124,48 @@
       // Keep the current page as the first-touch page.
     }
 
+    var tagged = getParam('source') || getParam('utm_source');
+    var isTest = TEST_SOURCE.test(tagged);
     var touch = {
       first_touch_page: firstTouchPage,
       first_touch_referrer: entryReferrer,
       first_touch_at: new Date().toISOString(),
-      first_touch_source: getParam('source') || getParam('utm_source') || referrerSource(document.referrer)
+      first_touch_source: (isTest ? '' : tagged) || referrerSource(document.referrer)
     };
     UTM_NAMES.forEach(function (name) {
-      touch['first_touch_' + name] = getParam(name);
+      touch['first_touch_' + name] = isTest ? '' : getParam(name);
     });
     return touch;
+  }
+
+  // Campaign tags for this visit: read from the landing URL once, then carried
+  // across pages for the rest of the browser session.
+  function getSessionTouch() {
+    var storage = getStorage('sessionStorage');
+    var current = {};
+    var tagged = false;
+    UTM_NAMES.forEach(function (name) {
+      current[name] = getParam(name);
+      if (current[name]) tagged = true;
+    });
+    if (TEST_SOURCE.test(current.utm_source || '')) { current = {}; tagged = false; }
+    try {
+      var saved = storage ? JSON.parse(storage.getItem(SESSION_KEY) || 'null') : null;
+      if (!saved || typeof saved !== 'object') saved = null;
+      // How this visit arrived: a tagged link, or the outside site it came from.
+      // Recorded once, so a later page on this site cannot relabel it site_navigation.
+      var arrival = getParam('source') || current.utm_source || '';
+      var from = referrerSource(document.referrer);
+      if (!arrival && !saved && from !== 'site_navigation') arrival = from;
+      if (tagged || (arrival && !saved)) {
+        current.source = arrival;
+        if (storage) storage.setItem(SESSION_KEY, JSON.stringify(current));
+        return current;
+      }
+      return saved || {};
+    } catch (_) {
+      return tagged ? current : {};
+    }
   }
 
   function getFirstTouch() {
@@ -158,10 +198,11 @@
 
   function populate() {
     var firstTouch = getFirstTouch();
+    var sessionTouch = getSessionTouch();
     var lastCta = readLastCta();
     var intent = getParam('intent') || cleanText(lastCta && lastCta.intent, 100);
     var entryReferrer = cleanUrl(document.referrer);
-    var source = getParam('source') || cleanText(lastCta && lastCta.source, 300) || getParam('utm_source') || firstTouch.first_touch_source || referrerSource(document.referrer);
+    var source = getParam('source') || cleanText(lastCta && lastCta.source, 300) || getParam('utm_source') || cleanText(sessionTouch.utm_source, 200) || cleanText(sessionTouch.source, 200) || referrerSource(document.referrer);
     // `source` is a campaign label such as `homepage_hero`, not a URL. Keep it
     // out of cta_source_page so reports never invent paths like
     // /homepage_hero when the CTA click record is unavailable.
@@ -173,7 +214,7 @@
     });
 
     UTM_NAMES.forEach(function (name) {
-      fill(name, getParam(name) || firstTouch['first_touch_' + name] || '');
+      fill(name, getParam(name) || cleanText(sessionTouch[name], 200) || '');
       fill('first_touch_' + name, firstTouch['first_touch_' + name] || '');
     });
     fill('page_url', cleanUrl(window.location.href));

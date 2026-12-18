@@ -5,6 +5,9 @@ const os = require('node:os');
 const path = require('node:path');
 const { execFileSync, spawnSync } = require('node:child_process');
 const packager = fs.readFileSync(path.join(__dirname, '../scripts/package-public-site.mjs'));
+const sharedHeader = '<header><nav><ul class="nav-links" id="tx-directory"><li><a href="/contact.html">Contact</a></li></ul></nav></header>';
+const homepage = '<html><head><link href="/assets/homepage.css" rel="stylesheet"><link href="/editorial-polish.css" rel="stylesheet">' +
+  '<link rel="stylesheet" href="/assets/site-navigation.css"/><script defer src="/assets/site-navigation.js"></script></head><body>' + sharedHeader + '</body></html>';
 function fixture(fn) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'styer-package-'));
   const put = (name, value) => { const file = path.join(root, name); fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, value); };
@@ -17,13 +20,16 @@ function fixture(fn) {
     put('scripts/admin-paths.json', '["dashboard.html"]');
     put('scripts/retired-pages.json', '{}');
     put('scripts/public-release-files.json', '["editorial-polish.css"]');
-    put('index.html', '<link href="/assets/homepage.css" rel="stylesheet"><link href="/editorial-polish.css" rel="stylesheet">');
+    // The packager copies the homepage header onto every standard page, so the fixture needs one.
+    put('index.html', homepage);
+    put('assets/site-navigation.css', 'header{display:block}');
+    put('assets/site-navigation.js', '');
     put('editorial-polish.css', 'body{color:black}');
     put('dashboard.html', 'PRIVATE');
     put('.env', 'PRIVATE');
     put('local-draft.html', 'UNREVIEWED');
     execFileSync('git', ['init', '-q'], { cwd: root });
-    execFileSync('git', ['add', 'index.html', 'dashboard.html', '.env', 'assets/homepage.css'], { cwd: root });
+    execFileSync('git', ['add', 'index.html', 'dashboard.html', '.env', 'assets/homepage.css', 'assets/site-navigation.css', 'assets/site-navigation.js'], { cwd: root });
     fn({ root, put, run: () => spawnSync(process.execPath, ['scripts/package-public-site.mjs'], { cwd: root, encoding: 'utf8' }) });
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 }
@@ -42,26 +48,24 @@ test('missing release file fails before replacing an existing package', () => fi
   assert.equal(fs.readFileSync(path.join(root, '.site-dist/sentinel.txt'), 'utf8'), 'previous package');
 }));
 test('unpackaged referenced assets fail the build', () => fixture(({put, run}) => {
-  put('index.html', '<script defer src="/missing.js?v=1"></script>');
+  put('index.html', homepage.replace('</head>', '<script defer src="/missing.js?v=1"></script></head>'));
   const result = run();
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /Public asset missing from package/);
 }));
-test('adds Contact to the shared header once and preserves logo-only headers', () => fixture(({root, put, run}) => {
-  const contact = '<li><a href="/contact.html">Contact</a></li>';
-  const phone = '<li class="nav-phone-li"><a href="tel:+15129566010">Call</a></li>';
-  const shared = `<header><nav><ul class="nav-links">${phone}</ul></nav></header>`;
-  const withContact = shared.replace(phone, contact + phone);
-  const logoOnly = shared.replace('<header>', '<header class="lp-header">');
-  put('products.html', shared);
-  put('about.html', withContact);
+test('standard pages receive the homepage header and logo-only headers are preserved', () => fixture(({root, put, run}) => {
+  const oldHeader = '<header><nav><ul class="nav-links"><li><a href="/old.html">Old menu</a></li></ul></nav></header>';
+  const logoOnly = '<html><head></head><body><header class="lp-header"><a href="/">Logo</a></header></body></html>';
+  put('products.html', '<html><head></head><body>' + oldHeader + '</body></html>');
   put('thank-you.html', logoOnly);
-  execFileSync('git', ['add', 'products.html', 'about.html', 'thank-you.html'], { cwd: root });
+  execFileSync('git', ['add', 'products.html', 'thank-you.html'], { cwd: root });
 
   const result = run();
   assert.equal(result.status, 0, result.stderr);
   const published = name => fs.readFileSync(path.join(root, '.site-dist', name), 'utf8');
-  assert.equal(published('products.html'), shared.replace(phone, contact + '\n' + phone));
-  assert.equal(published('about.html'), withContact);
-  assert.equal(published('thank-you.html'), logoOnly);
+  const page = published('products.html');
+  assert(page.includes('id="tx-directory"') && !page.includes('Old menu'), 'standard page keeps its old header');
+  assert.equal(page.split('/assets/site-navigation.js').length, 2, 'navigation script must load exactly once');
+  assert(/<body data-styer-nav/.test(page), 'standard page is not marked for the shared navigation');
+  assert(published('thank-you.html').includes('class="lp-header"') && !published('thank-you.html').includes('tx-directory'));
 }));

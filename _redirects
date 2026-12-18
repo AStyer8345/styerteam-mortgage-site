@@ -33,10 +33,10 @@
 /spicewood-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#spicewood  301!
 /westlake-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#westlake  301!
 /westlake-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#westlake  301!
-/dallas-mortgage-lender.html  https://styerteam.com/products.html#dallas  301!
-/dallas-mortgage-lender  https://styerteam.com/products.html#dallas  301!
-/san-antonio-mortgage-lender.html  https://styerteam.com/products.html#san-antonio  301!
-/san-antonio-mortgage-lender  https://styerteam.com/products.html#san-antonio  301!
+/dallas-mortgage-lender.html  https://styerteam.com/dallas-fort-worth-mortgages.html  301!
+/dallas-mortgage-lender  https://styerteam.com/dallas-fort-worth-mortgages.html  301!
+/san-antonio-mortgage-lender.html  https://styerteam.com/san-antonio-mortgages.html  301!
+/san-antonio-mortgage-lender  https://styerteam.com/san-antonio-mortgages.html  301!
 
 # Primary-domain consolidation. One hop from adamstyer.com and styermortgage.com
 # onto https://styerteam.com. These rules apply only after those domains are
@@ -117,6 +117,13 @@ http://www.styermortgage.com/*    https://styerteam.com/:splat  301!
 /mortgage-pre-approval-austin  /mortgage-pre-approval-austin.html  301!
 /first-time-home-buyer  /first-time-home-buyer.html  301!
 /products  /products.html  301!
+/guaranteed-backup-contract-texas  /guaranteed-backup-contract-texas.html  301!
+/dallas-fort-worth-mortgages  /dallas-fort-worth-mortgages.html  301!
+/houston-mortgages  /houston-mortgages.html  301!
+/san-antonio-mortgages  /san-antonio-mortgages.html  301!
+/blog/asset-utilization-income-calculation-texas  /blog/asset-utilization-income-calculation-texas.html  301!
+/blog/1099-mortgage-income-by-payer-texas  /blog/1099-mortgage-income-by-payer-texas.html  301!
+/blog/profit-and-loss-mortgage-deposit-review-texas  /blog/profit-and-loss-mortgage-deposit-review-texas.html  301!
 /about  /about.html  301!
 /contact  /contact.html  301!
 /contact-us  /contact.html  301!
