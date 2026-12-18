@@ -11,6 +11,11 @@
 (function () {
   var FIRST_TOUCH_KEY = 'styer:first-touch:v1';
   var LAST_CTA_KEY = 'styer:last-cta:v1';
+  // This visit's campaign tags, shared with assets/utm.js. Session only.
+  var SESSION_TOUCH_KEY = 'styer:session-touch:v1';
+  var UTM_NAMES = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  // Internal check labels are never stored as a lead source.
+  var TEST_SOURCE = /^(migration-test|internal_verification|local-check|qa|test)$/i;
   var FIRST_TOUCH_MAX_AGE = 90 * 24 * 60 * 60 * 1000;
 
   function cleanUrl(value) {
@@ -92,6 +97,20 @@
     safeWrite(localStorage, FIRST_TOUCH_KEY, touch);
   }
 
+  // Most pages load this file but not assets/utm.js. Save this visit's campaign
+  // tags here so a form on a later page can still report them.
+  function recordSessionTouch() {
+    var params = new URLSearchParams(window.location.search);
+    var touch = {};
+    var tagged = false;
+    UTM_NAMES.forEach(function (name) {
+      touch[name] = (params.get(name) || '').trim().slice(0, 200);
+      if (touch[name]) tagged = true;
+    });
+    if (!tagged || TEST_SOURCE.test(touch.utm_source)) return;
+    safeWrite(getStorage('sessionStorage'), SESSION_TOUCH_KEY, touch);
+  }
+
   function rememberQualificationCta(link) {
     if (!link.matches('a[href*="get-preapproved"],a[href*="contact.html"]')) return;
     var href;
@@ -110,6 +129,7 @@
   }
 
   recordFirstTouch();
+  recordSessionTouch();
 
   document.addEventListener('click', function (event) {
     var link = event.target.closest('a,button');

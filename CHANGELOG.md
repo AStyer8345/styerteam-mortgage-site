@@ -1,5 +1,6 @@
 ## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (preview, awaiting Adam's approval)
 
+- Campaign tags are now saved for the visit on every page (analytics.js), so a tagged visit that lands on a blog or guide page still reports its campaign on a later form. Homepage loader versions for analytics.js and utm.js bumped so returning visitors get the update.
 - Desktop header: Calculators, Resources and About Adam open dropdown menus again at 1100px and wider. assets/site-navigation.js builds each panel from the same directory links the mobile menu uses; Resources carries the partner pages (Realtors, CPAs, Financial Advisors, case studies) and Borrower Stories. No header markup changed.
 - Lead source: assets/utm.js no longer copies an older visit's campaign tags into today's `utm_*` and `source` fields. Tags from the landing URL carry for the browser session only; first touch stays in `first_touch_*`. Internal check labels (migration-test, internal_verification, qa, test, local-check) are never stored or submitted. script.js hero-quote and quick-contact payloads follow the same rule.
 - Realtor forms now send page, source and first-touch fields, and agent names reach the JSON copy. Loan Programs form reports `source=loan_programs` with its own page as the CTA page. Partner hub form has a profession choice and a category again.

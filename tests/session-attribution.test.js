@@ -49,3 +49,28 @@ test('internal check labels are never stored or submitted', () => {
     assert.equal(fields.source, 'direct');
   }
 });
+
+// Most pages load analytics.js but not assets/utm.js. A campaign tag on one of those
+// landing pages must still reach a form on a later page in the same visit.
+function landing(search, session) {
+  const window = {
+    location: { href: 'https://styerteam.com/blog/post.html' + search, search, origin: 'https://styerteam.com', pathname: '/blog/post.html' },
+    localStorage: store({}), sessionStorage: store(session), dataLayer: [],
+  };
+  const document = { referrer: '', readyState: 'loading', addEventListener() {}, querySelectorAll: () => [] };
+  vm.runInNewContext(fs.readFileSync('analytics.js', 'utf8'), { window, document, URL, URLSearchParams, Date, JSON });
+}
+
+test('a campaign tag on a page without utm.js reaches a later form', () => {
+  const session = {};
+  landing('?utm_source=google&utm_campaign=dscr', session);
+  const fields = visit('', { session });
+  assert.equal(fields.utm_source, 'google');
+  assert.equal(fields.utm_campaign, 'dscr');
+});
+
+test('an internal check label on a landing page is not kept for the visit', () => {
+  const session = {};
+  landing('?utm_source=migration-test', session);
+  assert.equal(session['styer:session-touch:v1'], undefined);
+});
