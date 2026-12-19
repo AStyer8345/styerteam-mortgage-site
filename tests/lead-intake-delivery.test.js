@@ -158,3 +158,28 @@ test('verified internal preview tests still exercise LoanOS capture without emai
   assert.equal(r.calls.length, 1);
   assert.equal(r.calls[0].body.test_mode, true);
 });
+
+// When LoanOS fails to save a real lead, the contact details go to the backup alert.
+const withAlert = { ...configured, LEAD_FAILURE_ALERT_URL: 'https://backup-alert.example/hook' };
+test('a lead LoanOS fails to save is sent to the backup alert', async () => {
+  const r = await submit({ env: withAlert, failures: ['loanos.example'], body: { inquiry_id: 'fixture-inquiry-123', email: 'fixture@example.com', first_name: 'Fixture', phone: '5125550100', message: 'Call me', page_url: 'https://styerteam.com/contact.html' } });
+  assert.equal(r.statusCode, 502); assert.equal(r.result.captured, false);
+  const alerts = r.calls.filter(c => c.url === 'https://backup-alert.example/hook');
+  assert.equal(alerts.length, 1);
+  assert.equal(alerts[0].body.email, 'fixture@example.com');
+  assert.equal(alerts[0].body.inquiry_id, 'fixture-inquiry-123');
+  assert.equal(alerts[0].body.message, 'Call me');
+});
+test('a saved lead does not trigger the backup alert', async () => {
+  const r = await submit({ env: withAlert });
+  assert.equal(r.statusCode, 200);
+  assert.equal(r.calls.filter(c => c.url.includes('backup-alert.example')).length, 0);
+});
+test('a failing backup alert never changes the response', async () => {
+  const r = await submit({ env: withAlert, failures: ['loanos.example', 'backup-alert.example'] });
+  assert.equal(r.statusCode, 502); assert.equal(r.result.captured, false);
+});
+test('test-mode traffic never reaches the backup alert', async () => {
+  const r = await submit({ env: withAlert, failures: ['loanos.example'], body: { inquiry_id: 'fixture-inquiry-123', email: 'fixture@example.com', test_mode: true } });
+  assert.equal(r.calls.filter(c => c.url.includes('backup-alert.example')).length, 0);
+});

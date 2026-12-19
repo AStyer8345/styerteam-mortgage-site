@@ -1618,7 +1618,7 @@
   ]
  },
  "blog/1099-mortgage-income-by-payer-texas.html": {
-  "words": 1485,
+  "words": 1543,
   "title": "Which 1099 payments count toward a Texas mortgage? | Adam Styer",
   "description": "Work through a Texas 1099 mortgage example with three clients, an expired contract, current deposits, business expenses and a comparison with Schedule C income.",
   "headings": [
@@ -1647,10 +1647,16 @@
   ],
   "facts": {
    "Can I use a new contract to replace an expired 1099?": [],
-   "I went from W-2 to 1099 with the same company. Does my history carry over?": [],
+   "I went from W-2 to 1099 with the same company. Does my history carry over?": [
+    "1099",
+    "2"
+   ],
    "What if a client changed payroll companies during the year?": [],
    "Does a corrected 1099 get added to the first form?": [],
-   "Can W-2 income from a separate job go on the same worksheet?": []
+   "Can W-2 income from a separate job go on the same worksheet?": [
+    "1099",
+    "2"
+   ]
   },
   "links": [
    "#answers",
@@ -2316,7 +2322,7 @@
   ]
  },
  "blog/2026-03-28-fha-vs-conventional-loan-austin-tx.html": {
-  "words": 2645,
+  "words": 2692,
   "title": "FHA vs Conventional Loans Texas: When Each Wins | Adam Styer",
   "description": "Below 640 credit: usually FHA. Above 680 with 5% down: usually conventional. The 3-question rule I use with Austin buyers, plus 2026 loan limits.",
   "headings": [
@@ -2365,15 +2371,26 @@
     "620",
     "700"
    ],
-   "Which loan requires less money down — FHA or conventional?": [],
-   "Can you cancel mortgage insurance on an FHA loan?": [],
+   "Which loan requires less money down — FHA or conventional?": [
+    "3%",
+    "3.5%",
+    "5%",
+    "580"
+   ],
+   "Can you cancel mortgage insurance on an FHA loan?": [
+    "10%",
+    "11"
+   ],
    "Is FHA or conventional better for first-time buyers in Austin?": [
     "2026",
+    "2027",
     "571,550"
    ],
    "What are the FHA loan limits in Austin TX?": [
     "2026",
+    "2027",
     "571,550",
+    "832,750",
     "855,400"
    ]
   },
@@ -3789,7 +3806,7 @@
   ]
  },
  "blog/2026-04-10-fha-loan-requirements-texas-2026.html": {
-  "words": 2475,
+  "words": 2481,
   "title": "FHA Loan Requirements Texas 2026 | Adam Styer | NMLS #513013",
   "description": "FHA loan minimum credit score, down payment, loan limits, and appraisal requirements for Texas buyers in 2026.",
   "headings": [
@@ -3842,6 +3859,7 @@
    "What are the FHA loan limits for Texas in 2026?": [
     "1,099,150",
     "2026",
+    "2027",
     "571,550",
     "731,700",
     "884,450"
@@ -3935,7 +3953,7 @@
   ]
  },
  "blog/2026-04-17-should-i-refinance-austin-tx-2026.html": {
-  "words": 2186,
+  "words": 2230,
   "title": "Should I Refinance in 2026? Austin Guide | Adam Styer",
   "description": "Refinance only if your break-even is under the time you'll stay. Here's how Austin homeowners can run the math in 2026. Get a free refi quote.",
   "headings": [
@@ -3982,7 +4000,8 @@
    ],
    "Should I do a cash-out refinance to pay off credit card debt?": [],
    "How long does a refinance take in Austin in 2026?": [
-    "12"
+    "12",
+    "30"
    ],
    "Can I refinance if my home value dropped since I bought it?": [
     "97%"
@@ -7156,7 +7175,7 @@
   ]
  },
  "blog/asset-utilization-income-calculation-texas.html": {
-  "words": 1572,
+  "words": 1580,
   "title": "How much mortgage income can my investments support? | Adam Styer",
   "description": "See how a Texas mortgage review treats brokerage balances, retirement assets, closing funds and reserves, with examples of three monthly income calculations.",
   "headings": [
@@ -8390,7 +8409,7 @@
   ]
  },
  "blog/profit-and-loss-mortgage-deposit-review-texas.html": {
-  "words": 1554,
+  "words": 1574,
   "title": "Why don’t my bank deposits match my P&L? | Adam Styer",
   "description": "Compare gross sales with eligible deposits on a Texas P&L mortgage. Work through transfers, processor fees, minimum expenses and the owner’s share of profit.",
   "headings": [
@@ -8789,7 +8808,7 @@
   ]
  },
  "buy-before-you-sell-austin.html": {
-  "words": 2033,
+  "words": 2027,
   "title": "Buy Before You Sell in Austin, TX | Bridge Loans, Recasts & Equity Solutions",
   "description": "Need to buy your next Austin home before selling your current one? Make a strong non-contingent offer using bridge financing, home equity, or a mortgage recast with Adam Styer.",
   "headings": [
@@ -12761,7 +12780,7 @@
   ]
  },
  "liberty-hill-mortgage-lender.html": {
-  "words": 6367,
+  "words": 6370,
   "title": "Liberty Hill TX Home Loans: New Construction OK | Adam Styer",
   "description": "Liberty Hill TX home loans — $491K median. Lariat, Butler Farms + Santa Rita Ranch financing, plus the MUD tax gap that moves your payment. NMLS #513013.",
   "headings": [
@@ -18349,7 +18368,7 @@
   ]
  },
  "resources/detailed-guides/bank-statement-loans.html": {
-  "words": 2916,
+  "words": 2905,
   "title": "Bank Statement Loans in Texas — Detailed Reference",
   "description": "A bank statement loan lets self-employed Texas borrowers qualify on 12 or 24 months of deposits instead of tax-return income.",
   "headings": [
@@ -18443,8 +18462,7 @@
    ],
    "What's the difference between 12 and 24 month programs?": [],
    "What credit score do I need?": [
-    "620",
-    "660"
+    "680"
    ],
    "How much down payment?": [
     "10%",
@@ -20971,7 +20989,7 @@
   ]
  },
  "resources/detailed-guides/loans-fha.html": {
-  "words": 1489,
+  "words": 1493,
   "title": "FHA Loans in Austin, Texas — Detailed Reference | Adam Styer",
   "description": "FHA Loans in Austin, Texas The go-to mortgage for first-time homebuyers.",
   "headings": [
@@ -21022,6 +21040,7 @@
    "What is the FHA loan limit in Austin TX for 2026?": [
     "1,099,150",
     "2026",
+    "2027",
     "571,550",
     "731,700",
     "884,450"
@@ -21474,7 +21493,7 @@
   ]
  },
  "resources/detailed-guides/mortgage-for-business-owners-austin.html": {
-  "words": 2964,
+  "words": 2961,
   "title": "Mortgages for Texas business owners. — Detailed Reference",
   "description": "Texas business owners can qualify on tax returns, 12 or 24 months of bank statements, a CPA-prepared P&L, 1099s or assets.",
   "headings": [
