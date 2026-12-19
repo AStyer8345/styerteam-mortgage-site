@@ -35,9 +35,10 @@
 .self-employed-layout :where(section[id], h3[id], details[id], .se-shell[id]) {
   scroll-margin-top: var(--se-anchor);
 }
-body.simple main.self-employed-layout #next-step {
+/* The page already reserves 96px (160px on phones) above anchor targets. */
+body.simple main.self-employed-layout #next-step.se-hero-form {
   padding: 0 !important;
-  scroll-margin-top: var(--se-anchor) !important;
+  scroll-margin-top: clamp(0px, 6.15vw - 80px, 46px) !important;
 }
 .self-employed-layout :where(.se-hero, .se-band) :is(a, button, input, select, textarea, summary):focus-visible {
   outline: 3px solid var(--se-gold);
@@ -420,6 +421,7 @@ body.simple .self-employed-layout .se-faq-list .se-disclosure > summary {
   body.simple .se-hero-form .pilot-contact-card .u-form-grid { grid-template-columns: minmax(0, 1fr); row-gap: .5rem; }
   body.simple .self-employed-layout .se-hero h1 { text-wrap: wrap; margin-bottom: .8rem; }
   .se-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .se-actions .se-button:only-child { grid-column: 1 / -1; }
   .se-actions .se-button { padding-inline: .55rem; font-size: .875rem; text-align: center; }
   .se-trust { column-gap: .65rem; padding-block: .25rem; }
   .se-trust a { font-size: .8125rem; }

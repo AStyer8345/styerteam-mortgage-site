@@ -32,7 +32,9 @@ async function check(browser, width, mode) {
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
     page.on('pageerror', e => errors.push(e.message));
-    await page.goto(origin + '/?utm_source=local-check');
+    // Exercise both a campaign and the internal tag intentionally stripped by assets/utm.js.
+    const source = mode === 'backup' ? 'local-check' : 'newsletter';
+    await page.goto(origin + '/?utm_source=' + source);
     const form = page.locator('#form-homepage-contact');
     const message = form.locator('#message');
     const submit = form.locator('button[type=submit]');
@@ -45,6 +47,15 @@ async function check(browser, width, mode) {
     assert.equal(await checkbox.isChecked(), false);
     if (mode !== 'nojs') {
       if (mode === 'both') {
+        const cards = page.locator('#who-i-help a.tx-guide');
+        assert.equal(await cards.count(), 6);
+        for (const card of await cards.all()) {
+          await card.scrollIntoViewIfNeeded();
+          assert.ok(await card.evaluate(link => ['img', 'h3', '.tx-guide-link'].every(selector => {
+            const rect = link.querySelector(selector).getBoundingClientRect();
+            return document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2)?.closest('a') === link;
+          })), 'The image, heading and action must all open the same guide');
+        }
         await page.locator('.tx-bio summary').click();
         assert.ok(await page.locator('.tx-bio p').last().isVisible());
         assert.equal(await page.locator('#about-adam .m-more-btn:visible').count(), 0);
@@ -99,7 +110,7 @@ async function check(browser, width, mode) {
       const a = JSON.parse(calls.find(c => c.path === primary).body);
       const b = new URLSearchParams(calls.find(c => c.path === '/').body);
       assert.ok(a.inquiry_id && a.inquiry_id === b.get('inquiry_id'));
-      assert.equal(a.utm_source, 'local-check');
+      assert.equal(a.utm_source, source === 'local-check' ? '' : source);
       assert.equal(a.source, mode === 'backup' ? 'homepage_question' : 'homepage_preapproval');
       assert.equal(a.intent, mode === 'backup' ? 'general' : 'purchase');
       assert.ok(a.situation.includes(note));

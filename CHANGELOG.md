@@ -1,3 +1,9 @@
+## 2026-12-19 — Homepage cards and loan inquiry placement (preview only)
+
+- Made all six borrower cards full links. Business owners now reach the self-employed guide. Kept the income question in the homepage FAQ.
+- Moved all 22 active loan inquiry forms below educational content and FAQs. Kept one form per page with the same submission, attribution, and consent fields. Added or repositioned links in the body and adjusted the scroll offset for the sticky header.
+- Added checks for the card destinations and closing forms. The offline browser test now covers real campaign attribution and the suppression of internal test tags.
+
 ## 2026-12-19 — Bastrop County septic installation costs
 
 - Added a dated aerobic installation estimate and source to the Austin-area acreage checklist. Buyers can check the site quote against their builder’s price. Preserved the EPA inspection link and updated the guide’s sitemap date.

@@ -8,7 +8,6 @@ const pages = ['.', 'loans', 'resources/detailed-guides'].flatMap(directory =>
     .map(file => directory === '.' ? file : `${directory}/${file}`)
 ).filter(file => !Object.hasOwn(retiredPages, `/${file}`));
 const quickForm = /<form\b(?=[^>]*\bdata-quick-form="true")[^>]*>[\s\S]*?<\/form>/g;
-const heroInquiryPages = new Set(['non-qm-loans.html', 'investor-loans.html', 'loans/jumbo.html', 'buy-before-you-sell-austin.html']);
 const fieldset = /<fieldset\b(?=[^>]*\bdata-journey-step="2")[^>]*>[\s\S]*?<\/fieldset>/;
 let formCount = 0;
 
@@ -19,17 +18,13 @@ for (const page of pages) {
 
   const updatedMain = main.replace(quickForm, (form, offset) => {
     const preceding = main.slice(0, offset);
-    const hasHeroInquiry = heroInquiryPages.has(page) &&
-      /class="se-hero-copy"[\s\S]*?<p class="(?:hub-hero-body|se-description)">[^<]+<\/p>[\s\S]*?<section class="se-hero-form" id="next-step"/.test(preceding) &&
-      /id="can-i-qualify"[\s\S]*?<h2\b[^>]*>[^<]+<\/h2>\s*(?:<\/div>\s*<div>\s*)?<p id="direct-answer">[^<]+<\/p>/.test(main.slice(offset + form.length));
-    const hasProgramHeroInquiry =
-      /<main\b[^>]*class="[^"]*\bloan-program-layout\b[^"]*"/.test(preceding) &&
-      /class="se-hero-copy"[\s\S]*?<p class="se-description loan-program-hero-body">\s*[^<\s][\s\S]*?<\/p>[\s\S]*?<section class="se-hero-form" id="next-step"/.test(preceding) &&
-      /<section\b[^>]*id="can-i-qualify"[^>]*>[\s\S]*?<h2\b[^>]*>[^<]+<\/h2>[\s\S]*?<p id="direct-answer">\s*[^<\s][\s\S]*?<\/p>/.test(main.slice(offset + form.length));
     const hasPrecedingEducation =
       /<h2\b[^>]*>[\s\S]*?<\/h2>[\s\S]*?<\/section>[\s\S]*?id="pilot-contact-heading"/.test(preceding);
-    if (!/<\/h1>\s*<p\b/.test(preceding) || !(hasPrecedingEducation || hasHeroInquiry || hasProgramHeroInquiry)) {
-      throw new Error(`${page} must show a direct answer and loan education alongside the hero form or before the inquiry form.`);
+    const afterForm = main.slice(offset + form.length);
+    if (!/<\/h1>\s*<p\b/.test(preceding) || !hasPrecedingEducation ||
+        !/href="#next-step"[\s\S]*?id="faq"[\s\S]*?id="next-step"/.test(preceding) ||
+        /<(?:h2|section)\b/i.test(afterForm)) {
+      throw new Error(`${page} must link to one closing inquiry section after the loan details and FAQs.`);
     }
     formCount += 1;
     if (!fieldset.test(form)) throw new Error(`${page} is missing the loan inquiry fieldset.`);

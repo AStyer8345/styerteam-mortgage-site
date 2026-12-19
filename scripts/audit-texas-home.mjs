@@ -25,6 +25,17 @@ for (const path of ['self-employed-mortgage-austin.html','dallas-fort-worth-mort
   assert.ok(links.some(t => attr(t,'href') === '/' + path), 'Missing regional link to ' + path);
   assert.ok(read(path).length, 'Empty regional page ' + path);
 }
+const cards = html.match(/<section\b[^>]*id="who-i-help"[^>]*>([\s\S]*?)<\/section>/i)?.[1];
+assert.ok(cards, 'Missing borrower cards');
+const routes = [
+  '/self-employed-mortgage-austin.html', '/investor-loans.html', '/resources/first-time-buyer-guide/',
+  '/loans/va.html', '/buy-before-you-sell-austin.html', '/asset-depletion-mortgage-texas.html'
+];
+const cardLinks = tags('a', cards);
+assert.deepEqual(cardLinks.map(t => attr(t, 'href')), routes, 'One destination per borrower card');
+assert.ok(cardLinks.every(t => attr(t, 'class') === 'tx-guide'), 'Make the whole card a link');
+for (const route of routes) assert.ok(read(route.slice(1) + (route.endsWith('/') ? 'index.html' : '')).length, route);
+
 const forms = [...html.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map(m => m[0]);
 const form = only(forms.filter(s => tags('textarea',s).some(t => attr(t,'name') === 'message') ||
   attr(tags('form',s)[0],'name') === 'contact'), 'homepage inquiry form');
