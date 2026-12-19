@@ -1,4 +1,13 @@
-## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (preview, awaiting Adam's approval)
+## 2026-12-18 — Direct answers in five more guides (preview, awaiting Adam's approval)
+
+- 1099 by payer: three FAQ answers and one body sentence now state the answer instead of deferring to underwriting or "the program" (new contract, W-2 to 1099, W-2 alongside 1099, lower deposits).
+- P&L deposit review: own bookkeeping report, different CPA firm and processor-fee answers now state the requirement shown in the guide.
+- Asset utilization: joint account with a parent answers "only if your parent is also on the loan."
+- Should I refinance: break-even answer gives the formula; the credit-card answer drops an unrelated pricing sentence.
+- FHA vs conventional: mortgage insurance answer states the 10% down / 11 year rule (HUD); conforming limit FAQ now labels $832,750 as 2026 and $855,400 as 2027 (FHFA).
+- Not changed, waiting on Adam: refinance timeline number, P&L depreciation add-back, minimum 1099 history, FHA vs conventional minimum down payment figures, 2027 FHA county limits.
+
+## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (published December 17 as #139)
 
 - The visit's arrival source (Google, ChatGPT, a tagged link) is now recorded once per visit, so a form on a second page reports it instead of `site_navigation`.
 - Campaign tags are now saved for the visit on every page (analytics.js), so a tagged visit that lands on a blog or guide page still reports its campaign on a later form. Homepage loader versions for analytics.js and utm.js bumped so returning visitors get the update.
