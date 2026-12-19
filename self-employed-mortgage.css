@@ -35,9 +35,16 @@
 .self-employed-layout :where(section[id], h3[id], details[id], .se-shell[id]) {
   scroll-margin-top: var(--se-anchor);
 }
+/* Loan pages have a local review form. Avoid competing fixed actions over the fields. */
+body:has(main.self-employed-layout #next-step.se-hero-form) :is(.advisory-contact-bar, .pilot-mobile-actions) {
+  display: none !important;
+}
 /* The page already reserves 96px (160px on phones) above anchor targets. */
 body.simple main.self-employed-layout #next-step.se-hero-form {
   padding: 0 !important;
+}
+body.simple main.self-employed-layout #next-step.se-hero-form,
+body.simple main.self-employed-layout #next-step .loan-program-anchor#quick-options {
   scroll-margin-top: clamp(0px, 6.15vw - 80px, 46px) !important;
 }
 .self-employed-layout :where(.se-hero, .se-band) :is(a, button, input, select, textarea, summary):focus-visible {
