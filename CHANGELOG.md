@@ -1,3 +1,7 @@
+## 2026-12-19 — Bastrop County septic installation costs
+
+- Added a dated aerobic installation estimate and source to the Austin-area acreage checklist. Buyers can check the site quote against their builder’s price. Preserved the EPA inspection link and updated the guide’s sitemap date.
+
 ## 2026-12-18 — Lead backup alert, form funnel tracking, current numbers (preview, awaiting Adam's approval)
 
 - Backup alert: when LoanOS fails to save a real website lead, netlify/functions/lead-intake.js now posts the contact details to `LEAD_FAILURE_ALERT_URL`. That is an n8n workflow (MiwO09QXSSWrcvOs, "Styer Team — Missed Website Lead Backup Alert") that emails adamstyer@gorascal.com. Test and preview traffic and quarantined leads never alert. The alert cannot change the visitor's response.
