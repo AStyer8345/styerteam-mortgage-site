@@ -1,11 +1,12 @@
-## 2026-12-18 — Direct answers in five more guides (preview, awaiting Adam's approval)
+## 2026-12-18 — Direct answers in five more guides (approved by Adam December 18)
 
 - 1099 by payer: three FAQ answers and one body sentence now state the answer instead of deferring to underwriting or "the program" (new contract, W-2 to 1099, W-2 alongside 1099, lower deposits).
 - P&L deposit review: own bookkeeping report, different CPA firm and processor-fee answers now state the requirement shown in the guide.
 - Asset utilization: joint account with a parent answers "only if your parent is also on the loan."
 - Should I refinance: break-even answer gives the formula; the credit-card answer drops an unrelated pricing sentence.
 - FHA vs conventional: mortgage insurance answer states the 10% down / 11 year rule (HUD); conforming limit FAQ now labels $832,750 as 2026 and $855,400 as 2027 (FHFA).
-- Not changed, waiting on Adam: refinance timeline number, P&L depreciation add-back, minimum 1099 history, FHA vs conventional minimum down payment figures, 2027 FHA county limits.
+- From Adam (December 18): a refinance typically takes 30 days; a P&L loan does not add depreciation back; conventional minimum down payment is 3% for first-time buyers and 5% otherwise unless HomeReady or Home Possible applies, FHA 3.5%; the 1099 guide now points short-history contractors to the one-year full documentation loan.
+- Still open: 2027 FHA county limits, conventional purchase close time.
 
 ## 2026-12-17 — Audit fixes: menus, lead source, redirects, consent, guardrails (published December 17 as #139)
 
