@@ -21,6 +21,7 @@
 //   LOANOS_URL                     — base URL to LoanOS (e.g. https://app.loanos.io)
 //   LOANOS_AGENT_SECRET            — bearer token for /api/intake/inquiries
 //   N8N_WEB_LEAD_URL               — optional override for active Web Lead Automation webhook
+//   LEAD_FAILURE_ALERT_URL         — optional webhook that emails Adam when LoanOS fails to save a lead
 
 const crypto = require("crypto");
 const { qualifyLead } = require("./lib/lead-qualification");
@@ -195,6 +196,19 @@ exports.handler = async (event) => {
   try { captured = await createLoanosContact(leadPayload); }
   catch (error) {
     console.error("[lead-intake] LoanOS capture failed", { upstreamStatus: error.status ?? null, reason: error.code ?? "network_error" });
+    // LoanOS did not save this lead. Send the contact details straight to the
+    // backup alert so the request is not lost. A quarantined lead is already
+    // stored in LoanOS for review, and test or preview traffic never alerts.
+    if (!isTest && error.code !== "quarantined") {
+      await sendMissedLeadAlert({
+        inquiry_id: inquiryId, name: [firstName, lastName].filter(Boolean).join(" "), email, phone,
+        loan_type: loanGoal || "", preferred_follow_up: body.preferred_follow_up || "",
+        message: String(firstText(body.situation, body.notes, body.message) || "").slice(0, 2000),
+        page_url: body.page_url || body.source_page || "", source: body.source || leadSource || "",
+        reason: `${error.code ?? "network_error"}${error.status ? " (HTTP " + error.status + ")" : ""}`,
+        created_at: new Date().toISOString(),
+      });
+    }
     return respond(502, { success: false, captured: false, ownerNotified: null, error: "Inquiry capture unavailable; retry with the same inquiry ID" });
   }
   // Requested scenario contact is separate from optional marketing enrollment.
@@ -218,6 +232,26 @@ exports.handler = async (event) => {
     loanos: "ok", webLeadAutomation: skipN8n ? "skipped-test" : delivery.status === "fulfilled" ? "accepted" : "pending-recovery",
     qualification: { tier: qualification.tier, score: qualification.score } });
 };
+
+// Optional. Set LEAD_FAILURE_ALERT_URL to a webhook that emails Adam. It is
+// called only when LoanOS fails to save a real lead, and never throws.
+async function sendMissedLeadAlert(lead) {
+  const url = process.env.LEAD_FAILURE_ALERT_URL || "";
+  if (!url) return false;
+  try {
+    const response = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(lead),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!response.ok) console.error("[lead-intake] Missed-lead alert rejected", { status: response.status });
+    return response.ok;
+  } catch (alertError) {
+    console.error("[lead-intake] Missed-lead alert failed", { reason: alertError.name });
+    return false;
+  }
+}
 
 async function dispatchWebLead(inquiryId) {
   const response = await fetch(N8N_WEB_LEAD_URL, {

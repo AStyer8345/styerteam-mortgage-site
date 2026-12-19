@@ -1,3 +1,10 @@
+## 2026-12-18 — Lead backup alert, form funnel tracking, current numbers (preview, awaiting Adam's approval)
+
+- Backup alert: when LoanOS fails to save a real website lead, netlify/functions/lead-intake.js now posts the contact details to `LEAD_FAILURE_ALERT_URL`. That is an n8n workflow (MiwO09QXSSWrcvOs, "Styer Team — Missed Website Lead Backup Alert") that emails adamstyer@gorascal.com. Test and preview traffic and quarantined leads never alert. The alert cannot change the visitor's response.
+- Funnel tracking: brought in only the form measurements from `codex/recovery-with-programs-1217` (situation-journeys.js and scripts/site-analytics-client.mjs). Forms now report started, invalid, attempted, accepted and failed, with a fixed route label and no contact data. The branch's CTA wording, chat preview and content links were not brought in.
+- Numbers: bank statement credit score is 680 on the detailed bank statement guide and the business-owner guide (was 620 to 660), matching Adam's December 17 answer; content baseline updated for that approved change. Buy-before-you-sell says conventional loans start at 620. FHA limits for Travis and Williamson counties are labelled 2026 and 2027 (unchanged at $571,550).
+- Still open: generic non-QM and 1099 pages still say "620 to 660"; `/api/subscribe-lead`.
+
 ## 2026-12-18 — Direct answers in five more guides (approved by Adam December 18)
 
 - 1099 by payer: three FAQ answers and one body sentence now state the answer instead of deferring to underwriting or "the program" (new contract, W-2 to 1099, W-2 alongside 1099, lower deposits).
