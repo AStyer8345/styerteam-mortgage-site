@@ -1,3 +1,10 @@
+## 2026-12-20 — Search and accessibility preview
+
+- Restored two article section links and the Realtor reviews destination. Updated only those two same-page link assertions in the content baseline.
+- Corrected heading levels or added screen-reader section headings on 12 pages. Added the existing site icons to 10 pages. Gave the construction FAQ its matching question and inset the answers.
+- Aligned FAQ text with visible answers, added author references and publication dates to the March 4 newsletters, and reconciled 47 blog modification dates with earlier releases. The August 21 meta description edit to the June 14 buy-before-selling article did not change the article itself.
+- Updated the offline homepage test to verify that ordinary campaign attribution survives and internal QA labels are excluded. No changes to live tracking, form processing, borrower cards, or security controls.
+
 ## 2026-12-19 — Bastrop County septic installation costs
 
 - Added a dated aerobic installation estimate and source to the Austin-area acreage checklist. Buyers can check the site quote against their builder’s price. Preserved the EPA inspection link and updated the guide’s sitemap date.

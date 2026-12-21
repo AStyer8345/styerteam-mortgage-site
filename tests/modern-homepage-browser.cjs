@@ -32,7 +32,9 @@ async function check(browser, width, mode) {
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
     page.on('pageerror', e => errors.push(e.message));
-    await page.goto(origin + '/?utm_source=local-check');
+    // QA labels are intentionally filtered. Check both filtering and ordinary attribution.
+    const campaign = mode === 'failure' ? 'local-check' : 'newsletter';
+    await page.goto(origin + '/?utm_source=' + campaign);
     const form = page.locator('#form-homepage-contact');
     const message = form.locator('#message');
     const submit = form.locator('button[type=submit]');
@@ -99,7 +101,8 @@ async function check(browser, width, mode) {
       const a = JSON.parse(calls.find(c => c.path === primary).body);
       const b = new URLSearchParams(calls.find(c => c.path === '/').body);
       assert.ok(a.inquiry_id && a.inquiry_id === b.get('inquiry_id'));
-      assert.equal(a.utm_source, 'local-check');
+      assert.equal(a.utm_source, campaign === 'local-check' ? '' : campaign);
+      assert.equal(b.get('utm_source'), a.utm_source);
       assert.equal(a.source, mode === 'backup' ? 'homepage_question' : 'homepage_preapproval');
       assert.equal(a.intent, mode === 'backup' ? 'general' : 'purchase');
       assert.ok(a.situation.includes(note));
