@@ -1,3 +1,9 @@
+## 2026-12-21 — Mortgage glossary analytics (local review)
+
+- Reproduced the error in Chrome. The VA Loan heading occupied `window.va` before Vercel could initialize. The shared analytics script now clears that reference only when it points to the element with ID `va`. The heading and anchor are unchanged.
+- Added an offline Chrome test for the anchor, tracker startup, clean URL, existing tracker and four click types at 390 and 1440 pixels. Run `node tests/glossary-analytics-browser.cjs` after `CONTEXT=deploy-preview VERCEL_ENV=preview npm run build` with Playwright available.
+- All 155 packaged pages loaded without uncaught errors. Only the analytics script and its cache version changed in the public package. All 31 focused tests and 25 mocked homepage checks passed. Live collection awaits deployment approval.
+
 ## 2026-12-21 — Three short mortgage URLs (local review)
 
 - Added exact 301s from `/self-employed-mortgages`, `/dscr-loans` and `/mortgage-payment-calculator` to the existing self-employed guide, Texas DSCR guide and payment calculator. Kept the existing canonical pages and query handling.

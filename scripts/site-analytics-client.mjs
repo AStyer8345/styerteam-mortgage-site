@@ -20,6 +20,12 @@ function installAnalytics(page) {
   // origin-only referrer policy for requests sent to the collection endpoints.
   const safeReferrer = !referrer || (referrerOrigin && document.referrer === referrerOrigin + '/');
 
+  // Browsers expose the glossary's #va heading as window.va. Let Vercel
+  // install its queue while preserving the anchor and any existing tracker.
+  if (window.va && window.va === document.getElementById('va')) {
+    window.va = undefined;
+  }
+
   inject({
     mode: 'production',
     beforeSend: event => safeReferrer ? { ...event, url: pageLocation } : null,
