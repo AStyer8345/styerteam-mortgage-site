@@ -18,9 +18,9 @@ Follow the [guide workflow](SPECIALTY-GUIDE-WORKFLOW.md). Dates are Central time
 | Texas home equity | How much equity is accessible? | Candidate | Pending | — | — | At drafting |
 | Buy before selling | When can a departing payment be excluded? | Candidate | Pending | — | — | At drafting |
 
-## Product page layout preview · December 19, 2026
+## Product page layout · December 21, 2026
 
-The homepage cards and inquiry placement on 23 loan pages are pending approval. Guide content, example calculations, destinations and source review dates are unchanged. Compare qualified inquiries per 1,000 landing visits after release. No conversion change has been measured.
+Adam approved the homepage cards and inquiry placement on 23 loan pages for publication. Guide content, example calculations, destinations and source review dates are unchanged. Compare qualified inquiries per 1,000 landing visits after release. No conversion change has been measured.
 
 ## Measurement dates
 
