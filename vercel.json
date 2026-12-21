@@ -11,6 +11,21 @@
   },
   "redirects": [
     {
+      "source": "/self-employed-mortgages",
+      "destination": "https://styerteam.com/self-employed-mortgage-austin.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dscr-loans",
+      "destination": "https://styerteam.com/dscr-loans-texas.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/mortgage-payment-calculator",
+      "destination": "https://styerteam.com/calculator-payment.html",
+      "statusCode": 301
+    },
+    {
       "source": "/loans/conventional",
       "destination": "https://styerteam.com/loans/conventional.html",
       "statusCode": 301

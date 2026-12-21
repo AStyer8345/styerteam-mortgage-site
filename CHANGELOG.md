@@ -1,3 +1,9 @@
+## 2026-12-21 — Three short mortgage URLs (local review)
+
+- Added exact 301s from `/self-employed-mortgages`, `/dscr-loans` and `/mortgage-payment-calculator` to the existing self-employed guide, Texas DSCR guide and payment calculator. Kept the existing canonical pages and query handling.
+- Tested all three paths on the primary, www and retired mortgage hosts with and without campaign parameters. The Vercel preview build preserved all packaged files except `_redirects`.
+- Investigated 215 Meta image requests ending in `/null` from November 21 through December 20 Central time. They stopped December 10. Neither the December 10 nor the current package reproduced them offline. No redirect or tracking change for these paths.
+
 ## 2026-12-21 — Homepage cards and loan inquiry placement
 
 - Made all six borrower cards full links. Business owners now reach the self-employed guide. Kept the income question in the homepage FAQ.

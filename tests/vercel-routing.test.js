@@ -2,6 +2,28 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 
+test('short mortgage URLs resolve directly to canonical pages with attribution intact', async () => {
+  const { matchRequest } = await import('../scripts/vercel-config.mjs');
+  const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
+  const aliases = {
+    '/self-employed-mortgages': '/self-employed-mortgage-austin.html',
+    '/dscr-loans': '/dscr-loans-texas.html',
+    '/mortgage-payment-calculator': '/calculator-payment.html',
+  };
+  const query = '?utm_source=chatgpt.com&utm_campaign=loan%20review&gclid=example';
+  for (const [source, target] of Object.entries(aliases)) {
+    assert.ok(fs.existsSync(target.slice(1)), target);
+    assert.equal(matchRequest(config, { path: target }), null, target);
+    for (const host of ['styerteam.com', 'www.styerteam.com', 'styermortgage.com', 'www.styermortgage.com']) {
+      for (const suffix of ['', query]) {
+        assert.deepEqual(matchRequest(config, { host, path: source + suffix }), {
+          kind: 'redirect', status: 301, destination: 'https://styerteam.com' + target + suffix,
+        }, host + source + suffix);
+      }
+    }
+  }
+});
+
 test('committed vercel.json matches the Netlify redirect and header sources', async () => {
   const { buildConfig, publicConfig, matchRequest } = await import('../scripts/vercel-config.mjs');
   const { published, blocked } = publicConfig(buildConfig());

@@ -1,3 +1,8 @@
+# Short mortgage aliases. Send legacy hosts directly to the canonical page too.
+/self-employed-mortgages       https://styerteam.com/self-employed-mortgage-austin.html  301!
+/dscr-loans                    https://styerteam.com/dscr-loans-texas.html               301!
+/mortgage-payment-calculator   https://styerteam.com/calculator-payment.html             301!
+
 # Consolidated community guides. Match before the legacy-domain catch-all.
 /liberty-hill-mortgage-lender.html  https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill  301!
 /liberty-hill-mortgage-lender  https://styerteam.com/austin-area-mortgage-lender.html#liberty-hill  301!
