@@ -281,22 +281,20 @@
 #tx-home #who-i-help .tx-guide h3,#tx-home .tx-stories strong{font:500 clamp(23px,1.8vw,31px)/1.12 var(--serif)!important;letter-spacing:-.025em!important;color:var(--ink)!important;margin:21px 22px 10px!important;text-align:left!important}
 #tx-home #who-i-help .tx-guide p,#tx-home .tx-stories article p{padding:0 22px!important}
 #tx-home .tx-guide-sub{display:none}
-#tx-home .tx-guide-link,#tx-home .tx-asset-link,#tx-home .tx-stories a{margin:auto 0 0!important;padding:20px 22px 23px!important;font:600 15px var(--sans)!important;color:var(--ink)!important;text-decoration:underline!important;text-underline-offset:4px}
-#tx-home .tx-guide-link:first-of-type:after,#tx-home .tx-stories a:after{content:"";position:absolute;inset:0}
+#tx-home .tx-guide-link,#tx-home .tx-stories a{margin:auto 0 0!important;padding:20px 22px 23px!important;font:600 15px var(--sans)!important;color:var(--ink)!important;text-decoration:underline!important;text-underline-offset:4px}
+#tx-home .tx-guide:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+#tx-home .tx-stories a:after{content:"";position:absolute;inset:0}
 #tx-home :is(.tx-guide,.tx-stories article):is(:hover,:focus-within){box-shadow:0 6px 20px #12232f1c}
 #tx-home .tx-stories{margin:30px 0 22px}
 #tx-home :is(#who-i-help,#how-it-works,#why-adam,#programs) .m-more-btn{display:none!important}
 #tx-home :is(#who-i-help,#how-it-works,#why-adam,#programs) .m-collapsible{max-height:none!important;mask-image:none!important;overflow:visible!important}
 @media(max-width:960px){#tx-home .tx-guide-grid,#tx-home .tx-stories{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:660px){#tx-home .tx-guide-grid,#tx-home .tx-stories{grid-template-columns:1fr}}
-#tx-home .tx-guide-back:has(a+a){display:flex;flex-direction:column;flex:1}
-#tx-home .tx-guide-link + .tx-guide-link{position:relative;align-self:flex-start;margin:0!important;padding-top:10px!important}
-#tx-home .tx-guide-link:has(+ a){padding-bottom:10px!important}
 @media(max-width:660px){
  #tx-home .tx-guide-img{aspect-ratio:2.85}
  #tx-home #who-i-help .tx-guide h3{margin:16px 18px 8px!important}
  #tx-home #who-i-help .tx-guide p{padding-inline:18px!important;font-size:15px!important}
- #tx-home .tx-guide-link,#tx-home .tx-asset-link{padding:15px 18px!important}
+ #tx-home .tx-guide-link{padding:15px 18px!important}
 }
 @media(min-width:751px) and (max-width:1100px){
  #tx-home .tx-regions .tx-inner{justify-content:center}

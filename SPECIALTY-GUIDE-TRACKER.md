@@ -18,6 +18,10 @@ Follow the [guide workflow](SPECIALTY-GUIDE-WORKFLOW.md). Dates are Central time
 | Texas home equity | How much equity is accessible? | Candidate | Pending | — | — | At drafting |
 | Buy before selling | When can a departing payment be excluded? | Candidate | Pending | — | — | At drafting |
 
+## Product page layout · December 21, 2026
+
+Adam approved the homepage cards and inquiry placement on 23 loan pages for publication. Guide content, example calculations, destinations and source review dates are unchanged. Compare qualified inquiries per 1,000 landing visits after release. No conversion change has been measured.
+
 ## Measurement dates
 
 The bank statement, DSCR, asset utilization, K-1, 1099 and P&L guide revisions reach days 30, 60 and 90 on January 16, February 15 and March 17, 2027. Set the corresponding dates for each additional release once live. No performance figures have been verified for this batch. Keep detailed traffic and lead data private. Compare results in the existing website reviews.
