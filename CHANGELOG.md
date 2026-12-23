@@ -1,3 +1,21 @@
+## 2026-12-22 — Audit batch 1 (preview pending approval)
+
+Adam approved the listed removals for preview. Refreshed only these nine page baselines and sitemap dates. The loan page snapshots also reflect the existing position of their inquiry headings.
+
+- `1099-only-mortgage-texas.html` gives the 660 minimum.
+- `non-qm-loans.html` separates bank statement, 1099 and DSCR scores.
+- `investor-loans.html` gives the DSCR range and additional equity option.
+- `loans/investment.html` separates the one-to-four-unit guidance from larger rentals.
+- `dscr-cash-out-refinance-texas.html` gives the 660 to 680 range and 620 equity option.
+- `blog/2026-06-05-dscr-airbnb-str-loan-texas.html` uses 660 for short-term rentals and keeps the visible FAQ and JSON-LD identical.
+- `bank-statement-loans.html` clarifies deposits, the 680 score, documentation and expenses, synchronizes the FAQ and keeps mobile table amounts together.
+- `austin-mortgage-rates.html` explains quote comparisons. Removed the rate widget, fetch, contents link and response promises. The updater reads public `/rates.json` for weekly differences, so the data file and function remain unchanged.
+- `index.html` links the cards section to Products, combines the four steps and service summary, and removes the loan table and final two links. Restored the existing mobile question button. The homepage audit and browser tests now cover the three remaining form links.
+
+The shared header and article menus omit Construction. Verified all 153 packaged standard headers, the Products table, sitemap and construction page. All nine loan destinations from the former table are in the Products page body. No inbound programs or why-adam fragments were found.
+
+Preview build passed. No new test failures compared with main. All 25 offline homepage browser checks passed. Checked the homepage, bank statement, rates and Products pages at 320, 390, 768 and 1440 pixels. No production forms submitted.
+
 ## 2026-12-21 — Mortgage glossary analytics (local review)
 
 - Reproduced the error in Chrome. The VA Loan heading occupied `window.va` before Vercel could initialize. The shared analytics script now clears that reference only when it points to the element with ID `va`. The heading and anchor are unchanged.

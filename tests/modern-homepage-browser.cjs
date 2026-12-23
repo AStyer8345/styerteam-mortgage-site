@@ -39,6 +39,10 @@ async function check(browser, width, mode) {
     const message = form.locator('#message');
     const submit = form.locator('button[type=submit]');
     const checkbox = form.locator('input[type=checkbox][name=tcpa_consent]');
+    const askAboutIncome = async () => {
+      await page.locator('#faq .accordion-button').filter({ hasText: "How do I get pre-approved if I'm self-employed" }).click();
+      await page.locator('[data-source="homepage_income"]').click();
+    };
     const fit = async () => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Horizontal overflow');
     await fit();
     assert.ok(await page.locator('h1').isVisible());
@@ -63,13 +67,18 @@ async function check(browser, width, mode) {
         await page.locator('.tx-bio summary').click();
         await page.locator('[data-source="homepage_preapproval"]').click();
         await message.fill(note);
-        await page.locator('[data-source="homepage_question"]').click();
+        await askAboutIncome();
+        assert.equal(await form.locator('[name=source]').inputValue(), 'homepage_income');
         assert.equal(await message.inputValue(), note);
         assert.equal(await message.evaluate(e => e.required), false);
         await message.fill('');
       }
       if (mode !== 'backup') await page.locator('[data-source="homepage_preapproval"]').click();
-      else await page.locator('[data-source="homepage_question"]').click();
+      else if (width <= 768) {
+        await page.locator('#how-it-works').evaluate(el => el.scrollIntoView());
+        await page.locator('#sticky-mobile-bar [data-source="homepage_sticky_mobile"]').click();
+        await page.locator('#sticky-mobile-bar').waitFor({state: 'hidden'});
+      } else await askAboutIncome();
       await page.waitForFunction(() => document.querySelector('#form-homepage-contact').noValidate);
       assert.equal(await message.inputValue(), '');
       assert.equal(await message.evaluate(e => e.required), mode !== 'backup');
@@ -111,7 +120,7 @@ async function check(browser, width, mode) {
       const b = new URLSearchParams(calls.find(c => c.path === '/').body);
       assert.ok(a.inquiry_id && a.inquiry_id === b.get('inquiry_id'));
       assert.equal(a.utm_source, source === 'local-check' ? '' : source);
-      assert.equal(a.source, mode === 'backup' ? 'homepage_question' : 'homepage_preapproval');
+      assert.equal(a.source, mode === 'backup' ? (width <= 768 ? 'homepage_sticky_mobile' : 'homepage_income') : 'homepage_preapproval');
       assert.equal(a.intent, mode === 'backup' ? 'general' : 'purchase');
       assert.ok(a.situation.includes(note));
       assert.equal(b.get('situation'), a.situation);

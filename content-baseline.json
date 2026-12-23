@@ -1,12 +1,11 @@
 {
  "1099-only-mortgage-texas.html": {
-  "words": 2012,
+  "words": 2014,
   "title": "1099 Mortgages in Austin, TX | Home Loans for Independent Contractors",
   "description": "Earn 1099 income in Austin? Qualify for a mortgage using up to 90% of your gross 1099 earnings, without tax returns. Compare 1099 loan options with Adam Styer.",
   "headings": [
    "h1: 1099 Income Mortgages in Austin, TX",
    "h2: Quick Summary: How 1099 Mortgages Work in Texas",
-   "h2: Tell me about your 1099 income",
    "h2: The Problem: Smart Deductions Make You Look Under-Qualified on Paper",
    "h3: Why Guessing With a Retail Bank Costs You",
    "h2: The Solution: Qualify on Gross 1099 Earnings",
@@ -20,6 +19,7 @@
    "h3: Pick your best option in writing",
    "h2: Common Questions About 1099 Mortgages in Austin",
    "h2: Related Guides",
+   "h2: Tell me about your 1099 income",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
@@ -751,12 +751,11 @@
   ]
  },
  "austin-mortgage-rates.html": {
-  "words": 2093,
-  "title": "Austin Mortgage Rates Today | Adam Styer | NMLS #513013",
-  "description": "Current Austin TX mortgage rates 2026. See what's moving rates, compare loan types, and get a free rate quote from a mortgage broker. NMLS #513013.",
+  "words": 2019,
+  "title": "How Austin Mortgage Rates Work | Adam Styer",
+  "description": "What moves Austin mortgage rates, what changes the rate you're offered, and how to compare quotes on rate, points, fees and cash to close.",
   "headings": [
-   "h1: Austin Mortgage Rates Today",
-   "h2: Austin Mortgage Rate Snapshot",
+   "h1: How Austin Mortgage Rates Work",
    "h2: Austin Mortgage Rates in 2026 — What You Need to Know",
    "h3: What Drives Mortgage Rates Day to Day",
    "h2: What Affects Your Personal Rate",
@@ -801,7 +800,6 @@
    "Can a mortgage broker get me a lower rate than my bank?": []
   },
   "links": [
-   "#guide-section-1",
    "#guide-section-10",
    "#guide-section-2",
    "#guide-section-3",
@@ -963,14 +961,13 @@
   ]
  },
  "bank-statement-loans.html": {
-  "words": 1658,
+  "words": 1646,
   "title": "Bank Statement Loans in Texas: Requirements | Adam Styer",
   "description": "Self-employed in Texas? See how lenders turn 12 or 24 months of eligible deposits into qualifying income and which documents to gather.",
   "headings": [
    "h1: Bank Statement Loans in Texas",
    "h2: How do lenders use bank statements?",
    "h3: Count eligible deposits",
-   "h2: Tell me about your business income",
    "h2: Bank statement loan requirements",
    "h2: How business expenses affect qualifying income",
    "h3: What 12 months versus 24 months can do to your income estimate",
@@ -988,6 +985,7 @@
    "h3: Which deposits do lenders usually exclude?",
    "h3: Can a bank statement loan be used to refinance?",
    "h3: What happens if a bank statement is missing?",
+   "h2: Tell me about your business income",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
@@ -1011,7 +1009,8 @@
    ],
    "What are the bank statement loan requirements?": [
     "12",
-    "24"
+    "24",
+    "680"
    ],
    "Can I use business bank statements to qualify for a mortgage?": [],
    "Should I use 12 or 24 months of bank statements?": [],
@@ -4304,7 +4303,7 @@
   ]
  },
  "blog/2026-06-05-dscr-airbnb-str-loan-texas.html": {
-  "words": 3220,
+  "words": 3212,
   "title": "DSCR Loans for Airbnb / Short-Term Rentals in Texas (2026)",
   "description": "DSCR financing for Airbnb and VRBO rentals in Texas — how STR income is calculated, which lenders accept it, and what local ordinances do. NMLS #513013.",
   "headings": [
@@ -4359,7 +4358,7 @@
     "25"
    ],
    "What credit score do I need for a DSCR STR loan?": [
-    "680",
+    "660",
     "740"
    ],
    "Can I get a DSCR loan for a Hill Country Airbnb?": [
@@ -9928,14 +9927,12 @@
   ]
  },
  "dscr-cash-out-refinance-texas.html": {
-  "words": 2435,
+  "words": 2444,
   "title": "Rental Property Cash-Out Refinance in Austin, TX | DSCR & Conventional",
   "description": "Pull equity out of your Texas rental property to buy your next deal or fund renovations, with DSCR (no tax returns) or conventional options. Talk to Adam Styer.",
   "headings": [
    "h1: Rental Property Cash-Out Refinance in Austin, TX",
    "h2: How Rental Cash-Out Refinances Work in Texas",
-   "h2: Tell me about the rental you want to refinance",
-   "h3: Your attached estimate",
    "h2: Your Equity Is Trapped While Great Deals Pass You By",
    "h3: Why Retail Banks Stall Rental Cash-Out Refinances",
    "h2: Compare DSCR and Conventional Cash-Out Side-by-Side",
@@ -9955,6 +9952,8 @@
    "h3: Start with the written payoff and current payment",
    "h3: Related Guides and Calculators",
    "h2: Common Questions About Rental Cash-Out Refinances in Austin",
+   "h2: Tell me about the rental you want to refinance",
+   "h3: Your attached estimate",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
@@ -11883,7 +11882,7 @@
   ]
  },
  "index.html": {
-  "words": 2558,
+  "words": 2223,
   "title": "Texas Mortgages for Self-Employed Buyers & Investors | Adam Styer",
   "description": "Texas home loans for business owners, 1099 earners and investors. Bank statement, DSCR, asset utilization and jumbo loans, plus conventional, FHA and VA.",
   "headings": [
@@ -11896,22 +11895,15 @@
    "h3: I need to buy before I sell",
    "h3: I want to qualify with my assets",
    "h2: Four steps to a clearer mortgage plan.",
-   "h3: Talk through your plans",
-   "h3: Compare your numbers",
-   "h3: Prepare your file",
-   "h3: Stay informed through closing",
+   "h3: Talk with me directly.",
+   "h3: Compare your numbers.",
+   "h3: Prepare your file early.",
+   "h3: Stay informed through closing.",
    "h2: What borrowers say about working with us",
    "h2: Two banks said no. She bought the house.",
-   "h2: Know your numbers. Know who to call.",
-   "h3: Direct access to me",
-   "h3: The loan that fits your file",
-   "h3: Cash to close and cash left over",
-   "h3: A stronger start",
-   "h3: Your Realtor stays informed",
    "h2: Hi, I’m Adam Styer.",
    "h2: What would you like to figure out?",
    "h2: Tell me what you're trying to do.",
-   "h2: Which loan fits your situation?",
    "h2: Texas mortgage FAQs",
    "h2: Loans",
    "h2: Guides",
@@ -11962,7 +11954,6 @@
    "/blog.html",
    "/blog/2026-08-06-asset-depletion-loan-case-study-former-cfo.html",
    "/buy-before-you-sell-austin.html",
-   "/calculator-affordability.html",
    "/calculator-payment.html",
    "/calculators.html",
    "/contact.html",
@@ -11987,7 +11978,6 @@
    "/mortgage-resources-for-cpas-texas.html",
    "/mortgage-strategies-financial-advisors-texas.html",
    "/non-qm-loans.html",
-   "/one-time-close-construction-loan-texas.html",
    "/p-and-l-mortgage-texas.html",
    "/privacy.html",
    "/products.html",
@@ -12012,13 +12002,12 @@
   ]
  },
  "investor-loans.html": {
-  "words": 1812,
+  "words": 1821,
   "title": "Real Estate Investor Mortgages in Austin, TX | DSCR, Cash-Out & Multi-Property Loans",
   "description": "Scale your Texas rental portfolio with an Austin mortgage broker who owns rentals too. Compare DSCR, Conventional, Short-Term Rental, and Cash-Out Refinance options side-by-side.",
   "headings": [
    "h1: Real Estate Investor Mortgages in Austin, TX",
    "h2: Quick Summary: How Investor Financing Works in Texas",
-   "h2: Tell me about your investment property",
    "h2: The Problem: Traditional Banks Punish Growing Investors",
    "h3: Why Retail Banks Stall Investor Portfolios",
    "h2: The Solution: A Loan Officer Who Thinks Like an Investor",
@@ -12043,6 +12032,7 @@
    "h3: How accurately do lenders estimate Texas property taxes on rentals?",
    "h3: Can I use a HELOAN or cash-out refinance on an existing rental to buy another one?",
    "h3: Do you finance properties outside of Austin?",
+   "h2: Tell me about your investment property",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
@@ -13491,13 +13481,12 @@
   ]
  },
  "loans/investment.html": {
-  "words": 2054,
+  "words": 2058,
   "title": "Investment Property Loans in Austin, TX | Conventional, DSCR & Non-QM",
   "description": "Buying or refinancing a rental property in Austin or Texas? Compare Conventional, DSCR, and Bank Statement investment property loans side-by-side with Austin broker Adam Styer.",
   "headings": [
    "h1: Investment Property Loans in Austin, TX",
    "h2: Quick Summary: How Investment Property Loans Work in Texas",
-   "h2: Tell me about your investment property",
    "h2: The Problem: Every Investor Gets Pushed Into One Box",
    "h3: Why Retail Banks Cost Real Estate Investors Deals",
    "h2: The Solution: Compare Every Investment Loan Path Side-by-Side",
@@ -13522,6 +13511,7 @@
    "h3: Can I buy an investment property in a Texas LLC?",
    "h3: Can I finance a short-term rental (Airbnb or VRBO) in Austin or the Hill Country?",
    "h2: Investment Loan Guides & Calculators",
+   "h2: Tell me about your investment property",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
@@ -15264,13 +15254,12 @@
   ]
  },
  "non-qm-loans.html": {
-  "words": 1936,
+  "words": 1960,
   "title": "Non-QM Loans in Austin, TX | Bank Statement, 1099, P&L & DSCR Mortgages",
   "description": "Explore Non-QM mortgage options in Austin and across Texas. Qualify with bank statements, 1099s, CPA P&Ls, liquid assets, or rental income—no tax returns required.",
   "headings": [
    "h1: Non-QM Loans in Austin, TX",
    "h2: Quick Summary: What Is a Non-QM Loan in Texas?",
-   "h2: Tell me what you’re looking to finance",
    "h2: The Problem: One-Size-Fits-All Banking Punishes Financial Success",
    "h3: Why Traditional Banks Reject Great Borrowers",
    "h2: The Solution: Compare Every Non-QM Loan Program Under One Roof",
@@ -15295,6 +15284,7 @@
    "h3: Can I use a Non-QM loan to buy a primary home, second home, or rental?",
    "h3: Can I refinance out of a Non-QM loan later?",
    "h3: How do I know which Non-QM loan program is right for me?",
+   "h2: Tell me what you’re looking to finance",
    "h2: Loans",
    "h2: Guides",
    "h2: About & Contact",
