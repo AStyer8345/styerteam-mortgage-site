@@ -31,9 +31,10 @@ const routes = [
   '/self-employed-mortgage-austin.html', '/investor-loans.html', '/resources/first-time-buyer-guide/',
   '/loans/va.html', '/buy-before-you-sell-austin.html', '/asset-depletion-mortgage-texas.html'
 ];
-const cardLinks = tags('a', cards);
+const cardLinks = tags('a', cards).filter(t => attr(t, 'class') === 'tx-guide');
+assert.deepEqual(tags('a', cards).map(t => attr(t, 'href')), [...routes, '/products.html'], 'Six cards followed by the comparison link');
 assert.deepEqual(cardLinks.map(t => attr(t, 'href')), routes, 'One destination per borrower card');
-assert.ok(cardLinks.every(t => attr(t, 'class') === 'tx-guide'), 'Make the whole card a link');
+assert.ok(!/id="(?:programs|why-adam-title)"/.test(html), 'Keep the homepage comparison and repeated steps out');
 for (const route of routes) assert.ok(read(route.slice(1) + (route.endsWith('/') ? 'index.html' : '')).length, route);
 
 const forms = [...html.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map(m => m[0]);
@@ -45,7 +46,7 @@ assert.equal(attr(start,'id'),'form-homepage-contact');
 assert.equal(attr(start,'method')?.toUpperCase(),'POST');
 assert.equal(attr(start,'action'),'/contact-thank-you.html');
 only(html.match(/\sid=["']contact-form["']/gi) || [], 'contact anchor');
-for (const source of ['homepage_preapproval','homepage_question','homepage_income']) {
+for (const source of ['homepage_preapproval','homepage_sticky_mobile','homepage_income']) {
   const actions = links.filter(t => attr(t,'data-source') === source);
   assert.ok(actions.length && actions.every(t => attr(t,'href') === '#contact-form'), 'Route to the shared form: ' + source);
   if (source === 'homepage_preapproval') assert.ok(actions.every(t => attr(t,'data-start') === 'letter'), 'Pre-approval must select the letter flow');
@@ -87,7 +88,7 @@ assert.equal(message.required, true, 'Pre-approval must require context');
 assert.equal(message.value, '', 'Never prefill the pre-approval note');
 assert.equal(inquiry.elements.loan_goal.value, 'Purchase');
 message.value = 'My own draft';
-for (const source of ['homepage_income', 'homepage_question']) {
+for (const source of ['homepage_income', 'homepage_sticky_mobile']) {
   choose(source);
   assert.equal(message.required, false);
   assert.equal(message.value, 'My own draft');

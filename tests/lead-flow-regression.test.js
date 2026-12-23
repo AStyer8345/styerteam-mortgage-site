@@ -283,13 +283,12 @@ test('rate JSON updater refuses to stamp incomplete pasted rates as fresh', () =
   assert.doesNotMatch(ratesJsonUpdater, /prev\.adam_rate \?\? null/);
 });
 
-test('Austin rates page handles stale public rate data honestly', () => {
-  assert.match(austinRates, /"dateModified": "2026-08-28"/);
-  assert.match(austinRates, /Austin Mortgage Rate Snapshot/);
-  assert.match(austinRates, /Rate Δ/);
-  assert.match(austinRates, /daysSince/);
-  assert.match(austinRates, /Call for quote/);
-  assert.match(austinRates, /Rate snapshot from/);
+test('Austin rates guide explains quotes without a live widget or response deadline', () => {
+  assert.match(austinRates, /<title>How Austin Mortgage Rates Work \| Adam Styer<\/title>/);
+  assert.match(austinRates, /<h1>How Austin Mortgage Rates Work<\/h1>/);
+  assert.match(austinRates, /rate, points, lender fees and cash to close together/);
+  assert.doesNotMatch(austinRates, /rate-widget|rates\.json|Austin Mortgage Rate Snapshot|href="#guide-section-1"/);
+  assert.doesNotMatch(austinRates, /Austin Mortgage Rates Today|same-day response|written, same-day quotes/i);
   assert.doesNotMatch(austinRates, /Today's Austin Mortgage Rates/);
   assert.doesNotMatch(austinRates, /delivered every Friday/);
 });
