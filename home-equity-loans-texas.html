@@ -373,6 +373,7 @@
       <h1 id="journey-title">Home Equity Loans and HELOCs in Texas</h1>
       <p class="se-description loan-program-hero-body">A home equity loan gives a homeowner a lump sum secured by the home. A home equity line of credit, or HELOC, provides a line that may be drawn on under its terms. Texas homestead rules can limit the amount and structure of either option.</p>
       <div class="se-actions">
+        <a class="se-button se-button--secondary" href="#heloc-calculator" data-native-anchor>Calculate available equity</a>
         <a class="se-button" href="#next-step" data-native-anchor>Tell Me About Your Equity Goals</a>
         <a class="se-button se-button--secondary" href="https://calendly.com/adamstyer/15minutes" rel="noopener" target="_blank">Book a 15-Min Call<span class="gorascal-visually-hidden"> (opens in a new tab)</span></a>
       </div>
@@ -383,6 +384,87 @@
       <p>Updated <time datetime="2026-12-07">December 7, 2026</time></p>
     </div>
   </div>
+</section>
+<section id="heloc-calculator" aria-labelledby="eq-heading">
+<style>
+#heloc-calculator{scroll-margin-top:115px;padding:clamp(24px,5vw,64px) 5%;background:#fbf9f5;color:#101e2e;font:16px/1.55 Inter,Arial,sans-serif;text-align:left}
+#heloc-calculator *{box-sizing:border-box}
+#heloc-calculator .eq-wrap{max-width:1060px;margin:auto}
+#heloc-calculator h2{font:500 clamp(29px,4vw,43px)/1.13 'Source Serif 4',Georgia,serif;margin:0 0 16px;color:inherit}
+#heloc-calculator p{font:inherit;color:inherit;margin:10px 0 18px;max-width:78ch}
+#heloc-calculator .eq-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin:26px 0}
+#heloc-calculator .eq-fields{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-content:start}
+#heloc-calculator label{display:flex;justify-content:end;flex-direction:column;gap:5px;font-size:14px;color:inherit;font-weight:600}
+#heloc-calculator input{font:normal 17px Inter,Arial,sans-serif;padding:12px;width:100%;min-width:0;border:1px solid #74818a;border-radius:5px;background:white;color:#101e2e}
+#heloc-calculator .eq-result{background:#101e2e;color:#fff;padding:clamp(18px,3vw,32px);border-radius:8px}
+#heloc-calculator strong{color:#ffcd59;font:normal 36px Georgia,serif;display:block;margin:6px 0 14px;overflow-wrap:anywhere}
+#heloc-calculator .eq-row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ffffff47;padding:9px 0;font-size:15px}
+#heloc-calculator b{color:inherit;text-align:right;overflow-wrap:anywhere}
+#heloc-calculator .eq-bar{display:flex;background:#647688;height:10px;margin:14px 0}
+#heloc-calculator small{display:block;color:inherit;font:14px/1.5 Inter,Arial,sans-serif}
+#heloc-calculator a,#heloc-calculator button{color:#153e58;font:inherit;text-decoration:underline;cursor:pointer}
+#heloc-calculator button{padding:8px 0;border:0;background:none;text-align:left}
+#heloc-calculator :focus-visible{outline:3px solid #986500;outline-offset:3px}
+#heloc-calculator input:invalid{border:2px solid #ad3826}
+@media(max-width:780px){#heloc-calculator .eq-grid{grid-template-columns:100%;gap:16px}}
+@media(max-width:460px){#heloc-calculator .eq-fields{grid-template-columns:100%}}
+</style>
+<div class="eq-wrap">
+<h2 id="eq-heading">Texas HELOC &amp; home equity loan calculator</h2>
+<p>Estimate how much you could borrow against a Texas homestead. Enter your own rate and term assumptions to compare payments on the same amount. These examples are not quotes or approvals.</p>
+<noscript>Enable JavaScript to compare payments. For a rough borrowing limit, subtract existing liens from 80% of your home’s value.</noscript>
+<div class="eq-grid">
+<div class="eq-fields">
+<label>Home value ($)<input id="eq-value" type="number" min="1" max="1000000000" step="any" value="500000"></label>
+<label>Mortgage and other liens ($)<input id="eq-debt" type="number" min="0" max="1000000000" step="any" value="250000"></label>
+<label>Amount to borrow ($)<input id="eq-draw" type="number" min="1" max="1000000000" step="any" value="20000"></label>
+<label>HELOC annual rate (%)<input id="eq-rate" type="number" min="0" max="100" step="any" placeholder="Enter rate"></label>
+<label>Fixed loan annual rate (%)<input id="eq-fixed" type="number" min="0" max="100" step="any" placeholder="Enter rate"></label>
+<label>Repayment years for both<input id="eq-years" type="number" min="1" max="40" step="1" placeholder="Whole years"></label>
+<button type="button" id="eq-reset">Reset example</button>
+</div>
+<div class="eq-result" aria-live="polite" aria-atomic="true">
+Estimated borrowing limit<strong id="eq-limit">—</strong>
+<div class="eq-bar" aria-hidden="true"><span style="background:#9cb5c9"></span><span style="background:#ffcd59"></span></div>
+<div class="eq-row">Current equity<b id="eq-equity">—</b></div>
+<div class="eq-row">Equity after borrowing<b id="eq-left">—</b></div>
+<small id="eq-status"></small>
+<div class="eq-row">HELOC interest only / month<b id="eq-io">—</b></div>
+<div class="eq-row">Interest only if rate rises 2 points<b id="eq-high">—</b></div>
+<div class="eq-row">HELOC repayment / month<b id="eq-amort">—</b></div>
+<div class="eq-row">Fixed equity loan / month<b id="eq-loan">—</b></div>
+<small id="eq-hint"></small>
+</div></div>
+<p>Texas caps the combined balance of other liens and the full new credit line or equity loan at 80% of the home’s fair market value. Each HELOC draw must be at least $4,000. An existing home equity loan can restrict a new one. Your actual limit also depends on the valuation, income, credit and debts.</p>
+<p>The HELOC estimate assumes one draw, no principal reduction during the interest-only period and a constant rate during repayment. Actual rates and payments can rise. The fixed loan starts repaying principal immediately. Monthly estimates exclude fees and existing mortgage payments. Both options put your home at risk if you cannot repay.</p>
+<small><a href="https://tcss.legis.texas.gov/resources/CN/htm/CN.16/CN.16.50.htm">Texas Constitution, Article XVI, Section 50</a> · <a href="#next-step" data-native-anchor>Request a home equity review</a></small>
+</div>
+<script>
+(()=>{
+ const root=document.getElementById('heloc-calculator');
+ const el=id=>root.querySelector('#eq-'+id);
+ const fields=[...root.querySelectorAll('input')];
+ const usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+ const show=(id,v)=>el(id).textContent=Number.isFinite(v)?usd.format(v):'—';
+ function update(){
+  const [v,d,x,r,f,y]=fields.map(i=>i.validity.valid?i.valueAsNumber:NaN);
+  const cap=Math.max(0,Math.round((v*.8-d)*100)/100);
+  const ok=x<=cap, line=ok&&x>=4000;
+  show('limit',cap);show('equity',v-d);show('left',ok?v-d-x:NaN);
+  const bars=root.querySelector('.eq-bar').children;
+  bars[0].style.width=(Math.min(100,d/v*100)||0)+'%';
+  bars[1].style.width=(cap/v*100||0)+'%';
+  el('status').textContent=!Number.isFinite(cap)?'Enter a positive value and nonnegative liens.':!cap?'No room under the 80% limit.':!x?'Enter a positive borrowing amount.':!ok?'Amount exceeds the estimated limit.':!line?'Below the Texas minimum HELOC draw.':'';
+  const pay=a=>a===0?x/(12*y):x*(a/1200)/-Math.expm1(-12*y*Math.log1p(a/1200));
+  show('io',line?x*r/1200:NaN);show('high',line?x*(r+2)/1200:NaN);
+  show('amort',line?pay(r):NaN);show('loan',ok?pay(f):NaN);
+  el('hint').textContent=fields.some(i=>!i.validity.valid)?'Correct the highlighted values. Rates must be 0–100% and years must be whole numbers from 1 to 40.':ok&&![r,f,y].every(Number.isFinite)?'Enter rates and repayment years for a full comparison.':'';
+ }
+ root.addEventListener('input',update);
+ el('reset').onclick=()=>{fields.forEach(i=>i.value=i.defaultValue);update()};
+ update();
+})();
+</script>
 </section>
 <section class="se-band" id="can-i-qualify" aria-labelledby="summary-heading">
   <span class="loan-program-anchor" id="who-this-helps"></span>
