@@ -3,6 +3,7 @@
 // FORM_NOTIFICATION_WEBHOOK_URL receives the submission Netlify emailed.
 
 const crypto = require("crypto");
+const { checkSpam, logBlocked } = require("../../netlify/functions/lib/spam-check");
 
 const INQUIRY = /^[A-Za-z0-9:_-]{8,200}$/;
 
@@ -75,6 +76,20 @@ async function handleFormPost(input, deps = {}) {
   const fields = normalizeContactFields(Object.fromEntries(new URLSearchParams(bodyText)));
   if (fields["bot-field"] || fields.honeypot) return json(200, { ok: true });
 
+  // Same junk-name and timing screen as lead-intake, run here so a blocked
+  // submission also skips the notification webhook. No-JS browsers post here
+  // without timing, so a missing timing field is always allowed on this path.
+  const spam = checkSpam(fields, { allowMissingTiming: true });
+  if (spam.blocked) {
+    logBlocked(spam.reason, fields, "form-backup");
+    const mode0 = (header(headers, "sec-fetch-mode") || "").toLowerCase();
+    if (mode0 === "navigate") {
+      const location = safePath(url.searchParams.get("return")) || safePath(url.pathname) || "/thank-you";
+      return new Response(null, { status: 303, headers: { Location: location } });
+    }
+    return json(200, { ok: true });
+  }
+
   const vercelEnv = process.env.VERCEL_ENV || "";
   const previewSandbox = vercelEnv !== "" && vercelEnv !== "production" && process.env.ALLOW_PREVIEW_LIVE_LEADS !== "true";
   if (previewSandbox) fields.test_mode = "true";
@@ -96,6 +111,7 @@ async function handleFormPost(input, deps = {}) {
   let intakeResult = { statusCode: 502, body: JSON.stringify({ captured: false }) };
   try {
     intakeResult = await intake({
+      spamChecked: true,
       httpMethod: "POST",
       headers: {
         "content-type": "application/x-www-form-urlencoded",

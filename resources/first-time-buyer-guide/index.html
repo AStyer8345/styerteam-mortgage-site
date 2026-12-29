@@ -782,7 +782,7 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
                 var primaryNotification = window.StyerFetchWithTimeout('/api/lead-intake', {
                   method: 'POST',
                   headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ inquiry_id: window.StyerInquiryId(form), 'form-name': form.getAttribute('name'), email: email, fname: fname, tag: 'ftb-lead', 'bot-field': form.elements['bot-field'].value, page_url: window.location.href })
+                  body: JSON.stringify({ inquiry_id: window.StyerInquiryId(form), form_elapsed_ms: (typeof performance !== 'undefined' ? Math.round(performance.now()) : ''), 'form-name': form.getAttribute('name'), email: email, fname: fname, tag: 'ftb-lead', 'bot-field': form.elements['bot-field'].value, page_url: window.location.href })
                 }, 15000).then(async function (res) {
                   if (!res.ok) throw new Error('lead-intake returned ' + res.status);
                   var data = await res.json();
