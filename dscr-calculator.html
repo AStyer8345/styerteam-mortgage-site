@@ -1005,21 +1005,23 @@ main p{overflow-wrap:break-word} details>summary:focus-visible{outline:3px solid
 <option value="15">15 years</option>
 </select>
 </div>
-<div class="dscr-field">
+<div class="dscr-field" id="rental-costs" style="scroll-margin-top: 9rem">
 <label class="dscr-label" for="dscr-tax">Annual property taxes</label>
 <div class="dscr-input-wrap">
 <span class="dscr-input-prefix">$</span>
-<input aria-describedby="dscr-tax-err" class="dscr-input has-prefix" id="dscr-tax" inputmode="decimal" min="0" step="100" type="text" value="9000"/>
+<input aria-describedby="dscr-tax-err dscr-tax-help" class="dscr-input has-prefix" id="dscr-tax" inputmode="decimal" min="0" step="100" type="text" value="9000"/>
 </div>
 <div aria-live="polite" class="dscr-error" id="dscr-tax-err"></div>
+<p class="dscr-helper" id="dscr-tax-help">Use an annual estimate for this address as a rental. The seller’s tax bill can include a homestead exemption.</p>
 </div>
 <div class="dscr-field">
 <label class="dscr-label" for="dscr-ins">Annual insurance</label>
 <div class="dscr-input-wrap">
 <span class="dscr-input-prefix">$</span>
-<input aria-describedby="dscr-ins-err" class="dscr-input has-prefix" id="dscr-ins" inputmode="decimal" min="0" step="50" type="text" value="2500"/>
+<input aria-describedby="dscr-ins-err dscr-ins-help" class="dscr-input has-prefix" id="dscr-ins" inputmode="decimal" min="0" step="50" type="text" value="2500"/>
 </div>
 <div aria-live="polite" class="dscr-error" id="dscr-ins-err"></div>
+<p class="dscr-helper" id="dscr-ins-help">Start with the annual landlord quote. Add separate flood and windstorm premiums only if the quote excludes them.</p>
 </div>
 <div class="dscr-field">
 <label class="dscr-label" for="dscr-hoa">Monthly HOA</label>
