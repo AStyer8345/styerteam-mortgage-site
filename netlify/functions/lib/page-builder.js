@@ -177,7 +177,7 @@ function buildWebPage({ title, description, date, content }) {
           <div class="social-links">
             <a href="https://www.facebook.com/styerteam/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
             <a href="https://www.instagram.com/styerteam/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
-            <a href="https://www.linkedin.com/in/adamstyerloans/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.linkedin.com/in/thestyerteam/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
             <a href="https://www.zillow.com/lender-profile/adamstyer/" target="_blank" rel="noopener" aria-label="Zillow">Z</a>
           </div>
         </div>
