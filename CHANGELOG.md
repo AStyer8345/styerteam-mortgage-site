@@ -1,3 +1,18 @@
+## 2026-12-31 — AI visibility edits, items 1–10 (preview pending approval)
+
+Adam approved items 1–11 of the AI visibility audit. Item 11 is on hold.
+
+- DSCR requirements guide opens with the score, down payment, ratio and cash-out ranges already used on the Texas DSCR hub. The credit score and down payment sections repeat them. The DSCR hub defines the loan in its first sentence. The guide's down payment ranges are new to that URL, so Go Rascal compliance should review them before release.
+- Removed the "independent" wording from the broker vs. bank descriptions and the self-employed guide.
+- Rates guide: repaired the broken review line, removed the year from one heading, added a byline and date.
+- FHA, jumbo and DSCR guides: 2027 titles and H1s, visible update dates, same URLs. Travis and Williamson FHA limits are unchanged for 2027.
+- Added visible dates to broker vs. bank, pre-approval and the glossary, using their December 10 content date. Added bylines to three posts.
+- Linked borrower stories from the 1099, DSCR, P&L, non-QM and self-employed pages.
+- Page builders now use the current LinkedIn profile URL (`/in/thestyerteam`). The older URL redirects to it.
+- Refreshed six page baselines for the approved title, heading and description changes only.
+- Open: the jumbo guide's comparison table has shown ".5M" since it was added on October 27. The leading dollar digits are missing and are not in Git history. Adam needs to supply them.
+- Open: item 11 (figures in the royalty scenario) needs verified file figures and an exception to the scenario rule against exact amounts and program numbers.
+
 ## 2026-12-22 — Audit batch 1 (preview pending approval)
 
 Adam approved the listed removals for preview. Refreshed only these nine page baselines and sitemap dates. The loan page snapshots also reflect the existing position of their inquiry headings.

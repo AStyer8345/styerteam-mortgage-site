@@ -751,12 +751,12 @@
   ]
  },
  "austin-mortgage-rates.html": {
-  "words": 2019,
+  "words": 2030,
   "title": "How Austin Mortgage Rates Work | Adam Styer",
   "description": "What moves Austin mortgage rates, what changes the rate you're offered, and how to compare quotes on rate, points, fees and cash to close.",
   "headings": [
    "h1: How Austin Mortgage Rates Work",
-   "h2: Austin Mortgage Rates in 2026 — What You Need to Know",
+   "h2: Austin Mortgage Rates: What You Need to Know",
    "h3: What Drives Mortgage Rates Day to Day",
    "h2: What Affects Your Personal Rate",
    "h2: Rate Comparison: Loan Types Available in Austin TX",
@@ -1365,7 +1365,7 @@
   ]
  },
  "blog.html": {
-  "words": 3377,
+  "words": 3465,
   "title": "Mortgage Blog & Market Updates | Austin TX | Adam Styer",
   "description": "Austin TX mortgage blog — home buying tips, loan guides, rate insights, and local market updates. Learn before you buy with Adam Styer, NMLS #513013.",
   "headings": [
@@ -1386,6 +1386,8 @@
    "h2: Comparing Offers",
    "h2: Adam's Perspective",
    "h2: Latest articles",
+   "h3: Can I qualify for a bank statement mortgage in Texas if I own two businesses?",
+   "h3: What I Want AI to Do in My Mortgage Business",
    "h3: Which 1099 payments count toward a Texas mortgage?",
    "h3: Why don’t my bank deposits match my P&L?",
    "h3: Can I get cash out of my Texas barndominium using bank statements?",
@@ -1401,14 +1403,14 @@
    "h3: Can You Buy the House You Rent From Your Landlord in Texas?",
    "h3: What Is a Non-QM Loan? Why Your Bank Said No and What Actually Qualifies in Texas",
    "h3: How a Veteran Between Jobs Used Retirement Assets to Qualify for a Mortgage",
-   "h3: Jumbo Loan Requirements in Texas (2026): Where the Line Is, and What It Takes to Cross It",
+   "h3: Jumbo Loan Requirements in Texas (2027): Where the Line Is, and What It Takes to Cross It",
    "h3: Austin Housing Market Report — August 2026",
    "h3: Asset Depletion Loan Case Study: How a Former CFO on Sabbatical Got to Closing With No W-2 Income",
    "h3: ITIN Mortgage Loans in Texas: How to Buy a Home Without a Social Security Number",
    "h3: How Underwriters Actually Calculate Self-Employed Income: Add-Backs, Averaging, and the Two-Year Rule",
    "h3: Bank Statement Loans in Texas: How Self-Employed Borrowers Qualify in 2026",
    "h3: When Strong Buyers Don't Fit Conventional: 6 Scenarios and the Loans That Solve Them",
-   "h3: DSCR Loan Requirements in Texas: What It Actually Takes to Qualify in 2026",
+   "h3: DSCR Loan Requirements in Texas: What It Actually Takes to Qualify in 2027",
    "h3: Mortgage Rates, Inflation, and the Iran Peace Deal: What Homebuyers Need to Know",
    "h3: How to Buy Your Next Home Before Selling Your Current One (Austin, TX)",
    "h3: DSCR vs Conventional Investment Property Loan in Texas: How to Pick",
@@ -1429,7 +1431,7 @@
    "h3: How to Read a Loan Estimate",
    "h3: What to Compare Besides Mortgage Rate",
    "h3: Is a Lower Note Rate the Cheapest Loan?",
-   "h3: FHA Loan Requirements Texas 2026",
+   "h3: FHA Loan Requirements Texas 2027",
    "h3: Mortgage Document Checklist Austin TX 2026",
    "h3: Austin Housing Market Report — April 2026",
    "h3: Condo Mortgage Austin TX: What Buyers Need to Know in 2026",
@@ -1549,7 +1551,9 @@
    "/blog/mortgage-denied-second-opinion.html",
    "/blog/mortgage-qualifying-income-multiple-sources-texas.html",
    "/blog/profit-and-loss-mortgage-deposit-review-texas.html",
+   "/blog/texas-bank-statement-mortgage-two-businesses.html",
    "/blog/what-delays-closing-when-you-switch-lenders.html",
+   "/blog/what-i-want-ai-to-do-in-my-mortgage-business.html",
    "/blog/what-to-compare-besides-mortgage-rate.html",
    "/buda-mortgage-lender.html",
    "/buy-before-you-sell-austin.html",
@@ -3805,11 +3809,11 @@
   ]
  },
  "blog/2026-04-10-fha-loan-requirements-texas-2026.html": {
-  "words": 2481,
-  "title": "FHA Loan Requirements Texas 2026 | Adam Styer | NMLS #513013",
-  "description": "FHA loan minimum credit score, down payment, loan limits, and appraisal requirements for Texas buyers in 2026.",
+  "words": 2486,
+  "title": "FHA Loan Requirements Texas 2027 | Adam Styer | NMLS #513013",
+  "description": "FHA loan minimum credit score, down payment, loan limits, and appraisal requirements for Texas buyers in 2027.",
   "headings": [
-   "h1: FHA Loan Requirements Texas 2026",
+   "h1: FHA Loan Requirements Texas 2027",
    "h2: What Credit Score Do You Need for an FHA Loan in Texas?",
    "h2: How Much Down Payment Does an FHA Loan Require?",
    "h2: What Are the FHA Loan Limits for Texas in 2026?",
@@ -4951,11 +4955,11 @@
   ]
  },
  "blog/2026-06-16-dscr-loan-requirements-texas.html": {
-  "words": 2679,
-  "title": "DSCR Loan Requirements Texas 2026 | Adam Styer",
+  "words": 2763,
+  "title": "DSCR Loan Requirements Texas 2027 | Adam Styer",
   "description": "See how a Texas DSCR mortgage treats lease income, appraised rent, insurance, taxes and reserves. Compare a purchase with a refinance on the same property.",
   "headings": [
-   "h1: DSCR Loan Requirements in Texas: What It Actually Takes to Qualify in 2026",
+   "h1: DSCR Loan Requirements in Texas: What It Actually Takes to Qualify in 2027",
    "h2: What Is a DSCR Loan — and Why the Rules Are Different",
    "h2: The DSCR Ratio: The Number the Whole Loan Rests On",
    "h2: Can I use the higher rent on my lease?",
@@ -5837,11 +5841,11 @@
   ]
  },
  "blog/2026-08-18-jumbo-loan-requirements-texas-2026.html": {
-  "words": 3302,
-  "title": "Jumbo Loan Requirements Texas 2026 | Adam Styer",
+  "words": 3307,
+  "title": "Jumbo Loan Requirements Texas 2027 | Adam Styer",
   "description": "Austin sits at the $855,400 conforming limit with no high-balance tier. What jumbo underwriting really requires in Texas, and where self-employed files stall.",
   "headings": [
-   "h1: Jumbo Loan Requirements in Texas (2026): Where the Line Is, and What It Takes to Cross It",
+   "h1: Jumbo Loan Requirements in Texas (2027): Where the Line Is, and What It Takes to Cross It",
    "h2: The line in Austin is $855,400 — and there's nothing in between",
    "h2: Most Austin buyers never touch this line",
    "h2: Why jumbo underwriting feels different",
@@ -14285,9 +14289,9 @@
   ]
  },
  "mortgage-broker-vs-bank.html": {
-  "words": 2167,
+  "words": 2182,
   "title": "Mortgage Broker vs. Bank Austin TX | Adam Styer",
-  "description": "Mortgage broker vs. bank: honest comparison of rates, options, and service from an independent Austin TX broker. Adam Styer, NMLS #513013. Save money.",
+  "description": "Mortgage broker vs. bank: honest comparison of rates, options, and service from an Austin TX mortgage broker. Adam Styer, NMLS #513013. Save money.",
   "headings": [
    "h1: Mortgage Broker vs. Bank: Which Is Right for You?",
    "h2: What Is a Mortgage Broker?",
