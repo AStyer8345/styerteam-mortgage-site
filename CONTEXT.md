@@ -1,6 +1,6 @@
 # styerteam.com — Context
 
-December 31, 2026. AI visibility edits (audit items 1–10) are on `claude/ai-visibility-1-11`, pending preview approval and compliance review of the DSCR ranges. Item 11 and the jumbo table digits need facts from Adam. See CHANGELOG.md.
+December 31, 2026. Adam approved publication of the AI visibility edits (audit items 1–10). Open: the 20–25% down payment range for the DSCR requirements guide is held for Go Rascal compliance. Item 11 and the jumbo table digits need facts from Adam. See CHANGELOG.md.
 
 December 22, 2026. Audit batch 1 is pending preview approval. The shared header omits Construction. Keep the construction guide in Products and the sitemap. The homepage links to Products below the borrower cards. Preserve the pre-approval, income FAQ and mobile question routes to the shared form. The Austin rates guide has no rate widget. The rate updater still needs public rates.json for weekly comparisons. The June 14 DSCR comparison has a retained reference with an older score range, outside this batch. The glossary analytics fix is on main. Preserve the VA Loan heading and its `#va` link. The three short URL redirects for self-employed mortgages, DSCR loans and the payment calculator are live at `313bf92d`. The separate investigation of Meta image requests ending in `/null` found no recurrence after December 10 through the December 21 morning check. Those paths are unchanged.
 

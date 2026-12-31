@@ -1,8 +1,9 @@
-## 2026-12-31 — AI visibility edits, items 1–10 (preview pending approval)
+## 2026-12-31 — AI visibility edits, items 1–10
 
 Adam approved items 1–11 of the AI visibility audit. Item 11 is on hold.
 
-- DSCR requirements guide opens with the score, down payment, ratio and cash-out ranges already used on the Texas DSCR hub. The credit score and down payment sections repeat them. The DSCR hub defines the loan in its first sentence. The guide's down payment ranges are new to that URL, so Go Rascal compliance should review them before release.
+- DSCR requirements guide opens with the score, ratio and cash-out ranges already used on the Texas DSCR hub. The down payment section links to the hub. Adding the 20–25% range to this URL is held for Go Rascal compliance. The DSCR hub defines the loan in its first sentence.
+- Adam approved publication on December 31.
 - Removed the "independent" wording from the broker vs. bank descriptions and the self-employed guide.
 - Rates guide: repaired the broken review line, removed the year from one heading, added a byline and date.
 - FHA, jumbo and DSCR guides: 2027 titles and H1s, visible update dates, same URLs. Travis and Williamson FHA limits are unchanged for 2027.
